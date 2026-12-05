@@ -1179,6 +1179,95 @@
       .m05-coach-grid { grid-template-columns: 1fr; }
     }
 
+    /* Compact 13-Item Executive Sidebar Fit (<= 660px at 1280x800, zero clipping) */
+    .nav-list { padding: 6px 10px 10px; gap: 2px; }
+    .nav-group-label { padding: 7px 10px 3px; font-size: 10px; }
+    .nav-group-label:first-child { padding-top: 2px; }
+    .nav-item { padding: 6px 11px; border-radius: 10px; gap: 9px; }
+
+    /* === V2.0 MODULE 11: LIVE TEAM COMMAND CENTER (CRYSTAL BLUE & WHITE) === */
+    .cc-live-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 4px 10px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 700; line-height: 1.45;
+      background: rgba(16, 185, 129, 0.11); color: #047857;
+      border: 1px solid rgba(16, 185, 129, 0.30); white-space: nowrap;
+    }
+    .cc-live-dot {
+      width: 7px; height: 7px; border-radius: 50%; background: #10B981;
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.22);
+      animation: pulseRec 1.8s infinite;
+    }
+    .cc-rep-cell { display: flex; align-items: center; gap: 10px; min-width: 170px; }
+    .cc-avatar {
+      width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 12.5px; font-weight: 800; color: #FFFFFF;
+      background: linear-gradient(135deg, #1D4ED8 0%, #2563EB 55%, #0EA5E9 100%);
+      box-shadow: 0 6px 14px -5px rgba(37, 99, 235, 0.42);
+    }
+    .cc-avatar.sky { background: linear-gradient(135deg, #0284C7 0%, #38BDF8 100%); }
+    .cc-avatar.indigo { background: linear-gradient(135deg, #4338CA 0%, #2563EB 100%); }
+    .cc-avatar.slate { background: linear-gradient(135deg, #1E3A8A 0%, #0284C7 100%); }
+    .cc-rep-name { font-weight: 700; font-size: 13.2px; color: #0F172A; line-height: 1.35; }
+    .cc-rep-role { font-size: 11.5px; color: #64748B; line-height: 1.35; }
+
+    .cc-score-inline { display: inline-flex; align-items: center; gap: 8px; min-width: 118px; }
+    .cc-mini-track { width: 56px; height: 6px; border-radius: 999px; background: rgba(37, 99, 235, 0.12); overflow: hidden; flex-shrink: 0; }
+    .cc-mini-fill { height: 100%; border-radius: 999px; }
+
+    .cc-heat-list { display: flex; flex-direction: column; gap: 11px; }
+    .cc-heat-row {
+      padding: 11px 13px; border-radius: 13px;
+      background: rgba(248, 251, 255, 0.92);
+      border: 1px solid rgba(37, 99, 235, 0.14);
+      transition: border-color 150ms ease, transform 150ms ease;
+    }
+    .cc-heat-row:hover { border-color: rgba(37, 99, 235, 0.34); transform: translateX(2px); background: #FFFFFF; }
+    .cc-heat-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+    .cc-heat-label { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: #0F172A; }
+    .cc-heat-rank {
+      width: 20px; height: 20px; border-radius: 6px;
+      background: rgba(37, 99, 235, 0.10); color: #1D4ED8;
+      font-family: var(--font-mono); font-size: 11px; font-weight: 700;
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .cc-heat-pct { font-size: 13.5px; font-weight: 800; color: #1D4ED8; }
+    .cc-heat-track { height: 9px; border-radius: 999px; background: rgba(37, 99, 235, 0.10); overflow: hidden; }
+    .cc-heat-fill {
+      height: 100%; border-radius: 999px;
+      background: linear-gradient(90deg, #1E40AF 0%, #2563EB 55%, #38BDF8 100%);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      transition: width 420ms cubic-bezier(.22,1,.36,1);
+    }
+    .cc-heat-meta { margin-top: 5px; font-size: 11.5px; color: #475569; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+
+    .cc-feed-list { display: flex; flex-direction: column; gap: 10px; }
+    .cc-feed-item {
+      padding: 12px 14px; border-radius: 13px;
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid rgba(37, 99, 235, 0.15);
+      box-shadow: 0 4px 14px -6px rgba(15, 23, 42, 0.08);
+      transition: border-color 150ms ease, box-shadow 150ms ease;
+    }
+    .cc-feed-item:hover { border-color: rgba(37, 99, 235, 0.36); box-shadow: 0 8px 20px -8px rgba(37, 99, 235, 0.18); }
+    .cc-feed-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 6px; flex-wrap: nowrap; }
+    .cc-feed-top > div { min-width: 0; flex: 1; }
+    .cc-feed-company { font-size: 13.2px; font-weight: 700; color: #0F172A; line-height: 1.38; }
+    .cc-feed-sub { font-size: 11.5px; color: #64748B; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 2px; }
+    .cc-feed-obj {
+      padding: 6px 10px; border-radius: 9px; margin-bottom: 9px;
+      background: rgba(239, 246, 255, 0.85); border: 1px solid rgba(37, 99, 235, 0.14);
+      font-size: 12px; color: #1E3A8A; line-height: 1.5;
+    }
+    .cc-feed-actions { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .cc-source-tag {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 11px; font-weight: 700; color: #0369A1;
+      padding: 2px 8px; border-radius: 999px;
+      background: rgba(14, 165, 233, 0.10); border: 1px solid rgba(14, 165, 233, 0.24);
+    }
+
   </style>
 </head>
 <body>
@@ -1267,6 +1356,12 @@
         <button class="nav-item" data-module="m10" type="button">
           <span class="nav-ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
           <span class="nav-label-text">1-on-1 Coaching</span>
+        </button>
+
+        <button class="nav-item" data-module="m11" type="button">
+          <span class="nav-ico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 15v-3"/><path d="M12 15V9"/><path d="M17 15v-6"/></svg></span>
+          <span class="nav-label-text">Command Center</span>
+          <span class="nav-pill-mini">LIVE</span>
         </button>
       </nav>
     </aside>
@@ -2595,6 +2690,106 @@
           <div id="m10PlanBody"></div>
         </section>
 
+        <!-- ======================================================= -->
+        <!-- MODULE 11: V2.0 SALES MANAGER LIVE TEAM COMMAND CENTER  -->
+        <!-- ======================================================= -->
+        <section class="module-panel" id="panel-m11" aria-label="Module 11 Sales Manager Live Team Command Center">
+          <div class="module-header" style="align-items:center;">
+            <div style="flex:1;min-width:0;">
+              <div class="module-title-row">
+                <h1 class="module-h1">ทีมขาย Live Command Center</h1>
+                <span class="badge badge-blue">V2.0 Sales Manager OS</span>
+                <span class="cc-live-pill"><span class="cc-live-dot" aria-hidden="true"></span><span>Cloud PBX &amp; Smart Voice Sync</span></span>
+                <button class="help-tip-btn" type="button" data-help="m11_overview" aria-label="คำอธิบาย Command Center">?</button>
+              </div>
+              <p class="module-sub">ติดตาม Pipeline, ผลสอบ Role-Play, Heatmap ข้อโต้แย้งทั้งทีม และฟีดสายอัดอัตโนมัติพร้อมปุ่มเปิด MoM / ซ้อมแก้มือทันที</p>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;flex-shrink:0;">
+              <button class="btn btn-sm" id="m11RefreshBtn" type="button">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
+                <span>รีเฟรช</span>
+              </button>
+              <button class="btn btn-sm btn-primary" id="m11CopyExecBtn" type="button">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg>
+                <span>คัดลอกสรุปทีมส่งผู้บริหาร</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- TEAM KPI STRIP (4 CRISP CRYSTAL CARDS) -->
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;flex-wrap:wrap;">
+            <div style="display:flex;align-items:center;gap:7px;">
+              <span style="font-size:12.5px;font-weight:700;color:#334155;">ภาพรวม KPI ทีมขายสัปดาห์นี้</span>
+              <button class="help-tip-btn" type="button" data-help="m11_kpi" aria-label="คำอธิบาย Team KPI">?</button>
+            </div>
+            <span class="card-sub tabular" id="m11LastSyncLabel">อัปเดตล่าสุด: สดแบบเรียลไทม์</span>
+          </div>
+          <div class="grid-4" id="m11KpiGrid" style="margin-bottom:18px;"></div>
+
+          <!-- TEAM LEADERBOARD TABLE -->
+          <div class="card" style="margin-bottom:18px;">
+            <div class="card-header">
+              <div class="card-title-wrap">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                <h2 class="card-title">Team Leaderboard &amp; Readiness Status</h2>
+                <button class="help-tip-btn" type="button" data-help="m11_leaderboard" aria-label="คำอธิบาย Team Leaderboard">?</button>
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                <span class="badge badge-emerald">เกณฑ์พร้อมลุย: PASS ≥80</span>
+                <span class="badge badge-amber">ต่ำกว่า 80: NEEDS DRILL</span>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>เซลส์ / บทบาท</th>
+                    <th>Pipeline (฿)</th>
+                    <th>Win Rate</th>
+                    <th>Role-Play Score</th>
+                    <th>สถานะเกณฑ์</th>
+                    <th>สายที่บันทึก</th>
+                    <th style="text-align:right;">1-on-1 Action</th>
+                  </tr>
+                </thead>
+                <tbody id="m11LeaderboardBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 2-COLUMN SPLIT: OBJECTION HEATMAP + LIVE CALL FEED -->
+          <div class="grid-2" style="align-items:start;">
+            <!-- TEAM-WIDE WIN/LOSS OBJECTION HEATMAP -->
+            <div class="card">
+              <div class="card-header">
+                <div class="card-title-wrap">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+                  <h2 class="card-title">Team-Wide Win/Loss Objection Heatmap</h2>
+                  <button class="help-tip-btn" type="button" data-help="m11_heatmap" aria-label="คำอธิบาย Objection Heatmap">?</button>
+                </div>
+                <button class="btn btn-xs btn-primary" id="m11CopyMktBriefBtn" type="button">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg>
+                  <span>คัดลอกบรีฟแก้จุดอ่อนส่ง MKT</span>
+                </button>
+              </div>
+              <div class="cc-heat-list" id="m11HeatmapBody"></div>
+            </div>
+
+            <!-- LIVE CLOUD PBX / SMART VOICE DEVICE CALL FEED -->
+            <div class="card">
+              <div class="card-header">
+                <div class="card-title-wrap">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/><path d="M14.05 2a9 9 0 0 1 8 7.94"/><path d="M14.05 6A5 5 0 0 1 18 10"/></svg>
+                  <h2 class="card-title">Live Cloud PBX / Smart Voice Call Feed</h2>
+                  <button class="help-tip-btn" type="button" data-help="m11_feed" aria-label="คำอธิบาย Call Feed">?</button>
+                </div>
+                <span class="cc-live-pill"><span class="cc-live-dot" aria-hidden="true"></span><span>Auto-Capture</span></span>
+              </div>
+              <div class="cc-feed-list" id="m11CallFeedBody"></div>
+            </div>
+          </div>
+        </section>
+
       </main>
     </div>
   </div>
@@ -2818,6 +3013,7 @@
     const appState = {
       activeModule: 'm00',
       hasLocalProxy: false,
+      cloudProxyAvailable: false,
       hasAuthApi: false,
       cfg: loadJSON(K_CFG, {
         provider: 'kie',
@@ -2915,7 +3111,9 @@
       const host = window.location.hostname || '';
       if (window.location.protocol === 'file:' || host.endsWith('github.io')) {
         appState.hasLocalProxy = false;
+        appState.cloudProxyAvailable = false;
         appState.hasAuthApi = false;
+        window.cloudProxyAvailable = false;
         updateProxyBadge();
         return;
       }
@@ -2924,11 +3122,15 @@
         if (res.ok) {
           const data = await res.json();
           appState.hasLocalProxy = Boolean(data && data.ok);
+          appState.cloudProxyAvailable = appState.hasLocalProxy;
           appState.hasAuthApi = Boolean(data && data.endpoints && data.endpoints.verify);
+          window.cloudProxyAvailable = appState.cloudProxyAvailable;
         }
       } catch (e) {
         appState.hasLocalProxy = false;
+        appState.cloudProxyAvailable = false;
         appState.hasAuthApi = false;
+        window.cloudProxyAvailable = false;
       }
       updateProxyBadge();
     }
@@ -3281,6 +3483,36 @@
         what: 'วางแผนโค้ชเซลส์รายบุคคลจากคะแนน Role-Play และ Pipeline Log เพื่อแก้จุดอ่อนตรงจุดใน 14 วัน',
         when: 'ใช้ก่อนเข้าประชุม 1-on-1 ประจำสัปดาห์ระหว่าง Sales Manager กับเซลส์แต่ละคน',
         result: 'ได้แผนจุดแข็ง 2 จุดต้องแก้ แบบฝึกหัด Role-Play ที่กดเริ่มซ้อมได้ทันที และ KPI ติดตามผล'
+      },
+      m11_overview: {
+        title: 'โมดูล 11 · ทีมขาย Live Command Center (V2.0)',
+        what: 'หน้าจอศูนย์บัญชาการสำหรับ Sales Manager รวมยอด Pipeline รายคน ผลสอบ Role-Play, Heatmap ข้อโต้แย้งทั้งทีม และฟีดสายจาก Cloud PBX / Smart Voice Device',
+        when: 'ใช้เปิดดูทุกเช้าหรือระหว่างประชุม Weekly Sales Review เพื่อเห็นทันทีว่าใครพร้อมลุยและใครต้องรีบโค้ช',
+        result: 'กดเจาะลึกเข้าแผน 1-on-1, เปิด MoM สายจริง หรือส่งเซลส์เข้าซ้อมแก้มือใน Role-Play ได้ภายใน 1 คลิก'
+      },
+      m11_kpi: {
+        title: 'Team KPI Strip (4 ตัวชี้วัดหลักของทีม)',
+        what: 'สรุปจำนวนเซลส์ที่ทำงานอยู่, มูลค่า Pipeline รวมทั้งทีม, คะแนนเฉลี่ย Role-Play และจำนวนสายที่บันทึกอัตโนมัติในสัปดาห์นี้',
+        when: 'ใช้เช็กสุขภาพรวมของทีมภายใน 3 วินาทีก่อนลงรายละเอียดรายบุคคล',
+        result: 'ตัวเลขซิงก์กับตาราง Team Leaderboard ด้านล่างแบบเรียลไทม์'
+      },
+      m11_leaderboard: {
+        title: 'Team Leaderboard & ปุ่มเปิดแผน 1-on-1',
+        what: 'จัดอันดับผลงานเซลส์ทุกคนพร้อม Pipeline ฿, Win Rate %, คะแนน Role-Play (PASS ≥80 / NEEDS DRILL) และจำนวนสายที่บันทึก',
+        when: 'ใช้ตรวจว่าเซลส์คนไหนยังต่ำกว่าเกณฑ์ 80/100 เพื่อเรียกเข้าโค้ชทันที',
+        result: 'กดปุ่ม "เปิดแผน 1-on-1" ท้ายแถวเพื่อกระโดดไปหน้า Module 10 โดยเลือกชื่อเซลส์คนนั้นให้อัตโนมัติ'
+      },
+      m11_heatmap: {
+        title: 'Team-Wide Win/Loss Objection Heatmap',
+        what: 'สรุป 5 ข้อโต้แย้งที่ทีมขายทั้งแผนกเจอบ่อยที่สุดจากสายจริงและดีลที่แพ้/ค้างท่อ แสดงเป็นกราฟแท่งเปรียบเทียบสัดส่วน',
+        when: 'ใช้ทุกสัปดาห์เพื่อวางแผนปรับสคริปต์ขายและส่งบรีฟให้ทีม Marketing ทำคอนเทนต์/โฆษณาดักข้อโต้แย้ง',
+        result: 'กด "คัดลอกบรีฟแก้จุดอ่อนส่ง MKT" เพื่อได้ข้อความบรีฟครบ 5 ประเด็นพร้อมส่งเข้า LINE / Slack ทันที'
+      },
+      m11_feed: {
+        title: 'Live Cloud PBX & Smart Voice Call Feed',
+        what: 'ฟีดสายโทรขายล่าสุดที่ถูกบันทึกอัตโนมัติจาก Cloud PBX (3CX / Twilio / Call Center) และ Smart Voice Device พร้อมคะแนนสายและข้อโต้แย้งที่ตรวจพบ',
+        when: 'ใช้สุ่มฟัง/ตรวจสายสำคัญของทีมโดยไม่ต้องรอเซลส์ส่งรายงานด้วยมือ',
+        result: 'กด "ดู MoM" เพื่อเปิดสรุปประชุมใน Module 05 หรือกด "ซ้อมแก้มือ" เพื่อส่งเข้าสนาม Rematch ใน Module 06 ทันที'
       }
     };
 
@@ -3463,6 +3695,16 @@
           'กดปุ่ม <strong>"🥊 เริ่มซ้อมบทนี้ใน Module 06"</strong> หรือคัดลอกแผนส่งเข้า Slack / LINE ก่อนเข้าห้องคุย 1-on-1'
         ],
         tip: 'การโค้ชที่ได้ผลดีที่สุดคือเลือกแก้แค่ 2 เรื่องหลักต่อสัปดาห์และซ้อม Role-Play ทันทีหลังประชุม 1-on-1'
+      },
+      m11: {
+        title: '📘 คู่มือหน้า 11 · ทีมขาย Live Command Center',
+        steps: [
+          'ตรวจ <strong>Team KPI Strip (4 การ์ด)</strong> ด้านบนเพื่อดู Active Reps, Team Pipeline, Avg Role-Play Score และจำนวนสายที่บันทึกสัปดาห์นี้',
+          'ดูตาราง <strong>Team Leaderboard</strong> แล้วกดปุ่ม <strong>"เปิดแผน 1-on-1"</strong> ของเซลส์ที่ติดป้าย NEEDS DRILL เพื่อกระโดดไปโค้ชรายคนใน Module 10 ทันที',
+          'ดู <strong>Objection Heatmap</strong> ด้านซ้ายล่าง แล้วกด <strong>"คัดลอกบรีฟแก้จุดอ่อนส่ง MKT"</strong> เพื่อให้ทีมการตลาดช่วยยิงคอนเทนต์ดักข้อโต้แย้งอันดับ 1',
+          'ตรวจสายล่าสุดใน <strong>Live Call Feed</strong> ด้านขวาล่าง แล้วกด <strong>"ดู MoM"</strong> (เปิด Module 05) หรือ <strong>"ซ้อมแก้มือ"</strong> (เปิด Module 06 Rematch)'
+        ],
+        tip: 'Command Center เชื่อมต่อตรงกับ Module 05, 06 และ 10 — ใช้เป็นหน้าจอหลักเปิดค้างไว้ในประชุม Weekly Sales Review ได้ทันที'
       }
     };
 
@@ -3481,7 +3723,8 @@
       m07: { badge: 'MODULE 07', title: 'Cold Email Sequence' },
       m08: { badge: 'MODULE 08', title: 'ประเมิน Credit Term & แพ็กเกจ' },
       m09: { badge: 'MODULE 09', title: 'Product Training & Quiz' },
-      m10: { badge: 'MODULE 10', title: '1-on-1 Coaching Planner' }
+      m10: { badge: 'MODULE 10', title: '1-on-1 Coaching Planner' },
+      m11: { badge: 'MODULE 11', title: 'ทีมขาย Live Command Center' }
     };
 
     function switchModule(modId) {
@@ -3499,6 +3742,7 @@
       document.documentElement.scrollTop = 0;
       window.scrollTo({ top: 0, behavior: 'instant' });
       if (window.location.hash !== `#${modId}`) history.replaceState(null, '', `#${modId}`);
+      if (modId === 'm11' && typeof renderM11CommandCenter === 'function') renderM11CommandCenter();
     }
 
     document.getElementById('navList').addEventListener('click', (e) => {
@@ -4917,16 +5161,74 @@
       showToast('ดาวน์โหลดไฟล์เสียง .webm เรียบร้อย', 'success');
     });
 
-    document.getElementById('recUploadBtn').addEventListener('click', () => document.getElementById('recUploadInput').click());
-    document.getElementById('recUploadInput').addEventListener('change', (e) => {
-      const file = e.target.files[0]; if (!file) return;
+    async function processUploadedAudioFile(file, sourceLabel = 'อัปโหลดไฟล์เสียง') {
+      if (!file) return;
       if (audioBlobUrl) URL.revokeObjectURL(audioBlobUrl);
       audioBlobUrl = URL.createObjectURL(file);
       document.getElementById('recAudioPlayer').src = audioBlobUrl;
       document.getElementById('recAudioWrap').style.display = 'block';
-      document.getElementById('recStatusBadge').textContent = `📂 อัปโหลดแล้ว: ${file.name}`;
-      document.getElementById('recSttNotice').textContent = `✅ โหลดไฟล์เสียง ${file.name} สำเร็จ — วาง/แก้ไข Transcript แล้วกดสร้าง MoM & อัปเดต CRM ได้เลย`;
-      showToast(`อัปโหลดไฟล์เสียง ${file.name} เรียบร้อย`, 'success');
+
+      const statusBadge = document.getElementById('recStatusBadge');
+      const sttNotice = document.getElementById('recSttNotice');
+      const isCloudProxyReady = Boolean(appState.cloudProxyAvailable || appState.hasLocalProxy || window.cloudProxyAvailable);
+      const isSupportedAudio = /\.(mp3|m4a|wav|webm|ogg|mp4)$/i.test(file.name) || (file.type && file.type.startsWith('audio/'));
+
+      if (isCloudProxyReady && isSupportedAudio) {
+        statusBadge.textContent = `กำลังถอดเสียงผ่าน Cloud API: ${file.name}...`;
+        sttNotice.textContent = `กำลังส่งไฟล์ ${file.name} ไปถอดเสียงภาษาไทยผ่าน POST /api/audio/transcribe...`;
+        try {
+          const b = getEffectiveBrain();
+          const form = new FormData();
+          form.append('file', file, file.name);
+          form.append('language', 'th');
+          form.append('prompt', `บริษัท: ${b.company} | สินค้า: ${b.product}`);
+
+          const headers = {};
+          if (appState.cfg && appState.cfg.apiKey) {
+            headers['Authorization'] = `Bearer ${appState.cfg.apiKey}`;
+          }
+
+          const res = await fetch('/api/audio/transcribe', {
+            method: 'POST',
+            headers,
+            body: form
+          });
+          const data = await res.json().catch(() => ({}));
+
+          if (res.ok && data && data.ok && data.transcript) {
+            document.getElementById('m05Notes').value = String(data.transcript).trim();
+            const durText = data.duration_est ? ` · ~${data.duration_est} วินาที` : '';
+            const providerText = data.provider ? ` (${data.provider})` : '';
+            statusBadge.textContent = `ถอดเสียงสำเร็จ${providerText}: ${file.name}`;
+            sttNotice.textContent = `ถอดเสียงจาก ${sourceLabel} สำเร็จ${durText} — สร้าง Formal MoM และกรอกฟอร์ม CRM ให้อัตโนมัติแล้ว!`;
+            runM05Generator();
+            goM05Step(2);
+            showToast(`ถอดเสียง ${file.name} ผ่าน /api/audio/transcribe สำเร็จ!`, 'success');
+            return;
+          }
+
+          const errReason = (data && data.message) ? data.message : `HTTP ${res.status}`;
+          statusBadge.textContent = `พรีวิวเสียงในเครื่อง (${sourceLabel}): ${file.name}`;
+          sttNotice.textContent = `Cloud Transcription ยังไม่พร้อม (${errReason}) — สลับใช้โหมดพรีวิวเสียงในเครื่อง เล่นทวนและวาง Transcript เพื่อสร้าง MoM ได้ทันที`;
+          showToast(`โหลดไฟล์ ${file.name} แบบ Local Preview (API: ${errReason})`, 'info');
+          return;
+        } catch (err) {
+          statusBadge.textContent = `พรีวิวเสียงในเครื่อง (${sourceLabel}): ${file.name}`;
+          sttNotice.textContent = `ไม่สามารถเชื่อมต่อ /api/audio/transcribe — โหลดไฟล์เสียง ${file.name} แบบ Local Preview เรียบร้อย เล่นทวนและวางโน้ตเพื่อสร้าง MoM ได้เลย`;
+          showToast(`โหลดไฟล์ ${file.name} แบบ Local Preview เรียบร้อย`, 'info');
+          return;
+        }
+      }
+
+      statusBadge.textContent = `${sourceLabel}: ${file.name}`;
+      sttNotice.textContent = `โหลดไฟล์เสียง ${file.name} แบบ Local Preview เรียบร้อย — เล่นทวนและวาง/แก้ไข Transcript แล้วกดสร้าง MoM & อัปเดต CRM ได้เลย (รองรับถอดเสียงอัตโนมัติผ่าน /api/audio/transcribe เมื่อเปิดใช้ Cloud Proxy)`;
+      showToast(`นำเข้าไฟล์เสียง ${file.name} เรียบร้อย`, 'success');
+    }
+
+    document.getElementById('recUploadBtn').addEventListener('click', () => document.getElementById('recUploadInput').click());
+    document.getElementById('recUploadInput').addEventListener('change', (e) => {
+      const file = e.target.files[0]; if (!file) return;
+      processUploadedAudioFile(file, 'อัปโหลดไฟล์เสียง');
     });
 
     // Mobile iOS / Android & Plaud Note Bridge (#46)
@@ -4945,20 +5247,15 @@
         const r = new FileReader();
         r.onload = () => {
           document.getElementById('m05Notes').value = String(r.result || '');
-          document.getElementById('recStatusBadge').textContent = `🎙️ นำเข้า Transcript (${sourceLabel})`;
+          document.getElementById('recStatusBadge').textContent = `นำเข้า Transcript (${sourceLabel})`;
           runM05Generator();
+          goM05Step(2);
           showToast(`นำเข้า Transcript จาก ${sourceLabel} → สร้าง MoM + กรอก CRM อัตโนมัติแล้ว!`, 'success');
         };
         r.readAsText(file);
         return;
       }
-      if (audioBlobUrl) URL.revokeObjectURL(audioBlobUrl);
-      audioBlobUrl = URL.createObjectURL(file);
-      document.getElementById('recAudioPlayer').src = audioBlobUrl;
-      document.getElementById('recAudioWrap').style.display = 'block';
-      document.getElementById('recStatusBadge').textContent = `📱 ${sourceLabel}: ${file.name}`;
-      document.getElementById('recSttNotice').textContent = `✅ นำเข้าไฟล์เสียงจาก ${sourceLabel} (${file.name}) เรียบร้อย — เล่นทวนและกดสร้าง MoM + อัปเดต CRM ได้เลย`;
-      showToast(`นำเข้าไฟล์เสียง ${file.name} จาก ${sourceLabel} สำเร็จ`, 'success');
+      processUploadedAudioFile(file, sourceLabel);
     }
 
     document.getElementById('plaudUploadBtn').addEventListener('click', () => document.getElementById('plaudFileInput').click());
@@ -7058,6 +7355,287 @@
     document.getElementById('m10CopyPlanBtn').addEventListener('click', () => copyText(m10LastPlanText, 'คัดลอกแผน 1-on-1 Coaching ส่ง Slack / LINE เรียบร้อย!'));
 
     /* =====================================================================
+       MODULE 11 — V2.0 SALES MANAGER LIVE TEAM COMMAND CENTER
+       ===================================================================== */
+    const COMMAND_CENTER_TEAM = [
+      { id: 'nut', initials: 'นท', tone: '', name: 'นัท (AE)', role: 'B2B Account Executive', pipeline: 1850000, winRate: '34%', rpBase: 82, calls: 7 },
+      { id: 'praew', initials: 'พร', tone: 'sky', name: 'แพรว (Clinic)', role: 'Clinic & SME Closer', pipeline: 1240000, winRate: '38%', rpBase: 74, calls: 6 },
+      { id: 'boss', initials: 'บส', tone: 'indigo', name: 'บอส (B2B)', role: 'Enterprise B2B Sales', pipeline: 2180000, winRate: '24%', rpBase: 68, calls: 5 },
+      { id: 'min', initials: 'มน', tone: 'slate', name: 'มิน (SDR)', role: 'Cold Call & Outbound SDR', pipeline: 800000, winRate: '18%', rpBase: 61, calls: 6 }
+    ];
+
+    const TEAM_OBJECTION_HEATMAP = [
+      { id: 'price', label: 'ราคาแพงกว่าคู่แข่ง', pct: 38, count: 9, action: 'ส่งตาราง ROI 1 หน้า + สิทธิ์หักภาษีอบรม 200% ดักก่อนส่งใบเสนอราคา' },
+      { id: 'board', label: 'รอประชุมบอร์ด/CEO', pct: 27, count: 6, action: 'แนบ Executive 1-Pager สรุป Payback Period เพื่อช่วยเซลส์ชงเรื่องเข้าบอร์ด' },
+      { id: 'adoption', label: 'กลัวทีมใช้ไม่เป็น', pct: 19, count: 5, action: 'ทำคลิป Onboarding 3 นาที + การันตีทีมใช้งานได้จริงใน 7 วัน' },
+      { id: 'contract', label: 'ติดสัญญาเจ้าเดิม', pct: 10, count: 3, action: 'ชูจุดขาย CRM-Agnostic ใช้ประกบ CRM/Excel เดิมได้ทันทีไม่ต้องย้ายระบบ' },
+      { id: 'timing', label: 'ยังไม่รีบ', pct: 6, count: 1, action: 'คำนวณต้นทุนดีลหลุดต่อเดือน (Cost of Delay) ให้เห็นยอดเสียโอกาสจริง' }
+    ];
+
+    const LIVE_CALL_FEED = [
+      {
+        id: 'call_pbx_01',
+        company: 'บจก. สยามโลจิสติกส์ กรุ๊ป',
+        contact: 'คุณวิชัย (ผจก.จัดซื้อ)',
+        repId: 'boss',
+        repName: 'บอส (B2B)',
+        source: 'Cloud PBX · 3CX',
+        duration: '12:40',
+        timeAgo: '14 นาทีที่แล้ว',
+        score: 64,
+        objection: 'ราคาแพงกว่าเจ้าเดิม 20% ขอเทียบ 3 เจ้าและเครดิตเทอม 60 วันก่อนครับ',
+        dealValue: 680000,
+        notes: 'สายโทรเจรจาผ่าน 3CX Cloud PBX กับคุณวิชัย (ผจก.จัดซื้อ บจก. สยามโลจิสติกส์ กรุ๊ป) 12:40 นาที\n- ลูกค้าสนใจระบบสำหรับทีมขาย 35 คน มูลค่าดีล 680,000 บาท\n- ข้อโต้แย้งหลัก: คุณวิชัยแจ้งว่าราคาสูงกว่าคู่แข่งประมาณ 20% ต้องขอเทียบ 3 เจ้าและขอเครดิตเทอม 60 วัน\n- จุดที่เสียเปรียบ: เซลส์ยังไม่ได้ยื่นตาราง Total Cost + สิทธิ์หักภาษี 200% และยังไม่ได้ขอนัด Executive Brief 10 นาทีกับ MD\n- ขั้นถัดไป: ส่งตารางเทียบ Total Cost 1 หน้าภายในพรุ่งนี้ 11:00 น. และขอนัดคุยร่วมกับ MD วันพฤหัสนี้'
+      },
+      {
+        id: 'call_dev_02',
+        company: 'AuraMed Wellness Clinic (6 สาขา)',
+        contact: 'คุณหมอเอม (เจ้าของคลินิก)',
+        repId: 'praew',
+        repName: 'แพรว (Clinic)',
+        source: 'Smart Voice Device',
+        duration: '09:15',
+        timeAgo: '42 นาทีที่แล้ว',
+        score: 74,
+        objection: 'กลัวทีมแอดมินสาขาใช้ไม่เป็น และขอรอคุยกับหุ้นส่วนวันศุกร์นี้ก่อน',
+        dealValue: 185000,
+        notes: 'บันทึกเสียงจาก Smart Voice Device คุยกับคุณหมอเอม (เจ้าของ AuraMed Wellness Clinic) 09:15 นาที\n- สนใจแพ็กเกจทีมแอดมิน 6 สาขา มูลค่า 185,000 บาท เพื่อลดเคสตอบแชทช้าและกู้ลูกค้าเก่า\n- ข้อโต้แย้งหลัก: กังวลว่าน้องๆ แอดมินจะใช้ระบบไม่เป็นและกลัวเพิ่มภาระงาน ขอเอาไปปรึกษาหุ้นส่วนก่อนวันศุกร์\n- ขั้นถัดไป: ส่งคลิปตัวอย่างการใช้งาน 2 นาที + เชิญทดลอง Workshop กับหัวหน้าแอดมิน 1 สาขาก่อนสรุปวันศุกร์ 15:00 น.'
+      },
+      {
+        id: 'call_pbx_03',
+        company: 'บจก. ไทยเฟรช ฟู้ดส์ โปรดักส์',
+        contact: 'คุณสมชาย (MD) & คุณน้ำ (HR)',
+        repId: 'nut',
+        repName: 'นัท (AE)',
+        source: 'Cloud PBX · VoIP',
+        duration: '15:08',
+        timeAgo: '1 ชม. ที่แล้ว',
+        score: 86,
+        objection: 'ขอใบเสนอราคา + โครงสร้างหักภาษี 200% เสนอบอร์ดเซ็น PO วันศุกร์',
+        dealValue: 490000,
+        notes: 'ประชุมปิดดีลผ่าน Cloud PBX กับคุณสมชาย (MD) และคุณน้ำ (HR บจก. ไทยเฟรช ฟู้ดส์ โปรดักส์) 15:08 นาที\n- ทีมขาย 15 คนพร้อมเริ่มแพ็กเกจ Corporate มูลค่า 490,000 บาท\n- คุณสมชายพอใจเรื่อง ROI และการใช้คู่กับ Google Sheets เดิมได้ทันที\n- เงื่อนไขอนุมัติ: ขอส่งใบเสนอราคา + ใบกำกับภาษีหัก 200% ภายในวันนี้ 17:00 น. เพื่อเซ็น PO วันศุกร์และ Kick-off อังคารหน้า'
+      },
+      {
+        id: 'call_dev_04',
+        company: 'บจก. เมโทร แพ็คเกจจิ้ง',
+        contact: 'คุณกิตติ (ผจก.ฝ่ายขาย)',
+        repId: 'min',
+        repName: 'มิน (SDR)',
+        source: 'Thai Cloud Call Center',
+        duration: '03:22',
+        timeAgo: '2 ชม. ที่แล้ว',
+        score: 58,
+        objection: 'ตอนนี้ติดสัญญา CRM เจ้าเดิมอยู่ ยังไม่รีบเปลี่ยนครับ ส่งเมลไว้ก่อน',
+        dealValue: 240000,
+        notes: 'สายโทรออก Outbound ผ่าน Thai Cloud Call Center กับคุณกิตติ (ผจก.ฝ่ายขาย บจก. เมโทร แพ็คเกจจิ้ง) 03:22 นาที\n- ลูกค้ามีทีมขาย 12 คน ประเมินมูลค่า 240,000 บาท\n- ข้อโต้แย้งหลัก: ติดสัญญา CRM เจ้าเดิมอยู่ ยังไม่รีบเปลี่ยน และขอให้ส่งข้อมูลทางอีเมลแทน\n- จุดที่ต้องแก้: เซลส์ยังไม่ได้อธิบายว่าใช้ประกบ CRM เดิมได้ทันทีโดยไม่ต้องย้ายระบบ และยังไม่ได้ขอเวลานัด Demo 10 นาที'
+      }
+    ];
+
+    function openRep1on1FromCommandCenter(repId) {
+      const rep = COACHING_REPS.find(r => r.id === repId) || COACHING_REPS[0];
+      renderM10Coaching(rep.id);
+      switchModule('m10');
+      showToast(`เปิดแผน 1-on-1 Coaching ของ ${rep.name} เรียบร้อย!`, 'success');
+    }
+
+    function openFeedCallInM05(callId) {
+      const item = LIVE_CALL_FEED.find(c => c.id === callId);
+      if (!item) return;
+      document.getElementById('m05Deal').value = `${item.company} (${item.contact})`;
+      document.getElementById('m05Owner').value = item.repName;
+      document.getElementById('m05Notes').value = item.notes;
+      document.getElementById('recStatusBadge').textContent = `ซิงก์จาก ${item.source} (${item.duration})`;
+      document.getElementById('recSttNotice').textContent = `โหลดสายอัตโนมัติของ ${item.repName} จาก ${item.source} สำเร็จ — สร้าง Formal MoM และพร้อมอัปเดต CRM ทันที`;
+      runM05Generator();
+      goM05Step(2);
+      switchModule('m05');
+      showToast(`เปิด MoM สาย "${item.company}" ใน Module 05 เรียบร้อย!`, 'success');
+    }
+
+    function launchFeedCallRematch(callId) {
+      const item = LIVE_CALL_FEED.find(c => c.id === callId);
+      if (!item) return;
+      const momData = generateM05Smart(`${item.company} (${item.contact})`, item.repName, item.notes);
+      appState.m05LastData = momData;
+      launchRolePlayRematchFromM05(momData);
+    }
+
+    function buildTeamMktBriefText() {
+      const b = getEffectiveBrain();
+      const lines = TEAM_OBJECTION_HEATMAP.map((o, idx) =>
+        `${idx + 1}. ${o.label} (${o.pct}% · ${o.count} สาย) → แนะ MKT ทำ: ${o.action}`
+      ).join('\n');
+      return `[บรีฟแก้จุดอ่อนทีมขายส่งทีม Marketing — ${b.company}]\nสรุปจากสายขายจริง 24 สายสัปดาห์นี้ (Team Pipeline ฿6.07M):\n${lines}\n\nเป้าหมาย: ทำคอนเทนต์ Retargeting / Sales Collateral 1 หน้า ปิดข้อโต้แย้ง Top 2 (65% ของสายทั้งหมด) ให้ทีมขายใช้ปิดดีลสัปดาห์หน้า`;
+    }
+
+    function buildExecTeamSummaryText() {
+      const rows = COMMAND_CENTER_TEAM.map(r => {
+        const sc = r.id === 'nut' && appState.m06.turns > 0 ? appState.m06.lastOverall : r.rpBase;
+        return `- ${r.name}: Pipeline ${fmtTHB(r.pipeline)} | Win Rate ${r.winRate} | Role-Play ${sc}/100 (${sc >= 80 ? 'PASS' : 'NEEDS DRILL'}) | ${r.calls} สาย`;
+      }).join('\n');
+      return `[Executive Live Team Command Summary]\nActive Reps: 4 คน | Team Pipeline: ฿6.07M | Avg Role-Play: 71/100 | Auto-Captured Calls: 24 สาย\n\nLeaderboard:\n${rows}\n\nTop Team Objection: ราคาแพงกว่าคู่แข่ง (38%) & รอประชุมบอร์ด/CEO (27%)`;
+    }
+
+    function renderM11CommandCenter() {
+      const kpiGrid = document.getElementById('m11KpiGrid');
+      const lbBody = document.getElementById('m11LeaderboardBody');
+      const heatBody = document.getElementById('m11HeatmapBody');
+      const feedBody = document.getElementById('m11CallFeedBody');
+      if (!kpiGrid || !lbBody || !heatBody || !feedBody) return;
+
+      const reps = COMMAND_CENTER_TEAM.map(r => {
+        const score = r.id === 'nut' && appState.m06.turns > 0 ? appState.m06.lastOverall : r.rpBase;
+        return { ...r, score };
+      });
+      const totalPipeline = reps.reduce((s, r) => s + r.pipeline, 0);
+      const avgScore = Math.round(reps.reduce((s, r) => s + r.score, 0) / reps.length);
+      const passedCount = reps.filter(r => r.score >= 80).length;
+      const totalCalls = reps.reduce((s, r) => s + r.calls, 0);
+      const pipelineShort = `฿${(totalPipeline / 1000000).toFixed(2)}M`;
+
+      kpiGrid.innerHTML = `
+        <div class="kpi-card" style="--kpi-accent:linear-gradient(90deg,#1D4ED8,#38BDF8);">
+          <div class="kpi-head-row">
+            <span class="kpi-label">Active Reps</span>
+            <span class="kpi-icon-box sapphire" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+          </div>
+          <div class="kpi-value tabular">${reps.length} คน</div>
+          <div class="kpi-meta"><span class="sdot sdot-ok"></span>ออนไลน์ครบทีม 100%</div>
+        </div>
+
+        <div class="kpi-card" style="--kpi-accent:linear-gradient(90deg,#059669,#34D399);">
+          <div class="kpi-head-row">
+            <span class="kpi-label">Team Pipeline</span>
+            <span class="kpi-icon-box emerald" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/></svg></span>
+          </div>
+          <div class="kpi-value tabular">${pipelineShort}</div>
+          <div class="kpi-meta tabular">รวม ${fmtTHB(totalPipeline)} จาก 4 เซลส์</div>
+        </div>
+
+        <div class="kpi-card" style="--kpi-accent:linear-gradient(90deg,#D97706,#FBBF24);">
+          <div class="kpi-head-row">
+            <span class="kpi-label">Avg Role-Play Score</span>
+            <span class="kpi-icon-box amber" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
+          </div>
+          <div class="kpi-value tabular">${avgScore}/100</div>
+          <div class="kpi-meta tabular">ผ่านเกณฑ์ ≥80 แล้ว ${passedCount}/${reps.length} คน</div>
+        </div>
+
+        <div class="kpi-card" style="--kpi-accent:linear-gradient(90deg,#0284C7,#2563EB);">
+          <div class="kpi-head-row">
+            <span class="kpi-label">Auto-Captured Calls</span>
+            <span class="kpi-icon-box sapphire" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          </div>
+          <div class="kpi-value tabular">${totalCalls} สาย</div>
+          <div class="kpi-meta">สัปดาห์นี้ · Cloud PBX + Smart Voice</div>
+        </div>
+      `;
+
+      lbBody.innerHTML = reps.map(r => {
+        const passed = r.score >= 80;
+        const barColor = passed ? 'linear-gradient(90deg,#059669,#10B981)' : r.score >= 70 ? 'linear-gradient(90deg,#2563EB,#38BDF8)' : 'linear-gradient(90deg,#D97706,#F59E0B)';
+        return `
+          <tr>
+            <td>
+              <div class="cc-rep-cell">
+                <span class="cc-avatar ${r.tone}">${esc(r.initials)}</span>
+                <div>
+                  <div class="cc-rep-name">${esc(r.name)}</div>
+                  <div class="cc-rep-role">${esc(r.role)}</div>
+                </div>
+              </div>
+            </td>
+            <td class="tabular" style="font-weight:700;color:#0F172A;">${fmtTHB(r.pipeline)}</td>
+            <td class="tabular" style="font-weight:700;color:#1D4ED8;">${esc(r.winRate)}</td>
+            <td>
+              <div class="cc-score-inline">
+                <strong class="tabular" style="font-size:13px;color:${passed ? '#047857' : '#0F172A'};">${r.score}/100</strong>
+                <div class="cc-mini-track"><div class="cc-mini-fill" style="width:${r.score}%;background:${barColor};"></div></div>
+              </div>
+            </td>
+            <td>
+              <span class="badge ${passed ? 'badge-emerald' : 'badge-amber'}">${passed ? 'PASS ≥80' : 'NEEDS DRILL'}</span>
+            </td>
+            <td class="tabular" style="font-weight:600;color:#334155;">${r.calls} สาย</td>
+            <td style="text-align:right;">
+              <button class="btn btn-xs btn-primary m11-open-1on1-btn" type="button" data-open-rep="${r.id}">เปิดแผน 1-on-1</button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      lbBody.querySelectorAll('.m11-open-1on1-btn').forEach(btn => {
+        btn.addEventListener('click', () => openRep1on1FromCommandCenter(btn.dataset.openRep));
+      });
+
+      heatBody.innerHTML = TEAM_OBJECTION_HEATMAP.map((o, idx) => `
+        <div class="cc-heat-row">
+          <div class="cc-heat-head">
+            <span class="cc-heat-label"><span class="cc-heat-rank">${idx + 1}</span><span>${esc(o.label)}</span></span>
+            <span class="cc-heat-pct tabular">${o.pct}%</span>
+          </div>
+          <div class="cc-heat-track">
+            <div class="cc-heat-fill" style="width:${Math.max(12, Math.round((o.pct / 40) * 100))}%;"></div>
+          </div>
+          <div class="cc-heat-meta">
+            <span class="tabular">พบ ${o.count} สายจาก 24 สาย</span>
+            <span style="color:#1E40AF;font-weight:600;">${esc(o.action)}</span>
+          </div>
+        </div>
+      `).join('');
+
+      feedBody.innerHTML = LIVE_CALL_FEED.map(c => {
+        const scoreCls = c.score >= 80 ? 'badge-emerald' : c.score >= 70 ? 'badge-blue' : 'badge-amber';
+        return `
+          <div class="cc-feed-item">
+            <div class="cc-feed-top">
+              <div>
+                <div class="cc-feed-company">${esc(c.company)}</div>
+                <div class="cc-feed-sub">
+                  <span>${esc(c.repName)}</span>
+                  <span>·</span>
+                  <span>${esc(c.contact)}</span>
+                  <span>·</span>
+                  <span class="tabular">${esc(c.duration)} (${esc(c.timeAgo)})</span>
+                </div>
+              </div>
+              <span class="badge ${scoreCls} tabular">Call ${c.score}/100</span>
+            </div>
+            <div class="cc-feed-obj"><strong>ประเด็น/ข้อโต้แย้งหลัก:</strong> ${esc(c.objection)}</div>
+            <div class="cc-feed-actions">
+              <span class="cc-source-tag">${esc(c.source)}</span>
+              <div style="display:flex;gap:7px;flex-wrap:wrap;">
+                <button class="btn btn-xs m11-feed-mom-btn" type="button" data-feed-mom="${c.id}">ดู MoM</button>
+                <button class="btn btn-xs btn-primary m11-feed-rematch-btn" type="button" data-feed-rematch="${c.id}">ซ้อมแก้มือ</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      feedBody.querySelectorAll('.m11-feed-mom-btn').forEach(btn => {
+        btn.addEventListener('click', () => openFeedCallInM05(btn.dataset.feedMom));
+      });
+      feedBody.querySelectorAll('.m11-feed-rematch-btn').forEach(btn => {
+        btn.addEventListener('click', () => launchFeedCallRematch(btn.dataset.feedRematch));
+      });
+
+      const syncLbl = document.getElementById('m11LastSyncLabel');
+      if (syncLbl) syncLbl.textContent = `อัปเดตล่าสุด: ${nowTime()} น. · ซิงก์สด`;
+    }
+
+    document.getElementById('m11CopyMktBriefBtn').addEventListener('click', () => {
+      copyText(buildTeamMktBriefText(), 'คัดลอกบรีฟแก้จุดอ่อนทีมขาย 5 ข้อโต้แย้งส่ง MKT เรียบร้อย!');
+    });
+    document.getElementById('m11CopyExecBtn').addEventListener('click', () => {
+      copyText(buildExecTeamSummaryText(), 'คัดลอกสรุป Command Center ส่งผู้บริหารเรียบร้อย!');
+    });
+    document.getElementById('m11RefreshBtn').addEventListener('click', () => {
+      renderM11CommandCenter();
+      showToast('รีเฟรชข้อมูลทีมขายและ Cloud PBX Call Feed เรียบร้อย', 'success');
+    });
+
+    /* =====================================================================
        INIT BOOTSTRAP
        ===================================================================== */
     function initApp() {
@@ -7081,6 +7659,7 @@
       evaluateM08Credit();
       renderM09TrainingQuiz();
       renderM10Coaching('nut');
+      renderM11CommandCenter();
       renderNoticesAndDashboard();
 
       const hash = window.location.hash.replace('#', '');
