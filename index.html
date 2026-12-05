@@ -1066,6 +1066,119 @@
       .status-dot-pill, #openNoticeBtn { display: none; }
     }
 
+    /* License Tier Badge (Non-Blocking Crystal Pill) */
+    .brand-sub-row { display: flex; align-items: center; gap: 6px; margin-top: 1px; }
+    .tier-badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 1.5px 7px; border-radius: 999px;
+      font-size: 10px; font-weight: 700; line-height: 1.45;
+      letter-spacing: 0.02em; cursor: pointer; border: 1px solid transparent;
+      transition: all 150ms ease; white-space: nowrap; flex-shrink: 0;
+      font-family: inherit;
+    }
+    .tier-badge.tier-demo {
+      background: rgba(37, 99, 235, 0.09); color: #1D4ED8;
+      border-color: rgba(37, 99, 235, 0.22);
+    }
+    .tier-badge.tier-demo:hover { background: rgba(37, 99, 235, 0.16); border-color: #2563EB; }
+    .tier-badge.tier-pro {
+      background: rgba(16, 185, 129, 0.12); color: #047857;
+      border-color: rgba(16, 185, 129, 0.34);
+    }
+    .tier-badge.tier-pro:hover { background: rgba(16, 185, 129, 0.2); border-color: #059669; }
+    .tier-badge.tier-corp {
+      background: var(--crystal-grad); color: #FFFFFF;
+      border-color: rgba(29, 78, 216, 0.3);
+      box-shadow: 0 4px 10px -3px rgba(37, 99, 235, 0.42);
+    }
+    .tier-badge.tier-corp:hover { filter: brightness(1.06); }
+
+    /* Module 05 Plaud-Killer Call Scorecard & Rematch Bridge */
+    .m05-coach-card {
+      position: relative; overflow: hidden;
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.96) 0%, rgba(239, 246, 255, 0.92) 100%);
+      border: 1px solid rgba(37, 99, 235, 0.24);
+      border-radius: 16px; padding: 16px 18px; margin-bottom: 13px;
+      box-shadow: 0 14px 32px -12px rgba(29, 78, 216, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+    .m05-coach-card::before {
+      content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+      background: var(--crystal-grad);
+    }
+    .m05-coach-grid {
+      display: grid; grid-template-columns: minmax(210px, 0.85fr) minmax(0, 1.35fr);
+      gap: 16px; align-items: stretch;
+    }
+    .m05-score-panel {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(37, 99, 235, 0.14);
+      border-radius: 13px; padding: 13px 14px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+    }
+    .m05-score-top { display: flex; align-items: center; gap: 12px; }
+    .m05-ring-wrap { position: relative; width: 70px; height: 70px; flex-shrink: 0; }
+    .m05-ring-svg { width: 70px; height: 70px; transform: rotate(-90deg); }
+    .m05-ring-bg { fill: none; stroke: rgba(37, 99, 235, 0.12); stroke-width: 6.5; }
+    .m05-ring-fg { fill: none; stroke-width: 6.5; stroke-linecap: round; transition: stroke-dashoffset 420ms ease; }
+    .m05-ring-center {
+      position: absolute; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+    }
+    .m05-ring-num { font-size: 20px; font-weight: 800; color: #0F172A; line-height: 1; }
+    .m05-ring-sub { font-size: 9.5px; color: #64748B; margin-top: 2px; font-weight: 600; }
+    .m05-mini-bars { display: flex; flex-direction: column; gap: 6px; }
+    .m05-mini-row { display: flex; flex-direction: column; gap: 3px; }
+    .m05-mini-head { display: flex; justify-content: space-between; font-size: 11.2px; font-weight: 600; color: #475569; }
+    .m05-mini-track { height: 6px; border-radius: 999px; background: rgba(37, 99, 235, 0.1); overflow: hidden; }
+    .m05-mini-fill { height: 100%; border-radius: 999px; }
+
+    .m05-disadv-panel {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(244, 63, 94, 0.22);
+      border-radius: 13px; padding: 13px 15px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+    }
+    .m05-disadv-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+    }
+    .m05-disadv-title {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-size: 13.5px; font-weight: 700; color: #BE123C;
+    }
+    .m05-obj-quote {
+      padding: 8px 11px; border-radius: 10px;
+      background: rgba(244, 63, 94, 0.06); border: 1px solid rgba(244, 63, 94, 0.18);
+      font-size: 12.2px; color: #881337; line-height: 1.55;
+    }
+    .m05-disadv-list {
+      margin: 0; padding-left: 17px; font-size: 12.3px; color: #334155;
+      line-height: 1.58; display: flex; flex-direction: column; gap: 4px;
+    }
+    .m05-rematch-btn {
+      width: 100%; padding: 10px 16px; font-size: 13.2px; font-weight: 700;
+      border-radius: 11px; letter-spacing: -0.005em;
+    }
+
+    /* Module 06 Active Rematch Banner */
+    .rematch-banner {
+      background: linear-gradient(135deg, rgba(239, 246, 255, 0.96) 0%, rgba(255, 255, 255, 0.98) 100%);
+      border: 1.5px solid rgba(37, 99, 235, 0.36);
+      border-radius: 15px; padding: 13px 16px;
+      box-shadow: 0 12px 28px -10px rgba(37, 99, 235, 0.22);
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .rematch-banner-meta { flex: 1; min-width: 240px; }
+    .rematch-obj-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      margin-top: 6px; padding: 5px 10px; border-radius: 9px;
+      background: rgba(244, 63, 94, 0.08); border: 1px solid rgba(244, 63, 94, 0.22);
+      color: #9F1239; font-size: 12.2px; font-weight: 600; line-height: 1.5;
+    }
+
+    @media (max-width: 780px) {
+      .m05-coach-grid { grid-template-columns: 1fr; }
+    }
+
   </style>
 </head>
 <body>
@@ -1076,7 +1189,10 @@
         <div class="brand-logo" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/><line x1="12" x2="12" y1="22" y2="15.5"/><polyline points="22 8.5 12 15.5 2 8.5"/><polyline points="2 15.5 12 8.5 22 15.5"/></svg></div>
         <div class="brand-text">
           <div class="brand-title">Sales Co-Pilot</div>
-          <div class="brand-sub">Crystal OS · Kie.ai</div>
+          <div class="brand-sub-row">
+            <span class="brand-sub">Crystal OS</span>
+            <button class="tier-badge tier-demo" id="sidebarTierBadge" type="button" title="สิทธิ์การใช้งานปัจจุบัน — คลิกเพื่อจัดการ License Key">Demo</button>
+          </div>
         </div>
       </div>
 
@@ -1177,7 +1293,7 @@
             <span class="icon-dot-badge tabular" id="topNoticeBadge">0</span>
           </button>
 
-          <button class="icon-circle-btn" id="openSettingsBtn" type="button" title="ตั้งค่า Kie.ai API" aria-label="ตั้งค่า Kie.ai API">
+          <button class="icon-circle-btn" id="openSettingsBtn" type="button" title="ตั้งค่า Kie.ai &amp; สิทธิ์การใช้งาน (Demo)" aria-label="ตั้งค่า Kie.ai และสิทธิ์การใช้งาน">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>
             <span class="icon-live-dot" id="modeDot" aria-hidden="true"></span>
             <span id="modePillBtn" style="display:none;"><span id="modeText">Smart Thai Demo</span></span>
@@ -2202,6 +2318,9 @@
             </div>
           </details>
 
+          <!-- REAL-CALL REMATCH CONTEXT BANNER (PRE-LOADED FROM MODULE 05) -->
+          <div id="m06RematchBanner" style="display:none;margin-bottom:14px;"></div>
+
           <!-- 4 BUYER SENIORITY LEVEL PERSONAS -->
           <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;">
             <span style="font-size:12.5px;font-weight:700;color:var(--text-secondary);">เลือกคู่ซ้อมตาม Buyer Level (4 ระดับอำนาจตัดสินใจ):</span>
@@ -2495,8 +2614,37 @@
   <div class="modal-backdrop" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
     <div class="modal-card">
       <div class="modal-header">
-        <h2 class="modal-title" id="settingsModalTitle">⚙️ ตั้งค่า AI Engine (Default: Kie.ai API)</h2>
+        <div style="display:flex;align-items:center;gap:9px;flex-wrap:wrap;">
+          <h2 class="modal-title" id="settingsModalTitle" style="display:inline-flex;align-items:center;gap:8px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>
+            <span>ตั้งค่า Kie.ai &amp; สิทธิ์การใช้งาน</span>
+          </h2>
+          <span class="tier-badge tier-demo" id="modalTierBadge" style="cursor:default;">Demo</span>
+        </div>
         <button class="btn btn-xs btn-ghost" type="button" data-close-modal="settingsModal">✕ ปิด</button>
+      </div>
+
+      <!-- OPTIONAL LICENSE KEY & TIER BADGE (NON-BLOCKING FOR DEMO) -->
+      <div class="output-section" id="licenseSection" style="margin-bottom:13px;border-color:rgba(37,99,235,0.22);background:linear-gradient(135deg, rgba(239,246,255,0.88), rgba(255,255,255,0.94));">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+          <div style="display:flex;align-items:center;gap:7px;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+            <strong style="font-size:13.2px;color:#0F172A;">สิทธิ์การใช้งาน (License Key · ไม่บังคับ)</strong>
+            <button class="help-tip-btn" type="button" data-help="settings_license" aria-label="คำอธิบาย License Key">?</button>
+          </div>
+          <span class="card-sub">เปิดใช้งานฟรีทันทีในโหมด Demo ไม่มีหน้าล็อก</span>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+          <input class="input" id="cfgLicenseKey" type="text" placeholder="ใส่ License Key เช่น DEMO-2026, SALES-PRO-2026, B2B-CORP-2026" autocomplete="off" style="flex:1;min-width:210px;text-transform:uppercase;font-family:var(--font-mono);font-size:12.5px;" />
+          <button class="btn btn-primary btn-sm" id="verifyLicenseBtn" type="button">ตรวจสอบสิทธิ์</button>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px;">
+          <span style="font-size:11.2px;color:#64748B;font-weight:600;">คีย์ทดสอบด่วน:</span>
+          <button class="chip" type="button" data-license-sample="DEMO-2026" style="padding:2px 9px;font-size:11px;">DEMO-2026</button>
+          <button class="chip" type="button" data-license-sample="SALES-PRO-2026" style="padding:2px 9px;font-size:11px;">SALES-PRO-2026 (SME Pro)</button>
+          <button class="chip" type="button" data-license-sample="B2B-CORP-2026" style="padding:2px 9px;font-size:11px;">B2B-CORP-2026 (B2B Corp)</button>
+        </div>
+        <div id="licenseVerifyResult"></div>
       </div>
 
       <div class="output-section" style="margin-bottom:13px;">
@@ -2638,6 +2786,13 @@
     const K_BRAIN = 'ai_sales_business_brain_v1';
     const K_PIPE = 'ai_sales_pipeline_v2';
     const K_WEBHOOK = 'ai_sales_crm_webhook_v1';
+    const K_LICENSE = 'ai_sales_license_v1';
+
+    const LICENSE_LOCAL_MAP = {
+      'DEMO-2026': { tier: 'demo', label: 'Demo' },
+      'SALES-PRO-2026': { tier: 'pro', label: 'SME Pro' },
+      'B2B-CORP-2026': { tier: 'corp', label: 'B2B Corp' }
+    };
 
     const DEFAULT_BRAIN = {
       sellerName: 'นัท (Sales Strategist)',
@@ -2663,6 +2818,7 @@
     const appState = {
       activeModule: 'm00',
       hasLocalProxy: false,
+      hasAuthApi: false,
       cfg: loadJSON(K_CFG, {
         provider: 'kie',
         apiKey: localStorage.getItem('kie_api_key') || '',
@@ -2670,6 +2826,7 @@
         baseUrl: localStorage.getItem('kie_base_url') || 'https://api.kie.ai/v1/chat/completions'
       }),
       brain: loadJSON(K_BRAIN, { saved: false }),
+      license: loadJSON(K_LICENSE, { key: '', tier: 'demo', label: 'Demo', verifiedVia: 'default', message: '' }),
       m01LastData: null,
       m04Deals: loadJSON(K_PIPE, []),
       m04Filter: 'all',
@@ -2680,6 +2837,7 @@
       m06: {
         callMode: 'closing', // 'closing' | 'cold'
         personaId: 'c_level',
+        rematchContext: null,
         turns: 0,
         maxTurns: 6,
         messages: [],
@@ -2754,8 +2912,10 @@
        KIE.AI PRIMARY ENGINE + LOCAL PROXY AUTO-DETECTION (#31)
        ===================================================================== */
     async function detectLocalProxy() {
-      if (window.location.protocol === 'file:') {
+      const host = window.location.hostname || '';
+      if (window.location.protocol === 'file:' || host.endsWith('github.io')) {
         appState.hasLocalProxy = false;
+        appState.hasAuthApi = false;
         updateProxyBadge();
         return;
       }
@@ -2764,9 +2924,11 @@
         if (res.ok) {
           const data = await res.json();
           appState.hasLocalProxy = Boolean(data && data.ok);
+          appState.hasAuthApi = Boolean(data && data.endpoints && data.endpoints.verify);
         }
       } catch (e) {
         appState.hasLocalProxy = false;
+        appState.hasAuthApi = false;
       }
       updateProxyBadge();
     }
@@ -2988,6 +3150,24 @@
         when: 'ตรวจเช็กความถูกต้องแล้วส่งให้ลูกค้ายืนยันใน LINE/Email หรือส่งต่อเข้าโมดูล 02',
         result: 'คัดลอก/ดาวน์โหลด .md และกดปุ่มสีเหลืองเพื่อส่งดีลนี้ไปวางแผนตามต่อในโมดูล 02 ทันที'
       },
+      m05_rematch: {
+        title: 'Call Scorecard & ซ้อมแก้มือสายนี้ใน Role-Play',
+        what: 'ประเมินคะแนนการคุยจริง (0–100) ชี้จุดที่เสียเปรียบในสาย และดึงชื่อดีล ระดับผู้ซื้อ และข้อโต้แย้งหลักส่งเข้าสนามซ้อม Role-Play อัตโนมัติ',
+        when: 'ใช้ทันทีหลังสร้าง MoM เมื่อพบว่าสายจริงยังมีจุดติดขัดหรือถูกต่อรอง/ชะลอการตัดสินใจ',
+        result: 'เปิด Module 06 พร้อมโหลดลูกค้าคนเดิมและข้อโต้แย้งเดิมจากสายนี้ให้ซ้อมแก้มือได้ทันทีใน 1 คลิก'
+      },
+      m06_rematch: {
+        title: 'โหมดแก้มือจากสายจริง (Real Call Rematch)',
+        what: 'ดึงบริบทจากสายประชุมจริงใน Module 05 (ชื่อดีล ผู้ติดต่อ ระดับผู้ซื้อ และข้อโต้แย้งหลัก) มาจำลองเป็นคู่ซ้อมเฉพาะเคสนี้',
+        when: 'ฝึกตอบข้อโต้แย้งที่เพิ่งเสียเปรียบในสายจริงให้ได้คะแนน ≥80/100 ก่อนโทรติดตามรอบถัดไป',
+        result: 'ลูกค้า AI จะเปิดด้วยข้อโต้แย้งจริงจากสายนั้น พร้อมประโยคทดสอบด่วนที่ออกแบบมาเฉพาะดีลนี้'
+      },
+      settings_license: {
+        title: 'License Key & สิทธิ์การใช้งาน (ไม่บังคับ)',
+        what: 'ช่องตรวจสอบ License Key ผ่าน /api/auth/verify (Cloudflare/Vercel) หรือระบบตรวจสิทธิ์ในแอปเพื่อปลดล็อกป้ายระดับ Demo / SME Pro / B2B Corp',
+        when: 'กรอกเมื่อได้รับรหัสสิทธิ์จากทีมงาน หรือกดคีย์ทดสอบด่วนเพื่อสลับดูป้ายระดับแพ็กเกจ (Demo ไม่ต้องกรอกก็ใช้งานได้ทันที)',
+        result: 'อัปเดตป้ายสิทธิ์การใช้งานทันทีโดยไม่มีหน้าล็อกขัดจังหวะการพรีเซนต์หรือเดโม'
+      },
       m05_crm: {
         title: 'Auto-Update CRM Panel (อัปเดตท่อขาย & Webhook)',
         what: 'ฟอร์มข้อมูล CRM ที่ AI กรอกให้อัตโนมัติจาก MoM พร้อมปุ่มอัปเดตลงโมดูล 04 หรือยิง Webhook เข้า CRM ภายนอก',
@@ -3156,7 +3336,10 @@
     });
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
-        closeHelpPopover();
+        if (activeHelpPopover) {
+          closeHelpPopover();
+          return;
+        }
         document.querySelectorAll('.modal-backdrop.open').forEach(m => m.classList.remove('open'));
       }
     });
@@ -3576,6 +3759,134 @@
     });
 
     /* =====================================================================
+       LICENSE KEY & TIER BADGE (NON-BLOCKING FOR C-LEVEL DEMO)
+       ===================================================================== */
+    function normalizeTierLabel(tier, rawLabel) {
+      if (tier === 'corp') return 'B2B Corp';
+      if (tier === 'pro') return 'SME Pro';
+      if (tier === 'demo') return 'Demo';
+      if (rawLabel && /corp/i.test(rawLabel)) return 'B2B Corp';
+      if (rawLabel && /pro/i.test(rawLabel)) return 'SME Pro';
+      return 'Demo';
+    }
+
+    function renderLicenseUI() {
+      const lic = appState.license || { tier: 'demo', label: 'Demo', key: '' };
+      const tier = ['demo', 'pro', 'corp'].includes(lic.tier) ? lic.tier : 'demo';
+      const label = normalizeTierLabel(tier, lic.label);
+      const cls = `tier-badge tier-${tier}`;
+
+      const sideBadge = document.getElementById('sidebarTierBadge');
+      if (sideBadge) {
+        sideBadge.textContent = label;
+        sideBadge.className = cls;
+        sideBadge.title = `สิทธิ์การใช้งาน: ${label}${lic.key ? ` (${lic.key})` : ''} — คลิกเพื่อจัดการ License Key`;
+      }
+      const modalBadge = document.getElementById('modalTierBadge');
+      if (modalBadge) {
+        modalBadge.textContent = label;
+        modalBadge.className = cls;
+      }
+      const settingsBtn = document.getElementById('openSettingsBtn');
+      if (settingsBtn) {
+        settingsBtn.title = `ตั้งค่า Kie.ai & สิทธิ์การใช้งาน (${label})`;
+      }
+      document.querySelectorAll('[data-license-sample]').forEach(btn => {
+        btn.classList.toggle('active', Boolean(lic.key) && btn.dataset.licenseSample === lic.key.toUpperCase());
+      });
+    }
+
+    function renderLicenseFeedback(ok, message, tier, label, sourceTag = '') {
+      const box = document.getElementById('licenseVerifyResult');
+      if (!box) return;
+      const border = ok ? 'rgba(16,185,129,0.42)' : 'rgba(244,63,94,0.42)';
+      const bg = ok ? 'rgba(16,185,129,0.08)' : 'rgba(244,63,94,0.08)';
+      const color = ok ? '#047857' : '#BE123C';
+      const safeTier = ['demo', 'pro', 'corp'].includes(tier) ? tier : 'demo';
+      box.innerHTML = `
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:8px 11px;border-radius:10px;border:1px solid ${border};background:${bg};color:${color};font-size:12px;font-weight:600;line-height:1.5;">
+          <span>${esc(message)}${sourceTag ? ` <span style="opacity:0.75;font-weight:500;">(${esc(sourceTag)})</span>` : ''}</span>
+          ${ok ? `<span class="tier-badge tier-${safeTier}" style="cursor:default;">${esc(label)}</span>` : ''}
+        </div>
+      `;
+    }
+
+    async function verifyLicenseKey(rawKey, { silent = false } = {}) {
+      const normalized = String(rawKey || '').trim().toUpperCase();
+      if (!normalized) {
+        appState.license = { key: '', tier: 'demo', label: 'Demo', verifiedVia: 'default', message: 'กำลังใช้งานโหมด Demo ฟรี ไม่ต้องใช้ License Key' };
+        saveJSON(K_LICENSE, appState.license);
+        renderLicenseUI();
+        if (!silent) renderLicenseFeedback(true, 'สลับกลับโหมด Demo เรียบร้อย — ใช้งานได้เต็มระบบโดยไม่มีหน้าล็อก', 'demo', 'Demo', 'Default');
+        return { valid: true, tier: 'demo', label: 'Demo' };
+      }
+
+      const host = window.location.hostname || '';
+      const shouldTryAuthApi =
+        Boolean(appState.hasAuthApi) ||
+        (window.location.protocol !== 'file:' &&
+          !host.endsWith('github.io') &&
+          !appState.hasLocalProxy &&
+          host !== '127.0.0.1' &&
+          host !== 'localhost');
+
+      if (shouldTryAuthApi) {
+        try {
+          const res = await fetch('/api/auth/verify', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ licenseKey: normalized })
+          });
+          if (res.status !== 404 && res.status !== 405) {
+            const data = await res.json();
+            if (res.ok && data && data.valid) {
+              const tier = ['demo', 'pro', 'corp'].includes(data.tier) ? data.tier : 'pro';
+              const label = normalizeTierLabel(tier, data.label);
+              const msg = data.message || `ยืนยันสิทธิ์สำเร็จ (${label}) พร้อมใช้งานเต็มรูปแบบ`;
+              appState.license = { key: normalized, tier, label, verifiedVia: 'api', message: msg };
+              saveJSON(K_LICENSE, appState.license);
+              renderLicenseUI();
+              if (!silent) {
+                renderLicenseFeedback(true, msg, tier, label, '/api/auth/verify');
+                showToast(`ยืนยันสิทธิ์ ${label} สำเร็จ`, 'success');
+              }
+              return { valid: true, tier, label };
+            }
+            const errMsg = (data && data.message) || 'License Key ไม่ถูกต้องหรือหมดอายุ — แอปยังใช้งานโหมด Demo ต่อได้ทันที';
+            if (!silent) {
+              renderLicenseFeedback(false, errMsg, appState.license.tier, appState.license.label, '/api/auth/verify');
+              showToast('License Key ไม่ถูกต้อง (ยังใช้งานโหมด Demo ได้ปกติ)', 'error');
+            }
+            return { valid: false };
+          }
+        } catch (e) {
+          // Gracefully fall back to local tier verification below
+        }
+      }
+
+      const localMatch = LICENSE_LOCAL_MAP[normalized];
+      if (localMatch) {
+        const label = normalizeTierLabel(localMatch.tier, localMatch.label);
+        const msg = `ยืนยันสิทธิ์สำเร็จ (${label}) พร้อมใช้งานเต็มรูปแบบ`;
+        appState.license = { key: normalized, tier: localMatch.tier, label, verifiedVia: 'local', message: msg };
+        saveJSON(K_LICENSE, appState.license);
+        renderLicenseUI();
+        if (!silent) {
+          renderLicenseFeedback(true, msg, localMatch.tier, label, 'Local Tier Check');
+          showToast(`ปลดล็อกป้ายสิทธิ์ ${label} เรียบร้อย`, 'success');
+        }
+        return { valid: true, tier: localMatch.tier, label };
+      }
+
+      const failMsg = 'ไม่พบ License Key นี้ในระบบ (รองรับ DEMO-2026, SALES-PRO-2026, B2B-CORP-2026 หรือคีย์องค์กร) — คุณยังใช้งานโหมด Demo ได้ตามปกติ';
+      if (!silent) {
+        renderLicenseFeedback(false, failMsg, appState.license.tier, appState.license.label, 'Local Check');
+        showToast('License Key ไม่ถูกต้อง — ยังใช้งานโหมด Demo ได้ปกติ', 'error');
+      }
+      return { valid: false };
+    }
+
+    /* =====================================================================
        KIE.AI API SETTINGS MODAL (#31)
        ===================================================================== */
     function renderModePill() {
@@ -3602,11 +3913,46 @@
       presetSel.value = ['gemini-2.5-flash', 'gemini-2.5-pro', 'claude-3-5-sonnet', 'gpt-4o-mini'].includes(model) ? model : 'custom';
       document.getElementById('liveApiFields').style.display = provider === 'demo' ? 'none' : 'block';
       document.getElementById('apiTestResult').innerHTML = '';
+
+      const licInput = document.getElementById('cfgLicenseKey');
+      if (licInput) licInput.value = (appState.license && appState.license.key) || '';
+      const licBox = document.getElementById('licenseVerifyResult');
+      if (licBox) {
+        if (appState.license && appState.license.key) {
+          renderLicenseFeedback(
+            true,
+            appState.license.message || `สิทธิ์ปัจจุบัน: ${appState.license.label}`,
+            appState.license.tier,
+            appState.license.label,
+            appState.license.verifiedVia === 'api' ? '/api/auth/verify' : 'Verified'
+          );
+        } else {
+          licBox.innerHTML = '';
+        }
+      }
+      renderLicenseUI();
       updateProxyBadge();
       document.getElementById('settingsModal').classList.add('open');
     }
 
     document.getElementById('openSettingsBtn').addEventListener('click', openSettingsModal);
+    document.getElementById('sidebarTierBadge').addEventListener('click', openSettingsModal);
+    document.getElementById('verifyLicenseBtn').addEventListener('click', () => {
+      verifyLicenseKey(document.getElementById('cfgLicenseKey').value);
+    });
+    document.getElementById('cfgLicenseKey').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        verifyLicenseKey(e.target.value);
+      }
+    });
+    document.querySelectorAll('[data-license-sample]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.licenseSample;
+        document.getElementById('cfgLicenseKey').value = key;
+        verifyLicenseKey(key);
+      });
+    });
     document.getElementById('modePillBtn').addEventListener('click', openSettingsModal);
     document.getElementById('cfgProvider').addEventListener('change', (e) => {
       const v = e.target.value;
@@ -3630,11 +3976,15 @@
       showToast('ล้าง API Key แล้ว — ใช้งานด้วย Smart Thai Demo Mode อัตโนมัติ', 'success');
     });
 
-    document.getElementById('saveSettingsBtn').addEventListener('click', () => {
+    document.getElementById('saveSettingsBtn').addEventListener('click', async () => {
       const provider = document.getElementById('cfgProvider').value;
       const apiKey = document.getElementById('cfgApiKey').value.trim();
       const model = document.getElementById('cfgModelCustom').value.trim() || 'gemini-2.5-flash';
       const baseUrl = document.getElementById('cfgBaseUrl').value.trim() || 'https://api.kie.ai/v1/chat/completions';
+      const typedLicense = (document.getElementById('cfgLicenseKey').value || '').trim().toUpperCase();
+      if (typedLicense !== ((appState.license && appState.license.key) || '')) {
+        await verifyLicenseKey(typedLicense, { silent: true });
+      }
       appState.cfg = { provider, apiKey, model, baseUrl };
       saveJSON(K_CFG, appState.cfg);
       try {
@@ -3643,8 +3993,10 @@
         localStorage.setItem('kie_base_url', baseUrl);
       } catch (e) {}
       renderModePill();
+      renderLicenseUI();
       document.getElementById('settingsModal').classList.remove('open');
-      showToast(apiKey && provider !== 'demo' ? `บันทึกตั้งค่า ${provider.toUpperCase()} (${model}) เรียบร้อย` : 'บันทึกแล้ว — ทำงานด้วย Smart Thai Demo Mode จนกว่าจะใส่คีย์', 'success');
+      const tierTxt = (appState.license && appState.license.label) || 'Demo';
+      showToast(apiKey && provider !== 'demo' ? `บันทึกตั้งค่า ${provider.toUpperCase()} (${model}) · สิทธิ์ ${tierTxt}` : `บันทึกแล้ว · Smart Thai Demo Mode · สิทธิ์ ${tierTxt}`, 'success');
     });
 
     document.getElementById('testKieBtn').addEventListener('click', async () => {
@@ -4689,6 +5041,170 @@
 
     let m05RecapTab = 'line';
 
+    function analyzeCallForRematch(deal, contact, notes, valueNum, prob, stage) {
+      const text = `${deal} ${contact} ${notes}`.toLowerCase();
+      const cleanDeal = deal.split('(')[0].trim() || 'ลูกค้าองค์กร';
+      const primaryContact = (contact.split('&')[0] || contact || 'ผู้ติดต่อหลัก').trim();
+
+      let buyerLevelId = 'manager';
+      let buyerLevelLabel = 'MANAGER / VP';
+      if (/จัดซื้อ|procurement|เทียบ 3 เจ้า|เครดิตเทอม|ต่อราคา|ลดราคา/.test(text) && !/ผจก\.ฝ่ายขาย|เจ้าของ/.test(text)) {
+        buyerLevelId = 'procurement';
+        buyerLevelLabel = 'PROCUREMENT';
+      } else if (/คุณหมอ|เจ้าของ|ceo|cfo|md\b|ผู้บริหาร|กรรมการผู้จัดการ/.test(primaryContact.toLowerCase()) || (/เจ้าของ|คุณหมอ|ceo|cfo/.test(text) && !/ผจก\.ฝ่ายขาย/.test(text))) {
+        buyerLevelId = 'c_level';
+        buyerLevelLabel = 'C-LEVEL';
+      } else if (/แอดมิน|admin|น้องๆ|พนักงาน|staff/.test(primaryContact.toLowerCase())) {
+        buyerLevelId = 'end_user';
+        buyerLevelLabel = 'END-USER / STAFF';
+      } else if (/ผจก\.|ผู้จัดการ|manager|vp|หัวหน้า|ฝ่ายขาย|hr/.test(text)) {
+        buyerLevelId = 'manager';
+        buyerLevelLabel = 'MANAGER / VP';
+      } else {
+        buyerLevelId = 'c_level';
+        buyerLevelLabel = 'C-LEVEL';
+      }
+
+      const mentionsNoCrm = /ไม่อยากซื้อ crm|ไม่ย้าย crm|google sheets|excel/.test(text);
+      const mentionsMdDelay = /เสนอ md|รออนุมัติ|บอร์ด|วันศุกร์|ขอคิดดู|ขอปรึกษา/.test(text);
+      const mentionsPrice = /แพง|ลดราคา|ต่อราคา|ส่วนลด|งบ|คู่แข่ง|เทียบราคา|เทียบ 3 เจ้า/.test(text);
+      const mentionsAdoption = /แอดมิน|ใช้งาน|กลัว|ไม่ยอม|ทีมขาย|12 คน|ตอบแชท/.test(text);
+      const mentionsDeposit = /มัดจำ|โอน|ใบแจ้งหนี้/.test(text);
+
+      let mainObjection = 'ขอไปปรึกษาผู้บริหารก่อนและยังไม่มั่นใจเรื่องระยะคืนทุนจริง';
+      let disadvantages = [];
+      let buyerOpeningQuote = '';
+      let rematchChips = [];
+      let mDiscovery = 76;
+      let mObjection = 62;
+      let mValue = 71;
+      let mClosing = 68;
+
+      if (mentionsNoCrm && mentionsMdDelay) {
+        mainObjection = 'ทีมใช้ Google Sheets อยู่ ไม่อยากซื้อ CRM แพงๆ และต้องรอเสนอ MD เซ็นอนุมัติวันศุกร์ (ยังไม่ได้ล็อกสายคุยกับ MD โดยตรง)';
+        disadvantages = [
+          'ยังไม่ได้เข้าถึงผู้มีอำนาจเซ็น (MD) โดยตรง ปล่อยให้ ผจก.ฝ่ายขาย/HR นำใบเสนอราคาไปเล่าต่อเอง เสี่ยงถูกตัดงบหรือชะลอ',
+          'ลูกค้ากังวลเรื่องต้องซื้อ CRM ใหม่แพงๆ แต่ยังไม่ได้ตอกย้ำตัวเลข Total Cost และสิทธิ์หักภาษีอบรม 200% แบบเทียบให้ MD เห็นใน 1 หน้า',
+          'ยังไม่ได้ล็อกแผนนำร่อง (Pilot) แบบวัดผลได้ภายใน 14 วัน เพื่อลดความเสี่ยงก่อนเซ็น PO'
+        ];
+        buyerOpeningQuote = `ฟังดูน่าสนใจครับ แต่ทาง ${cleanDeal} ใช้ Google Sheets คุมท่อขายอยู่แล้ว ไม่อยากเสียเงินซื้อ CRM แพงๆ เพิ่ม อีกอย่างผมต้องเอาใบเสนอราคาไปเสนอ MD วันศุกร์ กลัวท่านถามว่าคุ้มทุนยังไงและเซลส์ 12 คนจะยอมใช้จริงไหม?`;
+        rematchChips = [
+          {
+            label: '💎 แก้มือแบบโปร: ไม่ต้องย้าย Google Sheets + สรุป ROI 1 หน้าให้ MD (หักภาษี 200%)',
+            text: `เข้าใจความกังวลของทีม ${cleanDeal} เลยครับ จุดเด่นคือเราเสียบใช้คู่กับ Google Sheets เดิมได้ทันทีไม่ต้องซื้อ CRM แพงๆ และเซลส์แค่อัดเสียง 15 วิระบบอัปเดตท่อขายให้เองครับ — เพื่อช่วยให้คุณเสนอ MD วันศุกร์ผ่านง่ายขึ้น ผมทำสรุป ROI 1 หน้าพร้อมสิทธิ์หักภาษีอบรม 200% และขอเข้าอธิบายให้ MD ฟังสั้นๆ 10 นาทีพรุ่งนี้ 14:00 น. สะดวกไหมครับ?`
+          },
+          {
+            label: '🎯 ล็อกดีล: เสนอนำร่องทีม 3 คน + วัดผลคืนทุนใน 45 วัน',
+            text: `รับทราบครับ เพื่อให้ MD และทีมขาย 12 คนมั่นใจ 100% เราเริ่มนำร่องกับเซลส์ตัวหลัก 3 คนใน Workshop อังคารหน้าเลยครับ ถ้าเทียบมูลค่า ${fmtTHB(valueNum)} แค่ช่วยปิดดีลค้างท่อเพิ่ม 2 ดีลก็คืนทุนแล้ว — ขอปักหมุดเช็กเอกสาร PO กับคุณและ MD วันพฤหัส 10:30 น. นะครับ`
+          },
+          {
+            label: '⚠️ กับดักที่ทำให้พลาดซ้ำ: ยอมรอใบเสนอราคาเฉยๆ หรือลดราคาทันที',
+            text: `ได้ครับ งั้นเดี๋ยวผมส่งใบเสนอราคาไปให้ก่อนแล้วกันครับ ถ้าทาง MD ติดเรื่องราคาเดี๋ยวผมลดพิเศษให้ 25% เลยครับ`
+          }
+        ];
+        mDiscovery = 78; mObjection = 61; mValue = 70; mClosing = 65;
+      } else if (mentionsPrice) {
+        mainObjection = 'ลูกค้ากดดันเรื่องราคา/งบประมาณ และเปรียบเทียบต้นทุนกับตัวเลือกที่ถูกกว่า';
+        disadvantages = [
+          'ยังไม่ได้เปลี่ยนกรอบการคุยจาก "ราคาตั้ง" ไปสู่ "Total Cost & ระยะคืนทุน (Payback Period)" ที่จับต้องได้',
+          'เสี่ยงถูกกดส่วนลดถ้ายังไม่ได้เทียบต้นทุนแฝงของคู่แข่งและสิทธิ์ลดหย่อนภาษี 200%',
+          'ยังไม่ได้ผูกเงื่อนไขการตัดสินใจกับกำหนดเวลานัดหมายรอบถัดไปอย่างชัดเจน'
+        ];
+        buyerOpeningQuote = `ทาง ${cleanDeal} ดูงบ ${fmtTHB(valueNum)} แล้วยังรู้สึกสูงกว่าเจ้าอื่นที่เทียบไว้นะครับ ถ้าคุณลดราคาลงมาไม่ได้ ผมคงขอชะลอไว้ก่อนนะครับ`;
+        rematchChips = [
+          {
+            label: '💎 แก้มือแบบโปร: เทียบ Total Cost + คืนทุนใน 45 วัน + หักภาษี 200%',
+            text: `ขอบคุณที่แจ้งตรงๆ ครับ ทาง ${cleanDeal} เทียบละเอียดแบบนี้ดีมากครับ — ขอถามสั้นๆ ว่าเจ้าที่เทียบอยู่รวมค่าอบรมทีมกับค่าลิขสิทธิ์รายปีในปีที่ 2 ด้วยไหมครับ? ของเราจ่ายครั้งเดียว ${fmtTHB(valueNum)} ไม่มีค่ารายปีและออกใบกำกับภาษีหักค่าใช้จ่ายได้ 200% คืนทุนใน 45 วันครับ`
+          },
+          {
+            label: '🎯 ปิดนัดเทียบตัวเลข 1 หน้ากับผู้มีอำนาจ',
+            text: `เพื่อไม่ให้เสียเวลา ผมขอทำตารางเทียบ Total Cost & ROI 1 หน้าให้เฉพาะเคส ${cleanDeal} ส่งเย็นนี้ และขอนัดคุยสั้นๆ 15 นาทีพรุ่งนี้ 10:30 น. เพื่อสรุปเงื่อนไขที่คุ้มที่สุด สะดวกไหมครับ?`
+          },
+          {
+            label: '⚠️ กับดักที่ทำให้พลาดซ้ำ: รีบลดราคา 25% โดยไม่ถามเหตุผล',
+            text: `ถ้าติดเรื่องราคาเดี๋ยวผมลดราคาให้ 25% เท่าคู่แข่งเลยครับ ของเจ้าอื่นระบบไม่ดีเท่าเราหรอกครับ`
+          }
+        ];
+        mDiscovery = 72; mObjection = 58; mValue = 66; mClosing = 64;
+      } else if (mentionsDeposit || mentionsAdoption) {
+        mainObjection = 'กังวลว่าทีมแอดมิน/พนักงานจะใช้งานจริงไม่ต่อเนื่อง และอยากมั่นใจความคุ้มค่าก่อนโอนมัดจำ 50%';
+        disadvantages = [
+          'แม้ลูกค้าตอบตกลงเบื้องต้น แต่ยังไม่ได้ล็อกแผน Onboarding 7 วันแรกให้ชัดเจน — เสี่ยงชะลอการโอนมัดจำ 50%',
+          'ยังไม่ได้คลายความกังวลฝั่งทีมปฏิบัติการว่า AI ช่วยลดงานน่าเบื่อ ไม่ใช่เพิ่มงานคีย์หรือมาแย่งงาน',
+          'ควรระบุตัวชี้วัดความสำเร็จ (KPI) เช่น เวลาตอบแชทและอัตราตามลูกค้าเก่า เพื่อตอกย้ำ ROI ก่อนส่งใบแจ้งหนี้'
+        ];
+        buyerOpeningQuote = `สำหรับ ${cleanDeal} ผมสนใจแพ็กเกจ ${fmtTHB(valueNum)} นะ แต่ก่อนโอนมัดจำ 50% อยากมั่นใจจริงๆ ว่าทีมแอดมินจะยอมใช้และช่วยปิดลูกค้าเก่าได้เร็วขึ้นจริงในเดือนแรก ไม่ใช่ซื้อมาแล้ววางทิ้งไว้ครับ`;
+        rematchChips = [
+          {
+            label: '💎 แก้มือแบบโปร: แผน Onboarding 7 วัน + คู่มือภาษาไทย + วัดยอดปิดซ้ำ',
+            text: `เข้าใจความกังวลของ ${cleanDeal} เลยครับ เพื่อไม่ให้ซื้อมาแล้วทีมไม่ใช้ เรามีแผนออนบอร์ดประกบทีมวันจันทร์ 10:00 น. พร้อมปุ่มคู่มือภาษาไทยทุกหน้า แอดมินไม่ต้องจำคำสั่งยากๆ และตั้งเป้าตามลูกค้าเก่ากลับมาปิดเพิ่มภายใน 14 วันครับ — ตอนนี้เคสลูกค้าเก่ากลุ่มไหนที่คุณอยากให้ทีมดึงกลับมาปิดก่อนครับ?`
+          },
+          {
+            label: '🎯 ล็อกโอนมัดจำ + ปักหมุด Kick-off ชัดเจน',
+            text: `รับทราบครับ ผมส่งใบแจ้งหนี้มัดจำ 50% พร้อมเช็กลิสต์เตรียมทีม 1 หน้าเย็นนี้ 17:00 น. และขอยืนยันรอบ Kick-off วันจันทร์ 10:00 น. เพื่อให้เริ่มเห็นผลตั้งแต่สัปดาห์แรก สะดวกให้ผมทักยืนยันหลังส่งเอกสารวันพฤหัส 10:00 น. นะครับ`
+          },
+          {
+            label: '⚠️ กับดักที่ทำให้พลาดซ้ำ: พูดว่า AI จะทำงานแทนพนักงานทั้งหมด',
+            text: `ไม่ต้องห่วงครับ ระบบ AI ของเราทำงานแทนแอดมินได้หมดเลย ช่วยลดจำนวนพนักงานได้เยอะมากครับ โอนมัดจำได้เลยครับ`
+          }
+        ];
+        mDiscovery = 79; mObjection = 68; mValue = 75; mClosing = 74;
+      } else {
+        mainObjection = 'ยังไม่ได้ตอกย้ำ ROI เฉพาะธุรกิจและยังไม่ล็อกผู้มีอำนาจตัดสินใจในนัดรอบถัดไป';
+        disadvantages = [
+          'ยังขาดตัวเลขผลลัพธ์ (ROI / Payback) ที่ผูกตรงกับขนาดทีมและมูลค่าดีล ' + fmtTHB(valueNum),
+          'ข้อตกลงขั้นถัดไปยังไม่มีการล็อกวันเวลาและผู้มีอำนาจตัดสินใจให้ครบทุกฝ่าย',
+          'ควรเตรียมประโยคคุมเกมข้อโต้แย้งเรื่องงบประมาณและระยะเวลาติดตั้งก่อนโทรรอบถัดไป'
+        ];
+        buyerOpeningQuote = `ขอบคุณสำหรับข้อมูลวันนี้ครับ แต่ทาง ${cleanDeal} ขอกลับไปพิจารณางบ ${fmtTHB(valueNum)} และเทียบกับแผนงานเดิมก่อนนะครับ ยังไม่รีบตัดสินใจตอนนี้`;
+        rematchChips = [
+          {
+            label: '💎 แก้มือแบบโปร: ถามเจาะจุดติดขัด + ผูก ROI คืนทุนเร็ว',
+            text: `ยินดีเลยครับที่ทาง ${cleanDeal} พิจารณารอบคอบ — ขอถามสั้นๆ 1 ข้อครับว่าจุดที่อยากเช็กเพิ่มมากที่สุดคือเรื่อง "ความคุ้มทุนของงบ ${fmtTHB(valueNum)}" หรือ "ความง่ายตอนทีมเอาไปใช้จริง" ครับ?`
+          },
+          {
+            label: '🎯 ล็อกนัดสั้น 15 นาทีพร้อมสรุป 1 หน้า',
+            text: `ชัดเจนครับ ผมขอส่งสรุป ROI 1 หน้าให้ทีม ${cleanDeal} เย็นนี้ และขอนัดคุยสั้นๆ 15 นาทีวันพฤหัส 10:30 น. เพื่อตอบคำถามที่ค้างอยู่ก่อนตัดสินใจ สะดวกไหมครับ?`
+          },
+          {
+            label: '⚠️ กับดักที่ทำให้พลาดซ้ำ: ปล่อยเงียบไม่นัดวันติดตาม',
+            text: `ได้ครับ ถ้าพร้อมเมื่อไหร่ทักกลับมาได้เลยนะครับ เดี๋ยวผมส่งโบรชัวร์ไว้ให้ครับ`
+          }
+        ];
+        mDiscovery = 74; mObjection = 64; mValue = 69; mClosing = 67;
+      }
+
+      const overallScore = Math.round((mDiscovery + mObjection + mValue + mClosing) / 4);
+      const grade = overallScore >= 80 ? 'A · แข็งแกร่ง' : overallScore >= 70 ? 'B+ · ใกล้ปิดได้ แต่ยังมีจุดรั่ว' : 'B · เสียเปรียบจุดสำคัญ ควรซ้อมแก้มือ';
+      const badgeClass = overallScore >= 80 ? 'badge-emerald' : overallScore >= 70 ? 'badge-blue' : 'badge-amber';
+
+      return {
+        score: overallScore,
+        grade,
+        badgeClass,
+        metrics: [
+          { label: 'Discovery & เจาะโจทย์', val: mDiscovery, color: 'linear-gradient(90deg,#2563EB,#38BDF8)' },
+          { label: 'รับมือข้อโต้แย้ง', val: mObjection, color: 'linear-gradient(90deg,#E11D48,#FB7185)' },
+          { label: 'Value & ROI Framing', val: mValue, color: 'linear-gradient(90deg,#D97706,#FBBF24)' },
+          { label: 'Closing & ล็อกผู้ตัดสินใจ', val: mClosing, color: 'linear-gradient(90deg,#059669,#34D399)' }
+        ],
+        disadvantages,
+        rematchContext: {
+          dealName: cleanDeal,
+          contactName: primaryContact,
+          buyerLevelId,
+          buyerLevelLabel,
+          mainObjection,
+          buyerOpeningQuote,
+          rematchChips,
+          dealValue: valueNum,
+          callScore: overallScore,
+          stage,
+          prob
+        }
+      };
+    }
+
     function generateM05Smart(deal, owner, notes) {
       const isGlow = (deal + notes).includes('Glow') || (deal + notes).includes('คลินิก');
       const isDemoMD = (deal + notes).includes('สยามเฟรช') || (deal + notes).includes('อนุมัติทันที');
@@ -4733,7 +5249,9 @@
         days_since_last_activity: 0, activity_log_summary: `[MoM ${today}] ${summary[0]}`
       };
 
-      return { today, deal, contact, owner, stage, valueNum, prob, leadTemp, summary, decisions, actions, nbaSummary, lineRecap, emailRecap, momMarkdown, crm };
+      const callCoaching = analyzeCallForRematch(deal, contact, notes, valueNum, prob, stage);
+
+      return { today, deal, contact, owner, stage, valueNum, prob, leadTemp, summary, decisions, actions, nbaSummary, lineRecap, emailRecap, momMarkdown, crm, callCoaching };
     }
 
     function populateCrmForm(crm) {
@@ -4772,6 +5290,12 @@
       appState.m05LastData = data;
       populateCrmForm(data.crm);
 
+      const cc = data.callCoaching || analyzeCallForRematch(data.deal, data.contact, '', data.valueNum, data.prob, data.stage);
+      const rc = cc.rematchContext;
+      const ringCircumference = 188.5;
+      const ringOffset = (ringCircumference - (cc.score / 100) * ringCircumference).toFixed(1);
+      const ringColor = cc.score >= 80 ? '#059669' : cc.score >= 68 ? '#2563EB' : '#D97706';
+
       const body = document.getElementById('m05OutputBody');
       body.innerHTML = `
         <div class="output-section" style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;">
@@ -4782,6 +5306,74 @@
           <div style="display:flex;gap:6px;align-items:center;">
             ${tempBadgeHTML(data.leadTemp)}
             <span class="badge badge-emerald tabular">${fmtTHB(data.valueNum)} · ${data.prob}%</span>
+          </div>
+        </div>
+
+        <!-- REAL CALL SCORECARD + INSTANT ROLE-PLAY REMATCH BRIDGE (PLAUD-KILLER) -->
+        <div class="m05-coach-card" id="m05CallScorecardCard">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:11px;">
+            <div style="display:flex;align-items:center;gap:8px;">
+              <span style="width:28px;height:28px;border-radius:9px;background:rgba(37,99,235,0.11);color:#2563EB;display:inline-flex;align-items:center;justify-content:center;">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+              </span>
+              <div>
+                <div style="font-size:13.8px;font-weight:700;color:#0F172A;line-height:1.3;">Call Scorecard (0–100) &amp; จุดแก้มือจากสายจริง</div>
+                <div style="font-size:11.3px;color:#64748B;">วิเคราะห์จุดอ่อนจากสายนี้แล้วส่งตรงเข้าสนามซ้อม Role-Play ใน 1 คลิก</div>
+              </div>
+              <button class="help-tip-btn" type="button" data-help="m05_rematch" aria-label="คำอธิบาย Call Scorecard และปุ่มซ้อมแก้มือ">?</button>
+            </div>
+            <span class="badge ${cc.badgeClass} tabular">${esc(cc.grade)}</span>
+          </div>
+
+          <div class="m05-coach-grid">
+            <div class="m05-score-panel">
+              <div class="m05-score-top">
+                <div class="m05-ring-wrap">
+                  <svg class="m05-ring-svg" viewBox="0 0 70 70" aria-hidden="true">
+                    <circle class="m05-ring-bg" cx="35" cy="35" r="30"></circle>
+                    <circle class="m05-ring-fg" cx="35" cy="35" r="30" stroke="${ringColor}" stroke-dasharray="${ringCircumference}" stroke-dashoffset="${ringOffset}"></circle>
+                  </svg>
+                  <div class="m05-ring-center">
+                    <span class="m05-ring-num tabular" id="m05CallScoreNum">${cc.score}</span>
+                    <span class="m05-ring-sub">/ 100</span>
+                  </div>
+                </div>
+                <div style="min-width:0;flex:1;">
+                  <div style="font-size:11.5px;font-weight:700;color:#1D4ED8;margin-bottom:2px;">คะแนนการคุยสายนี้</div>
+                  <div style="font-size:11.5px;color:#475569;line-height:1.45;">ระดับผู้ซื้อที่จับได้:<br/><strong style="color:#0F172A;">${esc(rc.buyerLevelLabel)}</strong></div>
+                </div>
+              </div>
+              <div class="m05-mini-bars">
+                ${cc.metrics.map(m => `
+                  <div class="m05-mini-row">
+                    <div class="m05-mini-head"><span>${esc(m.label)}</span><strong class="tabular">${m.val}</strong></div>
+                    <div class="m05-mini-track"><div class="m05-mini-fill" style="width:${m.val}%;background:${m.color};"></div></div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="m05-disadv-panel">
+              <div>
+                <div class="m05-disadv-head" style="margin-bottom:7px;">
+                  <span class="m05-disadv-title">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" x2="12" y1="9" y2="13"/><line x1="12" x2="12.01" y1="17" y2="17"/></svg>
+                    <span>จุดที่เสียเปรียบในสายนี้</span>
+                  </span>
+                  <span class="badge badge-blue">${esc(rc.buyerLevelLabel)}</span>
+                </div>
+                <div class="m05-obj-quote" style="margin-bottom:8px;">
+                  <strong>ข้อโต้แย้งหลักที่จับได้:</strong> ${esc(rc.mainObjection)}
+                </div>
+                <ul class="m05-disadv-list">
+                  ${cc.disadvantages.map(pt => `<li>${esc(pt)}</li>`).join('')}
+                </ul>
+              </div>
+              <button class="btn btn-primary m05-rematch-btn" type="button" id="m05RematchBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>ซ้อมแก้มือสายนี้ใน Role-Play →</span>
+              </button>
+            </div>
           </div>
         </div>
 
@@ -4828,6 +5420,8 @@
       body.querySelectorAll('.m05-chk').forEach(chk => chk.addEventListener('change', (e) => { data.actions[Number(e.target.dataset.idx)].done = e.target.checked; renderM05Output(data); }));
       body.querySelectorAll('[data-rtab]').forEach(btn => btn.addEventListener('click', () => { m05RecapTab = btn.dataset.rtab; renderM05Output(data); }));
       document.getElementById('m05CopyRecapBtn').addEventListener('click', () => copyText(m05RecapTab === 'line' ? data.lineRecap : data.emailRecap, 'คัดลอก MoM Recap แล้ว'));
+      const rematchBtn = document.getElementById('m05RematchBtn');
+      if (rematchBtn) rematchBtn.addEventListener('click', () => launchRolePlayRematchFromM05(data));
     }
 
     function runM05Generator() {
@@ -5114,7 +5708,75 @@
       grid.querySelectorAll('.persona-card').forEach(btn => btn.addEventListener('click', () => selectPersona(btn.dataset.pid)));
     }
 
-    function selectPersona(pid) {
+    function renderRematchBanner() {
+      const wrap = document.getElementById('m06RematchBanner');
+      if (!wrap) return;
+      const rc = appState.m06.rematchContext;
+      if (!rc) {
+        wrap.style.display = 'none';
+        wrap.innerHTML = '';
+        return;
+      }
+      wrap.style.display = 'block';
+      wrap.innerHTML = `
+        <div class="rematch-banner">
+          <div class="rematch-banner-meta">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+              <span class="badge badge-blue">Rematch จากสายจริง · Module 05</span>
+              <span class="badge badge-amber tabular">คะแนนสายเดิม ${rc.callScore}/100</span>
+              <span class="badge badge-emerald tabular">${esc(rc.dealValueFormatted || fmtTHB(rc.dealValue))}</span>
+              <button class="help-tip-btn" type="button" data-help="m06_rematch" aria-label="คำอธิบายโหมดแก้มือจากสายจริง">?</button>
+            </div>
+            <div style="font-size:13.8px;font-weight:700;color:#0F172A;">
+              ดีล: ${esc(rc.dealName)} &nbsp;·&nbsp; คู่ซ้อม: ${esc(rc.contactName)} <span style="color:#2563EB;">(${esc(rc.buyerLevelLabel)})</span>
+            </div>
+            <div class="rematch-obj-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+              <span><strong>ข้อโต้แย้งที่ต้องแก้มือ:</strong> ${esc(rc.mainObjection)}</span>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:7px;flex-shrink:0;">
+            <button class="btn btn-xs" type="button" id="clearRematchBtn">กลับโหมดซ้อมมาตรฐาน</button>
+          </div>
+        </div>
+      `;
+      const clearBtn = document.getElementById('clearRematchBtn');
+      if (clearBtn) {
+        clearBtn.addEventListener('click', () => {
+          appState.m06.rematchContext = null;
+          selectPersona(appState.m06.personaId);
+          showToast('สลับกลับสู่โหมด Role-Play มาตรฐานแล้ว', 'info');
+        });
+      }
+    }
+
+    function launchRolePlayRematchFromM05(data) {
+      const targetData = data || appState.m05LastData;
+      if (!targetData) return;
+      const cc = targetData.callCoaching || analyzeCallForRematch(targetData.deal, targetData.contact, '', targetData.valueNum, targetData.prob, targetData.stage);
+      const rc = cc.rematchContext;
+
+      appState.m06.callMode = 'closing';
+      const closingBtn = document.getElementById('modeClosingBtn');
+      const coldBtn = document.getElementById('modeColdBtn');
+      if (closingBtn) closingBtn.classList.add('active');
+      if (coldBtn) coldBtn.classList.remove('active');
+
+      appState.m06.rematchContext = {
+        ...rc,
+        disadvantages: cc.disadvantages,
+        dealValueFormatted: fmtTHB(targetData.valueNum)
+      };
+
+      selectPersona(rc.buyerLevelId, { preserveRematch: true });
+      switchModule('m06');
+      showToast(`เปิดสนามซ้อมแก้มือดีล "${rc.dealName}" (${rc.buyerLevelLabel}) พร้อมข้อโต้แย้งจริงเรียบร้อย!`, 'success');
+    }
+
+    function selectPersona(pid, opts = {}) {
+      if (!opts.preserveRematch) {
+        appState.m06.rematchContext = null;
+      }
       appState.m06.personaId = pid;
       appState.m06.turns = 0;
       appState.m06.scores = { m1: 50, m2: 50, m3: 50, m4: 50 };
@@ -5122,26 +5784,40 @@
       appState.m06.coachHistory = [];
 
       const p = getActivePersona();
-      const isCold = appState.m06.callMode === 'cold';
-      appState.m06.messages = [{ role: 'buyer', text: isCold ? p.openingCold() : p.openingClosing(), time: nowTime() }];
+      const rc = appState.m06.rematchContext;
+      const isCold = appState.m06.callMode === 'cold' && !rc;
+      const openingText = rc ? rc.buyerOpeningQuote : (isCold ? p.openingCold() : p.openingClosing());
+      appState.m06.messages = [{ role: 'buyer', text: openingText, time: nowTime() }];
 
+      renderRematchBanner();
       renderPersonaGrid();
       updateMetricLabelsForCallMode();
       document.getElementById('chatBuyerAvatar').textContent = p.avatar;
-      document.getElementById('chatBuyerName').textContent = `${p.name} · ${p.levelTag}`;
-      document.getElementById('chatBuyerMood').textContent = isCold ? p.moodCold : p.moodClosing;
-      document.getElementById('chatBuyerMood').className = 'badge badge-rose';
-      document.getElementById('chatBuyerGoal').textContent = isCold ? p.goalCold : p.goalClosing;
+      document.getElementById('chatBuyerName').textContent = rc
+        ? `${rc.contactName} — ${rc.dealName}`
+        : `${p.name} · ${p.levelTag}`;
+      document.getElementById('chatBuyerMood').textContent = rc
+        ? `Rematch · ข้อโต้แย้งจากสายจริง`
+        : (isCold ? p.moodCold : p.moodClosing);
+      document.getElementById('chatBuyerMood').className = rc ? 'badge badge-amber' : 'badge badge-rose';
+      document.getElementById('chatBuyerGoal').textContent = rc
+        ? `ภารกิจแก้มือ: เอาชนะข้อโต้แย้ง "${rc.mainObjection}" ให้ได้ ≥80/100`
+        : (isCold ? p.goalCold : p.goalClosing);
 
       renderQuickChips();
       renderChatMessages();
       renderScorecard(null, 0);
-      document.getElementById('liveCoachingContent').innerHTML = `<strong>แนวทางระดับ ${esc(p.levelTag)}:</strong> ${esc(p.levelCoachingNote)}`;
+      document.getElementById('liveCoachingContent').innerHTML = rc
+        ? `<strong>แผนแก้มือดีล ${esc(rc.dealName)} (${esc(rc.buyerLevelLabel)}):</strong> โฟกัสปิดช่องโหว่เรื่อง "${esc(rc.mainObjection)}" พร้อมล็อกนัดและยืนยัน ROI ชัดเจน`
+        : `<strong>แนวทางระดับ ${esc(p.levelTag)}:</strong> ${esc(p.levelCoachingNote)}`;
     }
 
     function renderQuickChips() {
       const p = getActivePersona();
-      const chips = appState.m06.callMode === 'cold' ? p.coldChips() : p.closingChips();
+      const rc = appState.m06.rematchContext;
+      const chips = (rc && Array.isArray(rc.rematchChips) && rc.rematchChips.length)
+        ? rc.rematchChips
+        : (appState.m06.callMode === 'cold' ? p.coldChips() : p.closingChips());
       const wrap = document.getElementById('quickReplyChips');
       wrap.innerHTML = chips.map((c, i) => `<button class="quick-reply-btn" type="button" data-qidx="${i}">${esc(c.label)}</button>`).join('');
       wrap.querySelectorAll('.quick-reply-btn').forEach(btn => {
@@ -5151,10 +5827,13 @@
 
     function renderChatMessages() {
       const p = getActivePersona();
+      const rc = appState.m06.rematchContext;
+      const buyerDisplayName = rc ? rc.contactName : p.name;
+      const buyerTag = rc ? rc.buyerLevelLabel : p.levelTag;
       const box = document.getElementById('chatMessages');
       document.getElementById('chatTurnBadge').textContent = `รอบที่ ${appState.m06.turns} / ${appState.m06.maxTurns}`;
       box.innerHTML = appState.m06.messages.map(m => m.role === 'buyer'
-        ? `<div class="msg-row buyer"><div class="msg-meta"><span>${p.avatar} <strong>${esc(p.name)}</strong> (${esc(p.levelTag)})</span><span class="tabular">· ${m.time}</span></div><div class="msg-bubble">${esc(m.text)}</div></div>`
+        ? `<div class="msg-row buyer"><div class="msg-meta"><span>${p.avatar} <strong>${esc(buyerDisplayName)}</strong> (${esc(buyerTag)})</span><span class="tabular">· ${m.time}</span></div><div class="msg-bubble">${esc(m.text)}</div></div>`
         : `<div class="msg-row rep"><div class="msg-meta"><span class="tabular">${m.time} ·</span><span><strong>คุณ (Sales Rep)</strong></span></div><div class="msg-bubble">${esc(m.text)}</div>${m.coachTip ? `<div class="inline-coach-chip ${m.coachWarn ? 'warn' : ''}">${esc(m.coachTip)}</div>` : ''}</div>`
       ).join('');
       box.scrollTop = box.scrollHeight;
@@ -5210,7 +5889,10 @@
       if (!hasVal) warns.push(`ยังไม่ได้เชื่อมโยงกับสิ่งที่ ${persona.levelTag} แคร์ที่สุด`);
       if (!hasClose && turnNum >= 2) warns.push('ควรปิดด้วยข้อเสนอนัดเวลาที่ชัดเจน (เช่น 15 นาที พรุ่งนี้ 10:30 น.)');
 
-      const chips = isCold ? persona.coldChips() : persona.closingChips();
+      const rc = appState.m06.rematchContext;
+      const chips = (rc && Array.isArray(rc.rematchChips) && rc.rematchChips.length)
+        ? rc.rematchChips
+        : (isCold ? persona.coldChips() : persona.closingChips());
       const rewrite = isTrap ? chips[0].text : (!hasClose ? chips[1].text : chips[0].text);
       const inlineTip = isTrap
         ? `⚠️ พลาดกับดัก ${persona.levelTag} (${delta} คะแนน): ${persona.levelCoachingNote}`
@@ -5292,8 +5974,13 @@
       typing.innerHTML = `<div class="msg-meta">${p.avatar} ${esc(p.name)} กำลังตอบกลับ...</div><div class="msg-bubble" style="color:var(--text-muted);">กำลังคิดคำโต้ตอบ...</div>`;
       box.appendChild(typing); box.scrollTop = box.scrollHeight;
 
+      const rc = appState.m06.rematchContext;
+      const llmPrompt = rc
+        ? `คุณสวมบทบาทลูกค้าจริงชื่อ ${rc.contactName} จากดีล ${rc.dealName} ระดับ ${rc.buyerLevelLabel} ที่เพิ่งคุยสายจริงและมีข้อโต้แย้งหลักคือ "${rc.mainObjection}" ตอบเป็น JSON {"buyer_reply":string,"m1":int,"m2":int,"m3":int,"m4":int,"good":string,"warn":string,"rewrite":string}`
+        : `คุณสวมบทบาทลูกค้าไทยระดับ ${p.levelTag} ชื่อ ${p.name} (${p.shortRole}) ในโหมด ${appState.m06.callMode === 'cold' ? 'Cold Call 15 วิ' : 'Discovery & Closing'} ตอบเป็น JSON {"buyer_reply":string,"m1":int,"m2":int,"m3":int,"m4":int,"good":string,"warn":string,"rewrite":string}`;
+
       const llmRes = await callPrimaryLLM(
-        `คุณสวมบทบาทลูกค้าไทยระดับ ${p.levelTag} ชื่อ ${p.name} (${p.shortRole}) ในโหมด ${appState.m06.callMode === 'cold' ? 'Cold Call 15 วิ' : 'Discovery & Closing'} ตอบเป็น JSON {"buyer_reply":string,"m1":int,"m2":int,"m3":int,"m4":int,"good":string,"warn":string,"rewrite":string}`,
+        llmPrompt,
         `คำพูดเซลส์: ${text}`,
         true
       );
@@ -5394,7 +6081,11 @@
 
     document.getElementById('chatSendBtn').addEventListener('click', () => sendRolePlayMessage());
     document.getElementById('chatInput').addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendRolePlayMessage(); } });
-    document.getElementById('m06ResetBtn').addEventListener('click', () => { selectPersona(appState.m06.personaId); showToast('รีเซ็ตสนามซ้อมแล้ว', 'info'); });
+    document.getElementById('m06ResetBtn').addEventListener('click', () => {
+      const keepRematch = Boolean(appState.m06.rematchContext);
+      selectPersona(appState.m06.personaId, { preserveRematch: keepRematch });
+      showToast(keepRematch ? 'รีเซ็ตสนามซ้อมแก้มือสายจริงแล้ว' : 'รีเซ็ตสนามซ้อมแล้ว', 'info');
+    });
 
     document.getElementById('m06FinishBtn').addEventListener('click', () => {
       const p = getActivePersona();
@@ -6377,6 +7068,7 @@
       }
       renderBusinessBrainUI();
       renderModePill();
+      renderLicenseUI();
       detectLocalProxy();
       loadM01Sample('wichai');
       loadM02Preset('quote');
