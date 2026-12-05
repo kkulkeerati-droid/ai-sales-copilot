@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>วัดระดับทีมขายของคุณใน 60 วินาที: ทีมคุณทำยอดขายรั่วไหลเดือนละกี่บาท?</title>
+  <meta name="description" content="แบบประเมินสุขภาพทีมขาย 5 ข้อใน 60 วินาที คำนวณยอดขายที่รั่วไหลต่อเดือน (บาท) จัดระดับ Funnel Hot/Warm/Cold และปลดล็อกสคริปต์ Cold Call 15 วิ + C-Level Opener ฟรี" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%231E40AF'/%3E%3Cstop offset='100%25' stop-color='%230EA5E9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M8 21l5-5 4 3 7-9' stroke='%23FFFFFF' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='24' cy='10' r='2.2' fill='%23BAE6FD'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+:root {
+      --bg-canvas: #F6FAFF;
+      --bg-surface-1: rgba(255, 255, 255, 0.86);
+      --border-subtle: rgba(37, 99, 235, 0.15);
+      --border-medium: rgba(37, 99, 235, 0.25);
+      --border-cyan: rgba(14, 165, 233, 0.36);
+      --border-emerald: rgba(5, 150, 105, 0.34);
+      --border-amber: rgba(217, 119, 6, 0.34);
+      --border-rose: rgba(225, 29, 72, 0.3);
+
+      --text-primary: #0F172A;
+      --text-secondary: #334155;
+      --text-muted: #64748B;
+      --text-dim: #94A3B8;
+
+      --cyan: #1D4ED8;
+      --cyan-soft: rgba(37, 99, 235, 0.09);
+      --emerald: #059669;
+      --emerald-light: #047857;
+      --emerald-soft: rgba(16, 185, 129, 0.1);
+      --amber: #D97706;
+      --amber-light: #B45309;
+      --amber-soft: rgba(245, 158, 11, 0.12);
+      --rose: #BE123C;
+      --rose-soft: rgba(225, 29, 72, 0.09);
+
+      --grad-crystal: linear-gradient(135deg, #1E40AF 0%, #2563EB 52%, #0EA5E9 100%);
+      --font-sans: 'IBM Plex Sans Thai', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --shadow-card: 0 14px 36px -10px rgba(29, 78, 216, 0.13), inset 0 1px 0 rgba(255, 255, 255, 0.96);
+      --shadow-float: 0 24px 60px -12px rgba(15, 23, 42, 0.22), 0 0 0 1px rgba(37, 99, 235, 0.18);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { background: var(--bg-canvas); color: var(--text-primary); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+    body {
+      margin: 0; min-height: 100vh; line-height: 1.65;
+      background:
+        radial-gradient(920px 520px at 12% -6%, rgba(37, 99, 235, 0.12), transparent 62%),
+        radial-gradient(840px 500px at 88% 4%, rgba(14, 165, 233, 0.11), transparent 60%),
+        linear-gradient(180deg, #F6FAFF 0%, #EDF4FF 50%, #FFFFFF 100%);
+      overflow-x: clip;
+    }
+    .bg-grid {
+      position: fixed; inset: 0; pointer-events: none; z-index: 0;
+      background-image:
+        linear-gradient(rgba(37, 99, 235, 0.042) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(37, 99, 235, 0.042) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse 88% 72% at 50% 10%, #000 30%, transparent 100%);
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font-family: inherit; color: inherit; }
+    button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid #2563EB; outline-offset: 2px; }
+    .tabular { font-variant-numeric: tabular-nums; }
+    .mono { font-family: var(--font-mono); }
+
+    .container { width: 100%; max-width: 960px; margin: 0 auto; padding: 0 20px; position: relative; z-index: 1; }
+
+    .navbar {
+      position: sticky; top: 0; z-index: 40;
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      background: rgba(255, 255, 255, 0.88);
+      border-bottom: 1px solid rgba(37, 99, 235, 0.14);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 66px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 0.96rem; color: #0F172A; }
+    .brand-badge {
+      padding: 3px 9px; border-radius: 999px;
+      background: #EFF6FF; border: 1px solid rgba(37, 99, 235, 0.24);
+      color: #1D4ED8; font-size: 0.72rem; font-weight: 700;
+    }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 11px 18px; border-radius: 12px; font-weight: 600; font-size: 0.92rem; line-height: 1.45;
+      border: 1px solid transparent; cursor: pointer; transition: all 160ms var(--ease);
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-primary {
+      background: var(--grad-crystal); color: #FFFFFF; font-weight: 700;
+      box-shadow: 0 8px 22px -6px rgba(37, 99, 235, 0.4);
+    }
+    .btn-primary:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 12px 28px -6px rgba(37, 99, 235, 0.5); }
+    .btn-b2b {
+      background: var(--grad-crystal); color: #FFFFFF; font-weight: 700;
+      box-shadow: 0 8px 22px -6px rgba(37, 99, 235, 0.4);
+    }
+    .btn-b2b:hover { transform: translateY(-1px); box-shadow: 0 12px 28px -6px rgba(37, 99, 235, 0.5); }
+    .btn-ghost { background: #FFFFFF; border-color: rgba(37, 99, 235, 0.2); color: #334155; }
+    .btn-ghost:hover:not(:disabled) { background: #EFF6FF; color: #0F172A; }
+    .btn-guide {
+      padding: 7px 13px; font-size: 0.83rem;
+      background: #EFF6FF; border: 1px solid rgba(37, 99, 235, 0.26); color: #1D4ED8;
+    }
+    .btn-guide:hover { background: #DBEAFE; }
+
+    .help-tip {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 20px; height: 20px; border-radius: 50%;
+      border: 1px solid rgba(37, 99, 235, 0.34); background: #FFFFFF; color: #1D4ED8;
+      font-size: 11px; font-weight: 700; cursor: pointer; flex-shrink: 0; transition: all 150ms var(--ease);
+    }
+    .help-tip:hover, .help-tip[aria-expanded="true"] { background: var(--grad-crystal); color: #FFFFFF; border-color: #1D4ED8; transform: scale(1.08); }
+    .help-popover {
+      position: fixed; z-index: 9999; width: min(340px, calc(100vw - 24px));
+      background: rgba(255, 255, 255, 0.97); backdrop-filter: blur(22px);
+      border: 1px solid rgba(37, 99, 235, 0.28); border-radius: 16px; padding: 16px 18px;
+      box-shadow: var(--shadow-float); opacity: 0; pointer-events: none; transform: translateY(6px);
+      transition: all 150ms var(--ease);
+    }
+    .help-popover.open { opacity: 1; pointer-events: auto; transform: translateY(0); }
+    .help-popover-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid rgba(37, 99, 235, 0.14); }
+    .help-popover-title { margin: 0; font-size: 0.92rem; color: #1E40AF; }
+    .help-popover-close { width: 24px; height: 24px; border-radius: 6px; border: 1px solid rgba(37, 99, 235, 0.18); background: #F8FAFC; color: #64748B; cursor: pointer; }
+    .help-list { display: grid; gap: 8px; font-size: 0.84rem; color: #334155; line-height: 1.6; }
+    .help-list strong { color: #0F172A; }
+
+    main { padding: 44px 0 80px; }
+    .hero-head { text-align: center; margin-bottom: 30px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.9); border: 1px solid rgba(37, 99, 235, 0.24);
+      color: #1D4ED8; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px;
+      box-shadow: 0 4px 14px -4px rgba(37, 99, 235, 0.12);
+    }
+    h1 { font-size: clamp(1.7rem, 3.4vw, 2.55rem); line-height: 1.28; margin: 0 auto 12px; max-width: 780px; letter-spacing: -0.02em; color: #0F172A; }
+    .text-gradient {
+      background: linear-gradient(115deg, #1E3A8A 0%, #2563EB 50%, #0284C7 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .subhead { margin: 0 auto; max-width: 650px; color: #475569; font-size: 0.98rem; }
+
+    .quiz-card {
+      background: rgba(255, 255, 255, 0.86); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(37, 99, 235, 0.18); border-radius: 24px; box-shadow: var(--shadow-card);
+      padding: 30px; position: relative; overflow: hidden;
+    }
+    .quiz-card::before {
+      content: ""; position: absolute; inset: 0 0 auto 0; height: 2px;
+      background: linear-gradient(90deg, transparent, rgba(37, 99, 235, 0.5), rgba(14, 165, 233, 0.6), transparent);
+    }
+
+    .progress-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; font-size: 0.85rem; color: #64748B; font-weight: 600; }
+    .progress-track { height: 8px; border-radius: 999px; background: rgba(37, 99, 235, 0.12); overflow: hidden; margin-bottom: 26px; }
+    .progress-fill { height: 100%; width: 20%; border-radius: 999px; background: var(--grad-crystal); transition: width 280ms var(--ease); }
+
+    .q-title { font-size: 1.32rem; font-weight: 700; margin: 0 0 8px; line-height: 1.4; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; color: #0F172A; }
+    .q-hint { margin: 0 0 20px; color: #64748B; font-size: 0.9rem; }
+
+    .options-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 22px; }
+    .opt-card {
+      padding: 16px 18px; border-radius: 15px; border: 1px solid rgba(37, 99, 235, 0.16);
+      background: #FFFFFF; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 4px;
+      transition: all 160ms var(--ease); box-shadow: 0 4px 12px -6px rgba(29, 78, 216, 0.08);
+    }
+    .opt-card:hover { border-color: #2563EB; background: #F8FAFC; transform: translateY(-1px); }
+    .opt-card.selected {
+      background: var(--grad-crystal); border-color: #1E40AF;
+      box-shadow: 0 10px 26px -6px rgba(37, 99, 235, 0.36);
+    }
+    .opt-title { font-weight: 700; font-size: 0.98rem; color: #0F172A; }
+    .opt-desc { font-size: 0.83rem; color: #64748B; line-height: 1.5; }
+    .opt-card.selected .opt-title { color: #FFFFFF; }
+    .opt-card.selected .opt-desc { color: #E0F2FE; }
+
+    .quiz-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 16px; border-top: 1px solid rgba(37, 99, 235, 0.14); }
+
+    .result-banner {
+      padding: 24px; border-radius: 18px;
+      background: linear-gradient(145deg, #FFF1F2 0%, #FFFFFF 55%, #EFF6FF 100%);
+      border: 1.5px solid rgba(225, 29, 72, 0.28); margin-bottom: 20px;
+    }
+    .temp-badge { display: inline-flex; align-items: center; gap: 7px; padding: 5px 13px; border-radius: 999px; font-size: 0.82rem; font-weight: 700; margin-bottom: 10px; }
+    .temp-hot { background: #FFE4E6; color: #BE123C; border: 1px solid rgba(225, 29, 72, 0.32); }
+    .temp-warm { background: #FEF3C7; color: #B45309; border: 1px solid rgba(217, 119, 6, 0.34); }
+    .temp-cold { background: #DBEAFE; color: #1D4ED8; border: 1px solid rgba(37, 99, 235, 0.3); }
+
+    .leak-money { font-family: var(--font-mono); font-size: clamp(2rem, 4vw, 2.9rem); font-weight: 700; color: #BE123C; line-height: 1.15; margin: 6px 0 8px; }
+
+    .result-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 22px; }
+    .stat-box { padding: 14px 16px; border-radius: 14px; background: #F6FAFF; border: 1px solid rgba(37, 99, 235, 0.15); }
+    .stat-box small { display: block; font-size: 0.76rem; color: #64748B; margin-bottom: 4px; }
+    .stat-box strong { font-family: var(--font-mono); font-size: 1.1rem; color: #0F172A; }
+
+    .script-unlock { padding: 20px; border-radius: 16px; background: #ECFDF5; border: 1px solid rgba(5, 150, 105, 0.28); margin-bottom: 22px; }
+    .script-pre {
+      margin: 12px 0; padding: 14px 16px; border-radius: 12px; background: #FFFFFF;
+      border: 1px solid rgba(5, 150, 105, 0.2); font-size: 0.9rem; color: #1E293B;
+      white-space: pre-line; line-height: 1.72;
+    }
+
+    .optin-box { padding: 20px; border-radius: 16px; background: #EFF6FF; border: 1px solid rgba(37, 99, 235, 0.24); margin-bottom: 22px; }
+    .optin-form { display: grid; grid-template-columns: 1fr 1fr auto; gap: 10px; margin-top: 12px; }
+    .optin-form input {
+      padding: 11px 13px; border-radius: 10px; border: 1px solid rgba(37, 99, 235, 0.25);
+      background: #FFFFFF; color: #0F172A; font-size: 0.9rem;
+    }
+    .optin-form input::placeholder { color: #94A3B8; }
+
+    .cta-box {
+      padding: 22px; border-radius: 18px;
+      background: linear-gradient(145deg, #EFF6FF 0%, #FFFFFF 60%, #F0F9FF 100%);
+      border: 1.5px solid rgba(37, 99, 235, 0.28);
+      display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+    }
+
+    .modal-backdrop { position: fixed; inset: 0; z-index: 120; background: rgba(15, 23, 42, 0.42); backdrop-filter: blur(10px); display: none; align-items: center; justify-content: center; padding: 20px; }
+    .modal-backdrop.open { display: flex; }
+    .modal-box { width: min(580px, 100%); max-height: calc(100vh - 40px); overflow-y: auto; background: rgba(255, 255, 255, 0.97); border: 1px solid rgba(37, 99, 235, 0.24); border-radius: 20px; padding: 24px; box-shadow: var(--shadow-float); color: #0F172A; }
+
+    .toast {
+      position: fixed; right: 20px; bottom: 22px; z-index: 200; padding: 11px 17px; border-radius: 12px;
+      background: #0F172A; border: 1px solid rgba(56, 189, 248, 0.45); color: #FFFFFF;
+      font-size: 0.88rem; font-weight: 600; opacity: 0; transform: translateY(10px); pointer-events: none; transition: all 180ms var(--ease);
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 720px) {
+      .options-grid, .result-grid, .optin-form { grid-template-columns: 1fr; }
+      .quiz-card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="sales-copilot.html" class="brand">
+        <span>AI Sales Co-Pilot</span>
+        <span class="brand-badge">60s Sales Diagnostic</span>
+      </a>
+      <div class="nav-actions">
+        <button type="button" class="help-tip" aria-label="คำอธิบายแบบประเมิน"
+          data-help-title="แบบประเมินยอดขายรั่วไหล 60 วินาที"
+          data-help-what="วิเคราะห์จุดรั่วไหลของทีมขายจาก 5 คำถามสั้นๆ พร้อมคำนวณตัวเลขเงินที่หลุดมือต่อเดือนและจัดระดับ Funnel (Hot / Warm / Cold)"
+          data-help-when="ทำก่อนตัดสินใจเลือกเครื่องมือหรือคอร์สฝึกทีมขาย เพื่อให้เห็นปัญหาก่อนลงทุน"
+          data-help-effect="ปลดล็อกสคริปต์ Cold Call 15 วิ + C-Level Opener ฟรีทันทีหลังตอบครบ 5 ข้อ">?</button>
+        <button type="button" class="btn btn-guide" id="openGuideBtn">? คู่มือหน้านี้</button>
+        <a href="sales-copilot.html" class="btn btn-ghost" style="padding:7px 13px;font-size:0.84rem;">ดูระบบ 6 โมดูล →</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="hero-head">
+        <div class="eyebrow">🎯 ฟรี Diagnostic Quiz · ปลดล็อกสคริปต์ Cold Call 15 วิ + C-Level Opener</div>
+        <h1>
+          วัดระดับทีมขายของคุณใน 60 วินาที:<br>
+          <span class="text-gradient">ทีมคุณทำยอดขายรั่วไหลเดือนละกี่บาท?</span>
+        </h1>
+        <p class="subhead">
+          ตอบ 5 คำถามหน้างานจริง เพื่อรู้ตัวเลขเงินที่หายไปจากดีลเงียบหาย &amp; ข้อโต้แย้งที่ปิดไม่ลง พร้อมรับสคริปต์เปิดสายฟรีทันที
+        </p>
+      </div>
+
+      <!-- QUIZ STAGE -->
+      <section class="quiz-card" id="quizStage">
+        <div class="progress-head tabular">
+          <span id="stepLabel">คำถามข้อที่ 1 จาก 5</span>
+          <span id="pctLabel" class="mono" style="color:var(--cyan);font-weight:700;">20%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <div id="questionArea"></div>
+
+        <div class="quiz-footer">
+          <button type="button" class="btn btn-ghost" id="prevBtn" disabled>← ย้อนกลับ</button>
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:0.8rem;color:var(--text-muted);" id="selectHint">เลือก 1 ตัวเลือกเพื่อไปต่อ</span>
+            <button type="button" class="btn btn-primary" id="nextBtn" disabled>ข้อถัดไป →</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESULT STAGE -->
+      <section class="quiz-card" id="resultStage" style="display:none;">
+        <div class="result-banner tabular">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+            <span class="temp-badge temp-hot" id="tempBadge">🔥 HOT PRIORITY — พร้อมกู้ยอดขายคืนทันที</span>
+            <button type="button" class="help-tip" aria-label="คำอธิบายเกณฑ์อุณหภูมิ Funnel"
+              data-help-title="ระบบจัดระดับ Funnel (Hot / Warm / Cold)"
+              data-help-what="ประเมินความเร่งด่วนในการอุดรูรั่วของทีมขายจากขนาดทีม อัตราดีลเงียบหาย และปัญหาหน้างาน"
+              data-help-when="ใช้ดูว่าบริษัทควรเริ่มจากรอบสด SME (5,900 บ.) หรือ Private B2B Team (49,000 บ. หักภาษี 200%)"
+              data-help-effect="แนะนำแผนแก้ปัญหาและสคริปต์ที่ตรงกับคอขวดอันดับ 1 ของคุณมากที่สุด">?</button>
+          </div>
+          <div style="font-size:0.9rem;color:var(--text-secondary);">ประมาณการยอดขายที่รั่วไหลต่อเดือน (Estimated Monthly Sales Leakage)</div>
+          <div class="leak-money" id="leakMonthly">฿245,000 / เดือน</div>
+          <div style="font-size:0.92rem;color:var(--text-secondary);">
+            คิดเป็นมูลค่าโอกาสที่หลุดมือต่อปี <strong style="color:#BE123C;" id="leakYearly">฿2,940,000 / ปี</strong> —
+            <span id="leakReason">ส่วนใหญ่รั่วไหลจากดีลเงียบหายหลังส่งราคาและไม่มีระบบซ้อมรับมือข้อโต้แย้ง</span>
+          </div>
+        </div>
+
+        <div class="result-grid tabular">
+          <div class="stat-box">
+            <small>ระดับอุณหภูมิ Funnel ของคุณ</small>
+            <strong id="statTemp">🔥 Hot Lead</strong>
+          </div>
+          <div class="stat-box">
+            <small>คอขวดอันดับ 1 ที่ต้องแก้ก่อน</small>
+            <strong id="statPain" style="font-family:var(--font-sans);font-size:0.98rem;color:var(--cyan);">C-Level &amp; Cold Call</strong>
+          </div>
+          <div class="stat-box">
+            <small>เป้ากู้ยอดคืนใน 30 วัน (+10% Lift)</small>
+            <strong id="statRecover" style="color:var(--emerald-light);">+฿147,000/ด.</strong>
+          </div>
+        </div>
+
+        <!-- UNLOCKED FREE SCRIPT -->
+        <div class="script-unlock">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+            <strong style="color:var(--emerald-light);font-size:1.02rem;">🎁 ปลดล็อกฟรี: สคริปต์ 15-Sec Cold Call &amp; C-Level Opener (ปรับตามปัญหาของคุณ)</strong>
+            <button type="button" class="btn btn-ghost" id="copyScriptBtn" style="padding:7px 12px;font-size:0.82rem;">📋 คัดลอกสคริปต์</button>
+          </div>
+          <div class="script-pre" id="unlockedScript"></div>
+        </div>
+
+        <!-- LINE OA OPT-IN -->
+        <div class="optin-box">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <strong style="color:var(--cyan);font-size:0.98rem;">📲 รับรายงานเต็ม + ชุดสคริปต์ PDF ผ่าน LINE OA ฟรี (ไม่สแปม)</strong>
+            <button type="button" class="help-tip" aria-label="คำอธิบายการรับรายงานทาง LINE"
+              data-help-title="LINE OA Opt-In รับรายงานและคู่มือ"
+              data-help-what="ส่งสรุปผลคะแนนการรั่วไหลของทีมคุณ + แผนแก้จุดอ่อน 7 วันเข้า LINE / อีเมล"
+              data-help-when="กรอกเมื่ออยากเก็บผลประเมินไว้ส่งต่อให้หุ้นส่วนหรือหัวหน้าทีมขาย"
+              data-help-effect="แสดงรหัสอ้างอิงสำหรับพิมพ์คำว่า SALES ใน LINE OA เพื่อรับไฟล์ PDF ทันที">?</button>
+          </div>
+          <form class="optin-form" id="optinForm">
+            <input type="text" id="leadName" required placeholder="ชื่อของคุณ / บริษัท" />
+            <input type="text" id="leadLine" required placeholder="LINE ID หรือ อีเมล" />
+            <button type="submit" class="btn btn-primary">ส่งรายงานฟรี</button>
+          </form>
+          <div id="optinDone" style="display:none;margin-top:10px;font-size:0.88rem;color:var(--emerald-light);font-weight:600;"></div>
+        </div>
+
+        <!-- DYNAMIC NEXT-STEP RECOMMENDATION -->
+        <div class="cta-box">
+          <div style="max-width:540px;">
+            <div style="font-size:0.8rem;font-weight:700;color:var(--emerald-light);margin-bottom:4px;" id="recTag">คำแนะนำที่เหมาะกับขนาดทีมของคุณ</div>
+            <h2 style="margin:0 0 6px;font-size:1.25rem;" id="recTitle">ติดอาวุธทีมขายด้วย AI Sales Co-Pilot + Role-Play ครบ 6 โมดูล</h2>
+            <p style="margin:0;font-size:0.9rem;color:var(--text-secondary);" id="recDesc"></p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;min-width:240px;">
+            <a href="sales-copilot.html#pricing" class="btn btn-primary" id="recPrimaryCta">ดูแพ็กเกจที่แนะนำ →</a>
+            <button type="button" class="btn btn-ghost" id="retakeBtn" style="font-size:0.84rem;">↺ ทำแบบประเมินใหม่อีกครั้ง</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Floating HelpTip Popover -->
+  <div class="help-popover" id="helpPopover" role="dialog" aria-modal="false" aria-hidden="true">
+    <div class="help-popover-head">
+      <h4 class="help-popover-title" id="hpTitle">คำอธิบาย</h4>
+      <button type="button" class="help-popover-close" id="hpClose" aria-label="ปิดคำอธิบาย">×</button>
+    </div>
+    <div class="help-list">
+      <div><strong>ส่วนนี้ทำอะไร:</strong> <span id="hpWhat"></span></div>
+      <div><strong>ใช้เมื่อไหร่:</strong> <span id="hpWhen"></span></div>
+      <div><strong>กดแล้วเกิดอะไรขึ้น:</strong> <span id="hpEffect"></span></div>
+    </div>
+  </div>
+
+  <!-- Quick Guide Modal -->
+  <div class="modal-backdrop" id="guideModal" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--border-subtle);">
+        <h3 id="guideTitle" style="margin:0;font-size:1.15rem;">วิธีใช้งานหน้านี้ (แบบประเมินยอดขายรั่วไหล 60 วิ)</h3>
+        <button type="button" class="help-popover-close" id="closeGuideBtn" aria-label="ปิดคู่มือ">×</button>
+      </div>
+      <div style="display:grid;gap:10px;font-size:0.9rem;color:var(--text-secondary);line-height:1.65;">
+        <div><strong>1. ตอบคำถาม 5 ข้อตามหน้างานจริง:</strong> เลือกขนาดทีม, อัตราปิดดีล, % ดีลที่เงียบหาย, ระบบ CRM ที่ใช้อยู่ และปัญหาใหญ่สุดของทีม</div>
+        <div><strong>2. รับผลวิเคราะห์ตัวเลขรั่วไหล (บาท/เดือน):</strong> ระบบคำนวณยอดขายที่หลุดมือพร้อมจัดระดับความเร่งด่วน (🔥 Hot / 🟠 Warm / ❄️ Cold)</div>
+        <div><strong>3. คัดลอกสคริปต์ Cold Call 15 วิ + C-Level Opener ฟรี:</strong> ปรับตามปัญหาที่คุณเลือกไว้ นำไปใช้โทรหรือทักลูกค้าจริงได้ทันที</div>
+        <div><strong>4. ไปต่อยังหน้าแพ็กเกจที่เหมาะกับขนาดทีม:</strong> ระบบแนะนำอัตโนมัติระหว่าง SME Cohort (5,900 บ.) และ B2B Corporate (49,000 บ. หักภาษี 200%)</div>
+      </div>
+      <div style="margin-top:18px;text-align:right;">
+        <button type="button" class="btn btn-primary" id="okGuideBtn">เริ่มทำแบบประเมินเลย</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      const fmtTHB = (n) => '฿' + Math.round(n).toLocaleString('th-TH');
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+      }
+
+      // HelpTip Portal
+      const pop = document.getElementById('helpPopover');
+      let activeBtn = null;
+      function closeHelp() {
+        pop.classList.remove('open');
+        pop.setAttribute('aria-hidden', 'true');
+        if (activeBtn) { activeBtn.setAttribute('aria-expanded', 'false'); activeBtn = null; }
+      }
+      function openHelp(btn) {
+        if (activeBtn === btn && pop.classList.contains('open')) return closeHelp();
+        if (activeBtn) activeBtn.setAttribute('aria-expanded', 'false');
+        activeBtn = btn;
+        btn.setAttribute('aria-expanded', 'true');
+        document.getElementById('hpTitle').textContent = btn.dataset.helpTitle || 'คำอธิบาย';
+        document.getElementById('hpWhat').textContent = btn.dataset.helpWhat || '';
+        document.getElementById('hpWhen').textContent = btn.dataset.helpWhen || '';
+        document.getElementById('hpEffect').textContent = btn.dataset.helpEffect || '';
+        pop.classList.add('open');
+        pop.setAttribute('aria-hidden', 'false');
+        const r = btn.getBoundingClientRect();
+        const pw = pop.offsetWidth, ph = pop.offsetHeight, m = 12;
+        let left = Math.max(m, Math.min(r.left + r.width / 2 - pw / 2, window.innerWidth - pw - m));
+        let top = r.bottom + 10;
+        if (top + ph > window.innerHeight - m) top = r.top - ph - 10;
+        top = Math.max(m, Math.min(top, window.innerHeight - ph - m));
+        pop.style.left = left + 'px';
+        pop.style.top = top + 'px';
+      }
+      document.addEventListener('click', (e) => {
+        const b = e.target.closest('.help-tip');
+        if (b) { e.preventDefault(); e.stopPropagation(); openHelp(b); return; }
+        if (pop.classList.contains('open') && !e.target.closest('#helpPopover')) closeHelp();
+      });
+      document.getElementById('hpClose').addEventListener('click', closeHelp);
+
+      // Guide Modal
+      const guideModal = document.getElementById('guideModal');
+      document.getElementById('openGuideBtn').addEventListener('click', () => { closeHelp(); guideModal.classList.add('open'); });
+      document.getElementById('closeGuideBtn').addEventListener('click', () => guideModal.classList.remove('open'));
+      document.getElementById('okGuideBtn').addEventListener('click', () => guideModal.classList.remove('open'));
+      guideModal.addEventListener('click', (e) => { if (e.target === guideModal) guideModal.classList.remove('open'); });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') { closeHelp(); guideModal.classList.remove('open'); }
+      });
+
+      // 5 Diagnostic Questions
+      const questions = [
+        {
+          id: 'team',
+          title: '1. ปัจจุบันทีมขาย / แอดมินปิดการขายของคุณมีกี่คน?',
+          hint: 'ใช้ประเมินปริมาณลีดต่อเดือนและเลือกแพ็กเกจที่คุ้มทุนที่สุด (SME vs B2B)',
+          help: {
+            title: 'ทำไมต้องถามขนาดทีมขาย?',
+            what: 'ใช้คำนวณปริมาณลีดรวมต่อเดือนที่ทีมดูแลอยู่ และประเมินความคุ้มค่าระหว่างแพ็กเดี่ยว SME กับแพ็กองค์กร B2B',
+            when: 'เลือกจำนวนคนที่ทำหน้าที่โทรคุย ประชุม หรือปิดแชทลูกค้าจริง',
+            effect: 'มีผลโดยตรงต่อตัวเลขยอดขายรั่วไหลและคำแนะนำแพ็กเกจในหน้าผลลัพธ์'
+          },
+          options: [
+            { val: 'solo', label: '1 คน (เจ้าของปิดเอง / เซลส์เดี่ยว)', desc: 'โฟกัสปิดไวและลดงานเอกสารหลังคุย', reps: 1, dealBase: 25000, hotPts: 15 },
+            { val: 'small', label: '2–4 คน (ทีม SME กำลังโต)', desc: 'เริ่มมีปัญหาปิดไม่เท่ากันแต่ละคน', reps: 3, dealBase: 32000, hotPts: 25 },
+            { val: 'mid', label: '5–15 คน (ทีมขาย SME / B2B เต็มรูปแบบ)', desc: 'ต้องการระบบคุม Pipeline + ซ้อม Role-Play ทั้งทีม', reps: 10, dealBase: 55000, hotPts: 35 },
+            { val: 'corp', label: '16 คนขึ้นไป (องค์กร / หลายทีม)', desc: 'ต้องการ Custom Personas + หักภาษี 200%', reps: 20, dealBase: 75000, hotPts: 40 }
+          ]
+        },
+        {
+          id: 'closeRate',
+          title: '2. อัตราปิดการขาย (Close Rate) ปัจจุบันของทีมอยู่ประมาณเท่าไหร่?',
+          hint: 'เทียบจากจำนวนลูกค้าที่คุยจริง 100 ราย ปิดโอน/เซ็นสัญญาได้กี่ราย',
+          help: {
+            title: 'อัตราปิดการขาย (Close Rate)',
+            what: 'วัดช่องว่าง (Gap) ที่ทีมขายสามารถดันยอดเพิ่มได้โดยไม่ต้องจ่ายค่ายิงแอดเพิ่ม',
+            when: 'ประเมินจากค่าเฉลี่ยย้อนหลัง 1–3 เดือนล่าสุด',
+            effect: 'ทีมที่ Close Rate ต่ำกว่า 20% มักกู้ยอดเพิ่มได้ +8% ถึง +15% หลังมี AI Role-Play'
+          },
+          options: [
+            { val: 'low', label: 'ต่ำกว่า 10% (ปิดยาก / ลีดหลุดเยอะ)', desc: 'เสียค่าแอดสูงแต่ปิดได้น้อยกว่าที่ควร', gapFactor: 0.14, hotPts: 30 },
+            { val: 'mid', label: '10% – 18% (ระดับเฉลี่ย SME ไทย)', desc: 'มีช่องว่างดันเพิ่มอีก +8–12% ได้ชัดเจน', gapFactor: 0.10, hotPts: 25 },
+            { val: 'good', label: '19% – 30% (ดีอยู่แล้วแต่อยากสเกล)', desc: 'อยากปั้นเซลส์ใหม่ให้เก่งเท่าท็อปเซลส์', gapFactor: 0.07, hotPts: 15 },
+            { val: 'unsure', label: 'ไม่เคยวัดตัวเลขชัดเจน', desc: 'ยังไม่มี Dashboard ติดตาม Win-Loss', gapFactor: 0.12, hotPts: 20 }
+          ]
+        },
+        {
+          id: 'silent',
+          title: '3. ดีลที่คุยค้างไว้หรือส่งใบเสนอราคาแล้ว "เงียบหายไป" คิดเป็นประมาณกี่ %?',
+          hint: 'เช่น ส่งราคาใน LINE หรืออีเมลแล้วลูกค้าอ่านไม่ตอบ หรือเซลส์ลืมตามหลังผ่านไป 7 วัน',
+          help: {
+            title: 'อัตราดีลเงียบหาย (Stalled Deals)',
+            what: 'ตัวชี้วัดเงินสดที่หายไปง่ายที่สุด เพราะลูกค้าสนใจแล้วแต่หลุดช่วง Follow-Up',
+            when: 'นึกถึงดีลในเดือนที่ผ่านมาที่จบลงด้วยการเงียบหาย',
+            effect: 'ใช้คำนวณยอดขายรั่วไหลที่กู้คืนได้ทันทีด้วย Module 02 + 04 + 05'
+          },
+          options: [
+            { val: 's1', label: 'น้อยกว่า 15% (ตามดีลสม่ำเสมอ)', desc: 'มีวินัยการติดตามค่อนข้างดี', leakMult: 0.7, hotPts: 10 },
+            { val: 's2', label: '15% – 30% (หลุดบ้างช่วงงานยุ่ง)', desc: 'มักเงียบหายหลังส่งใบเสนอราคา 5–7 วัน', leakMult: 1.0, hotPts: 20 },
+            { val: 's3', label: '31% – 50% (เงียบหายเกือบครึ่ง!)', desc: 'ดีลค้างท่อเพียบ เซลส์ไม่รู้จะทักต่อยังไง', leakMult: 1.35, hotPts: 30 },
+            { val: 's4', label: 'มากกว่า 50% / ไม่รู้เลยว่าค้างกี่ดีล', desc: 'หัวหน้าเพิ่งมารู้ตอนปิดยอดสิ้นเดือน', leakMult: 1.6, hotPts: 35 }
+          ]
+        },
+        {
+          id: 'crm',
+          title: '4. ปัจจุบันทีมขายเก็บข้อมูลลูกค้าและอัปเดตสถานะดีลด้วยระบบอะไร?',
+          hint: 'AI Sales Co-Pilot ของเราเป็น CRM-Agnostic ทำงานร่วมกับระบบเดิมได้ทั้งหมด',
+          help: {
+            title: 'ระบบ CRM ที่ใช้อยู่ปัจจุบัน',
+            what: 'ช่วยประเมินระดับความเสียดทานในการทำงาน (เช่น เซลส์ไม่ยอมกรอก CRM เอง)',
+            when: 'เลือกเครื่องมือหลักที่ทีมขายใช้บ่อยที่สุดทุกวัน',
+            effect: 'แสดงแนวทางเชื่อมต่ออัตโนมัติ (Google Sheets Webhook / HubSpot / Notion / R-CRM)'
+          },
+          options: [
+            { val: 'chat', label: 'LINE OA / Facebook แชท + ความจำเซลส์', desc: 'ยังไม่มีตารางรวมดีลเสี่ยงหลุดง่ายมาก', hotPts: 20 },
+            { val: 'sheets', label: 'Google Sheets / Excel', desc: 'สะดวกแต่เซลส์มักลืมอัปเดตและไม่มี Risk Alert', hotPts: 25 },
+            { val: 'crm', label: 'CRM สำเร็จรูป (HubSpot / R-CRM / Zoho)', desc: 'มีระบบแล้วแต่เซลส์ขี้เกียจกรอกหลังประชุม', hotPts: 20 },
+            { val: 'none', label: 'ยังไม่มีระบบชัดเจน / จดในสมุดโน้ต', desc: 'ต้องการระบบเริ่มไวใน 1 วันโดยไม่ซับซ้อน', hotPts: 15 }
+          ]
+        },
+        {
+          id: 'pain',
+          title: '5. ปัญหาใหญ่ที่สุดของทีมขายที่คุณอยากแก้ให้จบภายใน 30 วันนี้คือข้อไหน?',
+          hint: 'คำตอบข้อนี้จะใช้สร้างสคริปต์ Cold Call 15 วิ & C-Level Opener ฟรีให้คุณโดยเฉพาะ',
+          help: {
+            title: 'คอขวดอันดับ 1 ของทีมขาย',
+            what: 'กำหนดรูปแบบสคริปต์ฟรีที่จะปลดล็อกให้คุณในหน้าผลลัพธ์',
+            when: 'เลือกปัญหาที่ทำให้เสียยอดขายหนักที่สุดตอนนี้',
+            effect: 'ปลดล็อกสคริปต์ภาษาไทยพร้อมใช้ทันทีที่กดดูผลประเมิน'
+          },
+          options: [
+            { val: 'coldcall', label: '📞 Cold Call เปิดสายแล้วโดนวางหูใน 15 วิ', desc: 'เจอด่าน Gatekeeper หรือลูกค้าบอก "ยุ่งอยู่ ส่งเมลมา"', labelShort: 'Cold Call 15 วิแรก', hotPts: 25 },
+            { val: 'clevel', label: '👔 พูดกับ C-Level (CEO/MD) ไม่เป็น โดนตัดบท', desc: 'เซลส์เล่าแต่ฟีเจอร์ ไม่รู้จะชู ROI ให้ผู้บริหารฟังยังไง', labelShort: 'ปิดดีลระดับ C-Level', hotPts: 30 },
+            { val: 'followup', label: '🎙️ ประชุมจบแล้วเซลส์ไม่สรุป MoM ไม่กรอก CRM', desc: 'ดีลค้างท่อ ไม่มีใครตามต่อจนลูกค้าเงียบหาย', labelShort: 'MoM → ตามลูกค้า → อัปเดต CRM', hotPts: 25 },
+            { val: 'price', label: '💰 เจอคำว่า "แพงไป / ขอคิดดูก่อน" แล้วไปไม่เป็น', desc: 'สุดท้ายต้องยอมลดราคาตัดกำไรตัวเอง', labelShort: 'รับมือข้อโต้แย้งราคา', hotPts: 25 }
+          ]
+        }
+      ];
+
+      const scriptsByPain = {
+        coldcall: `📞 [15-Sec Cold Call Pattern Interrupt — ห้ามโดนวางสาย]\n"สวัสดีครับคุณ [ชื่อ] ผม [ชื่อเรา] ครับ — ขอเวลาแค่ 27 วินาทีนะครับ ผมไม่ได้โทรมาขายของวันนี้ แต่เห็นทีมขายของ [ชื่อบริษัท] กำลังขยาย เลยอยากถามสั้นๆ 1 ข้อครับ: ตอนนี้เวลาเซลส์ส่งใบเสนอราคาไปแล้วเงียบเกิน 7 วัน ทางพี่มีระบบจับเตือนอัตโนมัติไหมครับ หรือต้องคอยไล่ถามทีละคน?"\n\n👔 [C-Level Bridge ถ้าลูกค้าบอก "ยุ่งอยู่ ส่งเมลมา"]\n"ได้เลยครับพี่ ผมส่งสรุป 1 หน้าให้ครับ เพื่อไม่ให้ส่งของที่พี่ไม่ได้ใช้ — พี่อยากให้ผมเน้นเรื่อง 'ลดดีลเงียบหาย' หรือ 'เร่งเซลส์ใหม่ให้ปิดเก่งไวขึ้น' ดีครับ?"`,
+        clevel: `👔 [C-Level Executive Opener — พูดภาษา ROI ไม่พูดฟีเจอร์]\n"ขอบคุณครับคุณ [ชื่อ MD/CEO] เพื่อประหยัดเวลาพี่ ผมขอตัดส่วนฟีเจอร์ออกทั้งหมดนะครับ — จากตัวเลขทีมขาย [X] คนของพี่ ถ้าเราอุดรูรั่วดีลเงียบหายและดัน Close Rate เพิ่มแค่ +5% ถึง +10% จะสร้างยอดขายเพิ่มราว [Y] บาท/เดือน โดยไม่ต้องเพิ่มงบแอดและไม่ต้องย้าย CRM เดิม... ถ้าผมกางตารางคืนทุนภายใน 14 วันให้ดู 3 นาที พี่อยากเช็กตัวเลขส่วนไหนก่อนครับ?"\n\n📞 [15-Sec Gatekeeper Bypass]\n"สวัสดีครับ รบกวนเรียนสายคุณ [ชื่อ MD] เรื่องรายงานเทียบต้นทุนระบบ AI ทีมขายที่หักภาษีอบรมได้ 200% ที่นัดส่งข้อมูลให้ครับ"`,
+        followup: `🎙️ [Post-Meeting MoM → LINE Follow-Up ที่ลูกค้าตอบกลับไว]\n"ขอบคุณคุณ [ชื่อ] สำหรับเวลาวันนี้ครับ ผมสรุป MoM สั้นๆ 3 บรรทัดให้ตรงกัน:\n1) เป้าหมายหลัก: [Pain หลักของลูกค้า]\n2) สิ่งที่ผมจะส่งให้: ใบเสนอราคา + ตารางคืนทุนภายในวัน [วัน] เวลา 15:00 น.\n3) ขั้นตอนถัดไป: นัดอัปเดตสั้นๆ 10 นาทีวัน [วันถัดไป] เพื่อปรับขอบเขตให้ตรงงบ\nหากมีจุดไหนอยากให้ผมเสริมก่อนส่งให้ผู้บริหาร แจ้งได้เลยนะครับ"\n\n📞 [15-Sec Re-Engage สายลูกค้าเงียบ >7 วัน]\n"สวัสดีครับคุณ [ชื่อ] ผม [ชื่อเรา] ครับ ไม่ได้โทรมาเร่งนะครับ แค่ทำตารางเทียบต้นทุนหลังหักภาษี 200% เพิ่มให้ 1 หน้า เผื่อช่วยให้คุยกับทีมง่ายขึ้นครับ"`,
+        price: `💰 [C-Level Value Framing — พลิกเกม "แพงไป / เจ้าอื่นถูกกว่า"]\n"เข้าใจเลยครับพี่ ถ้าเทียบเฉพาะตัวเลขหน้าใบเสนอราคา เจ้าอื่นถูกกว่าจริงครับ แต่สิ่งที่อยากชวนพี่ดูคู่กันคือ 'ต้นทุนดีลที่หลุดมือ' ครับ — ถ้าเซลส์ได้ซ้อมรับมือลูกค้าสายต่อราคาใน AI Role-Play จนปิดดีลเพิ่มได้แค่เดือนละ 1–2 เคส ส่วนต่างตรงนี้คืนทุนตั้งแต่วันแรกๆ แล้วครับ แถมแพ็กทีมยังหักภาษีอบรมได้ 200% เหลือต้นทุนจริงน้อยกว่าเดิมเกือบครึ่ง พี่สะดวกดูเทียบตัวเลข 2 นาทีไหมครับ?"\n\n📞 [15-Sec Cold Call Opener]\n"สวัสดีครับคุณ [ชื่อ] ขอ 25 วิครับ — ปกติเวลาลูกค้าต่อราคาว่า 'เจ้าอื่นถูกกว่า' ทีมขายพี่มีสนามซ้อมตอบก่อนโทรจริงไหมครับ?"`
+      };
+
+      const answers = {};
+      let step = 0;
+
+      const qArea = document.getElementById('questionArea');
+      const prevBtn = document.getElementById('prevBtn');
+      const nextBtn = document.getElementById('nextBtn');
+      const stepLabel = document.getElementById('stepLabel');
+      const pctLabel = document.getElementById('pctLabel');
+      const progressFill = document.getElementById('progressFill');
+      const selectHint = document.getElementById('selectHint');
+
+      function renderStep() {
+        const q = questions[step];
+        const pct = Math.round(((step + 1) / questions.length) * 100);
+        stepLabel.textContent = `คำถามข้อที่ ${step + 1} จาก ${questions.length}`;
+        pctLabel.textContent = pct + '%';
+        progressFill.style.width = pct + '%';
+
+        const chosen = answers[q.id];
+        qArea.innerHTML = `
+          <h2 class="q-title">
+            <span>${q.title}</span>
+            <button type="button" class="help-tip" aria-label="คำอธิบายคำถาม"
+              data-help-title="${q.help.title}"
+              data-help-what="${q.help.what}"
+              data-help-when="${q.help.when}"
+              data-help-effect="${q.help.effect}">?</button>
+          </h2>
+          <p class="q-hint">${q.hint}</p>
+          <div class="options-grid">
+            ${q.options.map((o) => `
+              <button type="button" class="opt-card ${chosen && chosen.val === o.val ? 'selected' : ''}" data-val="${o.val}">
+                <span class="opt-title">${o.label}</span>
+                <span class="opt-desc">${o.desc}</span>
+              </button>
+            `).join('')}
+          </div>
+        `;
+
+        qArea.querySelectorAll('.opt-card').forEach((card) => {
+          card.addEventListener('click', () => {
+            const opt = q.options.find((o) => o.val === card.dataset.val);
+            answers[q.id] = opt;
+            qArea.querySelectorAll('.opt-card').forEach((c) => c.classList.remove('selected'));
+            card.classList.add('selected');
+            nextBtn.disabled = false;
+            selectHint.textContent = step === questions.length - 1 ? 'พร้อมดูผลวิเคราะห์!' : 'เลือกแล้ว กดไปต่อได้เลย';
+          });
+        });
+
+        prevBtn.disabled = step === 0;
+        nextBtn.disabled = !chosen;
+        nextBtn.textContent = step === questions.length - 1 ? 'คำนวณยอดขายรั่วไหล & รับสคริปต์ฟรี →' : 'ข้อถัดไป →';
+        selectHint.textContent = chosen ? 'เลือกแล้ว กดไปต่อได้เลย' : 'เลือก 1 ตัวเลือกเพื่อไปต่อ';
+      }
+
+      function showResult() {
+        const team = answers.team;
+        const close = answers.closeRate;
+        const silent = answers.silent;
+        const crm = answers.crm;
+        const pain = answers.pain;
+
+        // Calculate realistic monthly sales leakage
+        const monthlyLeads = team.reps * 35;
+        const leakageMonthly = Math.round(monthlyLeads * close.gapFactor * team.dealBase * silent.leakMult);
+        const recoverMonthly = Math.round(leakageMonthly * 0.6);
+
+        // Score lead temperature (Hot / Warm / Cold)
+        const tempScore = team.hotPts + close.hotPts + silent.hotPts + crm.hotPts + pain.hotPts;
+        let tempKey = 'warm', tempLabel = '🟠 WARM — มีโอกาสกู้ยอดเพิ่มได้สูงมาก', tempShort = '🟠 Warm Lead', badgeClass = 'temp-warm';
+        if (tempScore >= 115 || team.reps >= 10) {
+          tempKey = 'hot';
+          tempLabel = '🔥 HOT PRIORITY — ยอดขายรั่วไหลสูง ควรอุดรูรั่วทันที';
+          tempShort = '🔥 Hot Lead';
+          badgeClass = 'temp-hot';
+        } else if (tempScore < 85) {
+          tempKey = 'cold';
+          tempLabel = '❄️ COLD / EARLY STAGE — เริ่มวางรากฐานก่อนสเกลทีม';
+          tempShort = '❄️ Cold Lead';
+          badgeClass = 'temp-cold';
+        }
+
+        const badgeEl = document.getElementById('tempBadge');
+        badgeEl.className = 'temp-badge ' + badgeClass;
+        badgeEl.textContent = tempLabel;
+
+        document.getElementById('leakMonthly').textContent = fmtTHB(leakageMonthly) + ' / เดือน';
+        document.getElementById('leakYearly').textContent = fmtTHB(leakageMonthly * 12) + ' / ปี';
+        document.getElementById('leakReason').textContent = `จุดรั่วไหลหลักมาจาก "${pain.labelShort}" และดีลเงียบหายที่ยังไม่มีระบบแจ้งเตือนอัตโนมัติ`;
+
+        document.getElementById('statTemp').textContent = tempShort;
+        document.getElementById('statPain').textContent = pain.labelShort;
+        document.getElementById('statRecover').textContent = '+' + fmtTHB(recoverMonthly) + '/ด.';
+
+        const scriptText = scriptsByPain[pain.val] || scriptsByPain.coldcall;
+        document.getElementById('unlockedScript').textContent = scriptText;
+
+        // Dynamic recommendation: SME 5,900 vs B2B 49,000
+        const isB2B = team.reps >= 5;
+        const recTag = document.getElementById('recTag');
+        const recTitle = document.getElementById('recTitle');
+        const recDesc = document.getElementById('recDesc');
+        const recCta = document.getElementById('recPrimaryCta');
+
+        if (isB2B) {
+          recTag.textContent = '🏆 แนะนำสำหรับทีม ' + team.reps + '+ คน (หักภาษีองค์กร 200%)';
+          recTitle.textContent = 'B2B Corporate Team Package (49,000 บ. / ทีม 15 คน)';
+          recDesc.textContent = 'สร้าง AI Buyer Personas เฉพาะสินค้าบริษัทคุณ 4 ระดับ (C-Level / Manager / จัดซื้อ / Staff) + 4-Step Auto-CRM Loop หักภาษี 200% เหลือต้นทุนสุทธิ ~29,400 บ.';
+          recCta.textContent = 'ขอใบเสนอราคาทีมขาย B2B 49,000 บ. →';
+          recCta.className = 'btn btn-b2b';
+          recCta.href = 'sales-copilot.html#pricing';
+        } else {
+          recTag.textContent = '🚀 แนะนำสำหรับเจ้าของธุรกิจ & ทีมขาย SME (จ่ายครั้งเดียว)';
+          recTitle.textContent = 'SME / Sales Pro Cohort (Early Bird 5,900 บ.)';
+          recDesc.textContent = 'เวิร์กช็อปสด 4 ชม. + รับ Web App 6 โมดูล (รวมอัดเสียง→MoM→อัปเดต CRM + ซ้อม Cold Call/C-Level Role-Play) กลับไปใช้ทันทีโดยไม่ต้องย้าย CRM เดิม';
+          recCta.textContent = 'ดูรอบสด SME 5,900 บ. →';
+          recCta.className = 'btn btn-primary';
+          recCta.href = 'sales-copilot.html#pricing';
+        }
+
+        document.getElementById('quizStage').style.display = 'none';
+        document.getElementById('resultStage').style.display = 'block';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      prevBtn.addEventListener('click', () => {
+        if (step > 0) { step--; renderStep(); }
+      });
+      nextBtn.addEventListener('click', () => {
+        if (step < questions.length - 1) { step++; renderStep(); }
+        else showResult();
+      });
+
+      document.getElementById('copyScriptBtn').addEventListener('click', () => {
+        const txt = document.getElementById('unlockedScript').textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).catch(() => {});
+        showToast('คัดลอกสคริปต์ Cold Call 15 วิ + C-Level Opener แล้ว');
+      });
+
+      document.getElementById('optinForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('leadName').value.trim();
+        const line = document.getElementById('leadLine').value.trim();
+        const temp = document.getElementById('statTemp').textContent;
+        const done = document.getElementById('optinDone');
+        done.textContent = `✓ บันทึกข้อมูลคุณ ${name} (${line}) เรียบร้อย! พิมพ์ "SALES" ใน LINE OA เพื่อรับ PDF รายงานระดับ [${temp}] ได้ทันที`;
+        done.style.display = 'block';
+        showToast('บันทึกรับรายงานฟรีทาง LINE OA เรียบร้อยแล้ว');
+      });
+
+      document.getElementById('retakeBtn').addEventListener('click', () => {
+        step = 0;
+        document.getElementById('resultStage').style.display = 'none';
+        document.getElementById('quizStage').style.display = 'block';
+        document.getElementById('optinDone').style.display = 'none';
+        renderStep();
+      });
+
+      renderStep();
+    })();
+  </script>
+</body>
+</html>

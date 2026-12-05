@@ -1,0 +1,2910 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Sales Co-Pilot &amp; Role-Play Engine — ติดอาวุธทีมขาย SME &amp; B2B ไทย ไม่ต้องย้าย CRM</title>
+  <meta name="description" content="ติดอาวุธทีมขายด้วย AI Sales Co-Pilot + AI ซ้อมปิดดีล (Role-Play) ภาษาไทย 6 โมดูลครบวงจร ไม่ต้องจ่าย SaaS ปีละแสน ไม่ต้องย้าย CRM เดิม รอบสด SME 5,900 บ. และแพ็กเกจทีมขาย B2B 49,000 บ. หักภาษี 200%" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%231E40AF'/%3E%3Cstop offset='100%25' stop-color='%230EA5E9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M8 21l5-5 4 3 7-9' stroke='%23FFFFFF' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='24' cy='10' r='2.2' fill='%23BAE6FD'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+:root {
+      --bg-canvas: #F6FAFF;
+      --bg-surface-1: rgba(255, 255, 255, 0.84);
+      --bg-surface-2: rgba(246, 250, 255, 0.94);
+      --bg-surface-solid: #FFFFFF;
+      --bg-elevated: #EFF6FF;
+      --border-subtle: rgba(37, 99, 235, 0.14);
+      --border-medium: rgba(37, 99, 235, 0.24);
+      --border-cyan: rgba(14, 165, 233, 0.36);
+      --border-emerald: rgba(5, 150, 105, 0.34);
+      --border-amber: rgba(217, 119, 6, 0.34);
+      --border-rose: rgba(225, 29, 72, 0.32);
+
+      --text-primary: #0F172A;
+      --text-secondary: #334155;
+      --text-muted: #64748B;
+      --text-dim: #94A3B8;
+
+      --sapphire: #1E40AF;
+      --royal: #2563EB;
+      --sky: #0EA5E9;
+      --cyan: #0369A1;
+      --cyan-deep: #1D4ED8;
+      --cyan-soft: rgba(37, 99, 235, 0.09);
+      --emerald: #059669;
+      --emerald-light: #047857;
+      --emerald-soft: rgba(16, 185, 129, 0.11);
+      --amber: #D97706;
+      --amber-light: #B45309;
+      --amber-soft: rgba(245, 158, 11, 0.12);
+      --violet: #6D28D9;
+      --violet-soft: rgba(124, 58, 237, 0.10);
+      --rose: #BE123C;
+      --rose-soft: rgba(225, 29, 72, 0.09);
+
+      --grad-crystal: linear-gradient(135deg, #1E40AF 0%, #2563EB 52%, #0EA5E9 100%);
+      --grad-sapphire: linear-gradient(135deg, #1D4ED8 0%, #0EA5E9 100%);
+
+      --font-sans: 'IBM Plex Sans Thai', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+      --radius-sm: 10px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-xl: 26px;
+      --shadow-card: 0 12px 32px -10px rgba(29, 78, 216, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+      --shadow-float: 0 24px 60px -12px rgba(15, 23, 42, 0.22), 0 0 0 1px rgba(37, 99, 235, 0.18);
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(960px 540px at 10% -4%, rgba(37, 99, 235, 0.12), transparent 62%),
+        radial-gradient(840px 520px at 90% 2%, rgba(14, 165, 233, 0.11), transparent 60%),
+        radial-gradient(900px 520px at 50% 48%, rgba(56, 189, 248, 0.09), transparent 65%),
+        linear-gradient(180deg, #F6FAFF 0%, #EDF4FF 50%, #FFFFFF 100%);
+      color: var(--text-primary);
+      line-height: 1.65;
+      overflow-x: clip;
+    }
+
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        linear-gradient(rgba(37, 99, 235, 0.042) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(37, 99, 235, 0.042) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse 92% 72% at 50% 10%, #000 35%, transparent 100%);
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; color: inherit; }
+
+    button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 2px solid var(--royal);
+      outline-offset: 2px;
+    }
+
+    .tabular { font-variant-numeric: tabular-nums; }
+    .mono { font-family: var(--font-mono); }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    section {
+      padding: 84px 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ---------- Crystal Navbar ---------- */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      background: rgba(255, 255, 255, 0.88);
+      border-bottom: 1px solid rgba(37, 99, 235, 0.14);
+      box-shadow: 0 4px 20px -8px rgba(29, 78, 216, 0.08);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 70px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      letter-spacing: -0.01em;
+      color: #0F172A;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--grad-crystal);
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 18px -4px rgba(37, 99, 235, 0.36);
+    }
+
+    .brand-tag {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #EFF6FF;
+      border: 1px solid rgba(37, 99, 235, 0.22);
+      color: #1D4ED8;
+      line-height: 1.4;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: #334155;
+      white-space: nowrap;
+    }
+
+    .nav-links a {
+      padding: 6px 2px;
+      transition: color 160ms var(--ease);
+    }
+
+    .nav-links a:hover { color: #1D4ED8; }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: #EFF6FF;
+      border: 1px solid rgba(37, 99, 235, 0.22);
+      color: #1E40AF;
+      font-size: 0.78rem;
+      font-weight: 600;
+      line-height: 1.4;
+      white-space: nowrap;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #0EA5E9;
+      box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.55);
+      animation: pulse 2.1s infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.55); }
+      70% { box-shadow: 0 0 0 8px rgba(14, 165, 233, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(14, 165, 233, 0); }
+    }
+
+    /* ---------- Crystal Buttons ---------- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      line-height: 1.45;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 150ms var(--ease), box-shadow 180ms var(--ease), background 160ms var(--ease), border-color 160ms var(--ease);
+      white-space: nowrap;
+    }
+
+    .btn:active { transform: translateY(1px) scale(0.99); }
+
+    .btn-primary {
+      background: var(--grad-crystal);
+      color: #FFFFFF;
+      font-weight: 700;
+      box-shadow: 0 8px 22px -6px rgba(37, 99, 235, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 28px -6px rgba(37, 99, 235, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    }
+
+    .btn-b2b {
+      background: rgba(255, 255, 255, 0.94);
+      color: #1E3A8A;
+      font-weight: 700;
+      border: 1.5px solid rgba(37, 99, 235, 0.34);
+      box-shadow: 0 8px 20px -8px rgba(29, 78, 216, 0.16), inset 0 1px 0 #FFFFFF;
+    }
+
+    .btn-b2b:hover {
+      transform: translateY(-1px);
+      border-color: #2563EB;
+      background: #EFF6FF;
+      box-shadow: 0 12px 24px -8px rgba(37, 99, 235, 0.25);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.86);
+      border-color: rgba(37, 99, 235, 0.18);
+      color: #334155;
+    }
+
+    .btn-ghost:hover {
+      background: #EFF6FF;
+      border-color: rgba(37, 99, 235, 0.34);
+      color: #0F172A;
+    }
+
+    .btn-guide {
+      padding: 8px 13px;
+      font-size: 0.84rem;
+      background: rgba(239, 246, 255, 0.94);
+      border: 1px solid rgba(37, 99, 235, 0.26);
+      color: #1D4ED8;
+      font-weight: 600;
+    }
+
+    .btn-guide:hover {
+      background: #DBEAFE;
+      border-color: #2563EB;
+      color: #1E3A8A;
+    }
+
+    .btn-lg {
+      padding: 14px 22px;
+      font-size: 0.98rem;
+      border-radius: 14px;
+    }
+
+    /* ---------- HelpTip (?) Crystal Component ---------- */
+    .help-tip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 1px solid rgba(37, 99, 235, 0.32);
+      background: #FFFFFF;
+      color: #1D4ED8;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1;
+      cursor: pointer;
+      vertical-align: middle;
+      flex-shrink: 0;
+      box-shadow: 0 2px 6px rgba(29, 78, 216, 0.12);
+      transition: transform 140ms var(--ease), background 150ms var(--ease), border-color 150ms var(--ease), color 150ms var(--ease);
+    }
+
+    .help-tip:hover, .help-tip[aria-expanded="true"] {
+      background: var(--grad-sapphire);
+      color: #FFFFFF;
+      border-color: #1D4ED8;
+      transform: scale(1.08);
+    }
+
+    .help-popover {
+      position: fixed;
+      z-index: 9999;
+      width: min(340px, calc(100vw - 24px));
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid rgba(37, 99, 235, 0.28);
+      border-radius: 16px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-float);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(6px);
+      transition: opacity 150ms var(--ease), transform 150ms var(--ease);
+    }
+
+    .help-popover.open {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .help-popover-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid rgba(37, 99, 235, 0.14);
+    }
+
+    .help-popover-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #1E40AF;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .help-popover-close {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      border: 1px solid rgba(37, 99, 235, 0.18);
+      background: #F8FAFC;
+      color: #64748B;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      font-size: 14px;
+    }
+
+    .help-popover-close:hover {
+      background: #EFF6FF;
+      color: #0F172A;
+    }
+
+    .help-list {
+      display: grid;
+      gap: 8px;
+      font-size: 0.84rem;
+      color: #334155;
+      line-height: 1.6;
+    }
+
+    .help-list strong {
+      color: #0F172A;
+      display: inline-block;
+      margin-right: 4px;
+    }
+
+    .help-kbd {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: #EFF6FF;
+      border: 1px solid rgba(37, 99, 235, 0.24);
+      color: #1D4ED8;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+    }
+
+    /* ---------- Typography & Headers ---------- */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(37, 99, 235, 0.24);
+      box-shadow: 0 4px 14px -4px rgba(37, 99, 235, 0.14);
+      color: #1D4ED8;
+      font-size: 0.82rem;
+      font-weight: 700;
+      line-height: 1.45;
+      margin-bottom: 18px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 34px;
+      flex-wrap: wrap;
+    }
+
+    .section-title-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .section-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #2563EB;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 3.8vw, 3.05rem);
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+      margin: 0 0 18px;
+      font-weight: 700;
+      color: #0F172A;
+    }
+
+    h2 {
+      font-size: clamp(1.55rem, 2.7vw, 2.2rem);
+      line-height: 1.3;
+      letter-spacing: -0.015em;
+      margin: 0;
+      font-weight: 700;
+      color: #0F172A;
+    }
+
+    .lead {
+      font-size: 1.04rem;
+      color: #334155;
+      line-height: 1.72;
+      margin: 0 0 22px;
+      max-width: 640px;
+    }
+
+    .section-sub {
+      color: #64748B;
+      font-size: 0.96rem;
+      margin: 8px 0 0;
+      max-width: 680px;
+      line-height: 1.65;
+    }
+
+    .text-gradient {
+      background: linear-gradient(115deg, #1E3A8A 0%, #2563EB 48%, #0284C7 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* ---------- Hero Section ---------- */
+    .hero { padding: 56px 0 74px; }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+      gap: 38px;
+      align-items: center;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .trust-pills {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .trust-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 14px;
+      border-radius: 13px;
+      background: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(37, 99, 235, 0.15);
+      box-shadow: 0 6px 18px -8px rgba(29, 78, 216, 0.1);
+      font-size: 0.85rem;
+      color: #334155;
+      line-height: 1.45;
+    }
+
+    .trust-pill b { color: #0F172A; }
+
+    /* Crystal Glass Card */
+    .studio-card {
+      background: rgba(255, 255, 255, 0.84);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(37, 99, 235, 0.16);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .studio-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, rgba(37, 99, 235, 0.45), rgba(14, 165, 233, 0.55), transparent);
+      pointer-events: none;
+    }
+
+    .preview-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 14px 18px;
+      background: rgba(239, 246, 255, 0.86);
+      border-bottom: 1px solid rgba(37, 99, 235, 0.14);
+    }
+
+    .dots { display: flex; gap: 6px; }
+    .dots span { width: 10px; height: 10px; border-radius: 50%; }
+
+    .preview-body {
+      padding: 20px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .roleplay-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: #FFF1F2;
+      border: 1px solid rgba(225, 29, 72, 0.24);
+    }
+
+    .persona-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #9F1239;
+    }
+
+    .score-ring {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: #ECFDF5;
+      border: 1px solid rgba(5, 150, 105, 0.3);
+      color: #047857;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .chat-bubble {
+      padding: 12px 14px;
+      border-radius: 14px;
+      font-size: 0.86rem;
+      line-height: 1.62;
+    }
+
+    .chat-buyer {
+      background: #F8FAFC;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      color: #334155;
+    }
+
+    .chat-rep {
+      background: #EFF6FF;
+      border: 1px solid rgba(37, 99, 235, 0.24);
+      color: #0F172A;
+    }
+
+    .chat-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      margin-bottom: 4px;
+    }
+
+    .coach-strip {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: #F0F9FF;
+      border: 1px solid rgba(14, 165, 233, 0.3);
+      font-size: 0.82rem;
+      color: #0C4A6E;
+      line-height: 1.58;
+    }
+
+    .mini-kpi-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .mini-kpi {
+      padding: 11px 12px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      border: 1px solid rgba(37, 99, 235, 0.14);
+      box-shadow: 0 4px 12px -6px rgba(29, 78, 216, 0.08);
+    }
+
+    .mini-kpi-label {
+      font-size: 0.72rem;
+      color: #64748B;
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .mini-kpi-val {
+      font-size: 1rem;
+      font-weight: 700;
+      font-family: var(--font-mono);
+    }
+
+    /* ---------- Calculator Section ---------- */
+    .calc-shell {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+      gap: 24px;
+      padding: 28px;
+    }
+
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .preset-btn {
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid rgba(37, 99, 235, 0.2);
+      background: #FFFFFF;
+      color: #334155;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 150ms var(--ease);
+    }
+
+    .preset-btn:hover {
+      border-color: #2563EB;
+      color: #1D4ED8;
+      background: #EFF6FF;
+    }
+
+    .preset-btn.active {
+      background: var(--grad-sapphire);
+      border-color: #1D4ED8;
+      color: #FFFFFF;
+      box-shadow: 0 6px 16px -4px rgba(37, 99, 235, 0.35);
+    }
+
+    .slider-group { display: grid; gap: 16px; }
+
+    .slider-item {
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(246, 250, 255, 0.92);
+      border: 1px solid rgba(37, 99, 235, 0.14);
+    }
+
+    .slider-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .slider-top label {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #1E293B;
+    }
+
+    .slider-val {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: #1D4ED8;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: #DBEAFE;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: #2563EB;
+      cursor: pointer;
+      height: 6px;
+    }
+
+    .calc-results { display: flex; flex-direction: column; gap: 16px; }
+
+    .lift-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .lift-tab {
+      padding: 13px 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(37, 99, 235, 0.16);
+      background: #FFFFFF;
+      text-align: left;
+      cursor: pointer;
+      transition: all 160ms var(--ease);
+    }
+
+    .lift-tab:hover { border-color: #2563EB; background: #F8FAFC; }
+
+    .lift-tab.active {
+      background: linear-gradient(135deg, #1E40AF 0%, #2563EB 56%, #0EA5E9 100%);
+      border-color: #1E40AF;
+      box-shadow: 0 10px 24px -6px rgba(37, 99, 235, 0.38);
+    }
+
+    .lift-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #2563EB;
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .lift-tab.active .lift-tag { color: #BAE6FD; }
+
+    .lift-money {
+      font-family: var(--font-mono);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #0F172A;
+      display: block;
+    }
+
+    .lift-tab.active .lift-money { color: #FFFFFF; }
+
+    .lift-sub { font-size: 0.74rem; color: #64748B; }
+    .lift-tab.active .lift-sub { color: #E0F2FE; }
+
+    .hero-metric-box {
+      padding: 22px;
+      border-radius: 18px;
+      background: linear-gradient(145deg, #EFF6FF 0%, #FFFFFF 64%, #F0F9FF 100%);
+      border: 1.5px solid rgba(37, 99, 235, 0.26);
+      box-shadow: inset 0 1px 0 #FFFFFF;
+    }
+
+    .hero-metric-label {
+      font-size: 0.86rem;
+      color: #1D4ED8;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .hero-metric-number {
+      font-family: var(--font-mono);
+      font-size: clamp(1.9rem, 3.2vw, 2.55rem);
+      font-weight: 700;
+      line-height: 1.15;
+      color: #0F172A;
+      margin-bottom: 8px;
+    }
+
+    .bar-compare { display: grid; gap: 10px; margin-top: 14px; }
+    .bar-row { display: grid; gap: 5px; }
+
+    .bar-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      color: #334155;
+    }
+
+    .bar-track {
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(37, 99, 235, 0.12);
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 260ms var(--ease);
+    }
+
+    .payback-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .payback-card {
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: #FFFFFF;
+      border: 1px solid rgba(37, 99, 235, 0.16);
+    }
+
+    .payback-card small {
+      display: block;
+      font-size: 0.76rem;
+      color: #64748B;
+      margin-bottom: 4px;
+    }
+
+    .payback-card strong {
+      font-family: var(--font-mono);
+      font-size: 1.06rem;
+      color: #1E40AF;
+    }
+
+    /* ---------- 6-Module Interactive Showcase ---------- */
+    .module-tabs {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .mod-tab {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 5px;
+      padding: 14px 14px;
+      border-radius: 14px;
+      border: 1px solid rgba(37, 99, 235, 0.16);
+      background: rgba(255, 255, 255, 0.86);
+      cursor: pointer;
+      text-align: left;
+      transition: all 160ms var(--ease);
+      position: relative;
+      box-shadow: 0 4px 14px -6px rgba(29, 78, 216, 0.08);
+    }
+
+    .mod-tab:hover {
+      border-color: #2563EB;
+      transform: translateY(-1px);
+      background: #FFFFFF;
+    }
+
+    .mod-tab.active {
+      background: var(--grad-crystal);
+      border-color: #1E40AF;
+      box-shadow: 0 12px 26px -6px rgba(37, 99, 235, 0.38);
+    }
+
+    .mod-tab.hero-mod.active {
+      background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 55%, #0284C7 100%);
+      border-color: #1E3A8A;
+      box-shadow: 0 12px 28px -6px rgba(30, 58, 138, 0.44);
+    }
+
+    .mod-num {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #2563EB;
+    }
+
+    .mod-tab.hero-mod .mod-num { color: #BE123C; }
+    .mod-tab.active .mod-num { color: #BAE6FD; }
+
+    .mod-name {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: #0F172A;
+      line-height: 1.38;
+    }
+
+    .mod-tab.active .mod-name { color: #FFFFFF; }
+
+    .mod-badge {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #FFF1F2;
+      color: #BE123C;
+      border: 1px solid rgba(225, 29, 72, 0.3);
+    }
+
+    .mod-tab.active .mod-badge {
+      background: rgba(255, 255, 255, 0.22);
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+
+    .module-stage {
+      padding: 28px;
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    .mod-panel {
+      padding: 20px;
+      border-radius: 16px;
+      background: rgba(246, 250, 255, 0.92);
+      border: 1px solid rgba(37, 99, 235, 0.16);
+    }
+
+    .panel-kicker {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(37, 99, 235, 0.14);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #475569;
+    }
+
+    .impact-pill {
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: #ECFDF5;
+      color: #047857;
+      border: 1px solid rgba(5, 150, 105, 0.28);
+    }
+
+    .code-box {
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      color: #334155;
+      line-height: 1.72;
+      white-space: pre-line;
+    }
+
+    .output-block {
+      display: grid;
+      gap: 12px;
+      font-size: 0.88rem;
+      color: #334155;
+      line-height: 1.68;
+    }
+
+    .output-card-item {
+      padding: 13px 15px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      border: 1px solid rgba(37, 99, 235, 0.14);
+      box-shadow: 0 4px 12px -6px rgba(29, 78, 216, 0.08);
+    }
+
+    .output-card-item strong {
+      color: #0F172A;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .score-bars {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .score-metric {
+      padding: 9px 11px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      border: 1px solid rgba(37, 99, 235, 0.15);
+    }
+
+    .score-metric-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      margin-bottom: 5px;
+    }
+
+    /* ---------- Comparison Matrix ---------- */
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(37, 99, 235, 0.18);
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(18px);
+      box-shadow: var(--shadow-card);
+    }
+
+    table.compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 760px;
+      font-size: 0.9rem;
+    }
+
+    .compare-table th, .compare-table td {
+      padding: 16px 18px;
+      text-align: left;
+      border-bottom: 1px solid rgba(37, 99, 235, 0.12);
+      vertical-align: top;
+      line-height: 1.6;
+      color: #334155;
+    }
+
+    .compare-table td strong { color: #0F172A; }
+
+    .compare-table thead th {
+      background: #F1F7FF;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #0F172A;
+    }
+
+    .compare-table th.col-ours, .compare-table td.col-ours {
+      background: linear-gradient(180deg, rgba(239, 246, 255, 0.95), rgba(240, 249, 255, 0.9));
+      border-left: 1.5px solid rgba(37, 99, 235, 0.28);
+      border-right: 1.5px solid rgba(37, 99, 235, 0.28);
+    }
+
+    .compare-table thead th.col-ours {
+      background: var(--grad-crystal);
+      color: #FFFFFF;
+    }
+
+    .compare-table thead th.col-ours span { color: #E0F2FE !important; }
+    .compare-table tbody tr:last-child td { border-bottom: none; }
+
+    .badge-bad {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: #FFF1F2;
+      color: #BE123C;
+      border: 1px solid rgba(225, 29, 72, 0.22);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .badge-warn {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: #FFFBEB;
+      color: #B45309;
+      border: 1px solid rgba(217, 119, 6, 0.24);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .badge-good {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: #ECFDF5;
+      color: #047857;
+      border: 1px solid rgba(5, 150, 105, 0.26);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    /* ---------- Dual Pricing Cards ---------- */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .price-card {
+      padding: 30px;
+      border-radius: var(--radius-xl);
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(37, 99, 235, 0.16);
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .price-card.featured {
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.96), rgba(239, 246, 255, 0.95));
+      border: 2px solid rgba(37, 99, 235, 0.42);
+      box-shadow: 0 22px 54px -14px rgba(37, 99, 235, 0.22), inset 0 1px 0 #FFFFFF;
+    }
+
+    .price-ribbon {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      width: fit-content;
+      margin-bottom: 16px;
+    }
+
+    .ribbon-sme {
+      background: #ECFDF5;
+      color: #047857;
+      border: 1px solid rgba(5, 150, 105, 0.28);
+    }
+
+    .ribbon-b2b {
+      background: var(--grad-sapphire);
+      color: #FFFFFF;
+      border: 1px solid rgba(29, 78, 216, 0.35);
+    }
+
+    .price-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .price-head h3 { margin: 0; font-size: 1.32rem; line-height: 1.35; color: #0F172A; }
+
+    .price-amount-row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin: 14px 0 8px;
+      flex-wrap: wrap;
+    }
+
+    .price-amount {
+      font-family: var(--font-mono);
+      font-size: 2.35rem;
+      font-weight: 700;
+      line-height: 1.1;
+      color: #0F172A;
+    }
+
+    .price-strike {
+      font-family: var(--font-mono);
+      font-size: 1rem;
+      color: #94A3B8;
+      text-decoration: line-through;
+    }
+
+    .tax-callout {
+      margin: 10px 0 18px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background: #FFFBEB;
+      border: 1px solid rgba(217, 119, 6, 0.3);
+      font-size: 0.84rem;
+      color: #92400E;
+      line-height: 1.58;
+    }
+
+    .feature-list {
+      list-style: none;
+      margin: 12px 0 26px;
+      padding: 0;
+      display: grid;
+      gap: 11px;
+      flex: 1;
+    }
+
+    .feature-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.91rem;
+      color: #334155;
+      line-height: 1.58;
+    }
+
+    .feature-list li strong { color: #0F172A; }
+
+    .check-ico {
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .check-sme { background: #ECFDF5; color: #047857; border: 1px solid rgba(5, 150, 105, 0.25); }
+    .check-b2b { background: #EFF6FF; color: #1D4ED8; border: 1px solid rgba(37, 99, 235, 0.25); }
+
+    /* ---------- FAQ ---------- */
+    .faq-grid { display: grid; gap: 12px; max-width: 900px; }
+
+    .faq-item {
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(37, 99, 235, 0.15);
+      box-shadow: 0 6px 18px -10px rgba(29, 78, 216, 0.1);
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      padding: 18px 22px;
+      background: transparent;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      text-align: left;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #0F172A;
+      cursor: pointer;
+    }
+
+    .faq-q:hover { background: #F8FAFC; }
+
+    .faq-a {
+      display: none;
+      padding: 0 22px 18px;
+      font-size: 0.92rem;
+      color: #334155;
+      line-height: 1.7;
+    }
+
+    .faq-item.open .faq-a { display: block; }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); color: #2563EB; }
+    .faq-chevron { transition: transform 180ms var(--ease); color: #64748B; }
+
+    /* ---------- Crystal Modals ---------- */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: rgba(15, 23, 42, 0.42);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      width: min(720px, 100%);
+      max-height: calc(100vh - 40px);
+      overflow-y: auto;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(22px);
+      border: 1px solid rgba(37, 99, 235, 0.24);
+      border-radius: 22px;
+      box-shadow: var(--shadow-float);
+      padding: 26px;
+      position: relative;
+      color: #0F172A;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(37, 99, 235, 0.14);
+    }
+
+    .modal-head h3 { margin: 0; font-size: 1.25rem; line-height: 1.35; color: #0F172A; }
+
+    .modal-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      border: 1px solid rgba(37, 99, 235, 0.18);
+      background: #F8FAFC;
+      color: #475569;
+      cursor: pointer;
+      font-size: 18px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .modal-close:hover {
+      background: #FFF1F2;
+      border-color: rgba(225, 29, 72, 0.35);
+      color: #BE123C;
+    }
+
+    .modal-tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .modal-tab {
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(37, 99, 235, 0.18);
+      background: #F8FAFC;
+      color: #334155;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 150ms var(--ease);
+    }
+
+    .modal-tab.active-sme, .modal-tab.active-b2b {
+      background: var(--grad-crystal);
+      border-color: #1E40AF;
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px -6px rgba(37, 99, 235, 0.36);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .field { display: grid; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+
+    .field label {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: #1E293B;
+    }
+
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 10px;
+      border: 1px solid rgba(37, 99, 235, 0.24);
+      background: #FFFFFF;
+      color: #0F172A;
+      font-size: 0.92rem;
+    }
+
+    .field input::placeholder { color: #94A3B8; }
+
+    .summary-box {
+      padding: 16px;
+      border-radius: 14px;
+      background: #F6FAFF;
+      border: 1px solid rgba(37, 99, 235, 0.16);
+      margin-bottom: 16px;
+      display: grid;
+      gap: 8px;
+      font-size: 0.88rem;
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      color: #334155;
+    }
+
+    .summary-row.total {
+      padding-top: 8px;
+      border-top: 1px solid rgba(37, 99, 235, 0.15);
+      color: #0F172A;
+      font-weight: 700;
+      font-size: 1.02rem;
+    }
+
+    .confirmation-card {
+      padding: 20px;
+      border-radius: 16px;
+      background: #ECFDF5;
+      border: 1px solid rgba(5, 150, 105, 0.34);
+      display: grid;
+      gap: 12px;
+    }
+
+    /* ---------- Toast ---------- */
+    .toast {
+      position: fixed;
+      right: 22px;
+      bottom: 24px;
+      z-index: 200;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: #0F172A;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      color: #FFFFFF;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: 0 18px 42px -10px rgba(15, 23, 42, 0.4);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 180ms var(--ease), transform 180ms var(--ease);
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* ---------- Footer & Mobile Sticky ---------- */
+    footer {
+      border-top: 1px solid rgba(37, 99, 235, 0.14);
+      background: rgba(255, 255, 255, 0.72);
+      padding: 40px 0 64px;
+      color: #64748B;
+      font-size: 0.86rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .mobile-sticky {
+      display: none;
+      position: fixed;
+      inset: auto 0 0 0;
+      z-index: 60;
+      padding: 10px 14px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(16px);
+      border-top: 1px solid rgba(37, 99, 235, 0.16);
+      gap: 8px;
+    }
+
+    @media (max-width: 1040px) {
+      .nav-links, .status-pill { display: none; }
+      .hero-grid, .calc-shell, .module-stage, .pricing-grid { grid-template-columns: 1fr; }
+      .module-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 680px) {
+      section { padding: 60px 0; }
+      .container { padding: 0 16px; }
+      .nav-actions .btn-primary { display: none; }
+      .trust-pills, .mini-kpi-row, .lift-tabs, .payback-grid, .form-grid, .modal-tabs { grid-template-columns: 1fr; }
+      .module-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .calc-shell, .module-stage, .price-card { padding: 20px; }
+      .mobile-sticky { display: grid; grid-template-columns: 1fr 1fr; }
+      body { padding-bottom: 72px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Sticky Executive Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M4 18l5-6 4 3 7-9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="20" cy="6" r="2.2" fill="#BAE6FD"/>
+          </svg>
+        </span>
+        <span>AI Sales Co-Pilot</span>
+        <span class="brand-tag">Sales Edition</span>
+      </a>
+
+      <nav class="nav-links" aria-label="หลัก">
+        <a href="lead-magnet-quiz.html" style="color:var(--amber-light);font-weight:600;">วัดยอดรั่วไหลฟรี (60 วิ)</a>
+        <a href="#calculator">คำนวณยอดขายเพิ่ม</a>
+        <a href="#modules">6 โมดูลจริง</a>
+        <a href="#compare">เทียบ Winnie / Hyperbound</a>
+        <a href="#pricing">ราคา SME &amp; B2B</a>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="status-pill tabular">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          CRM-Agnostic · 6 Modules
+          <button type="button" class="help-tip" aria-label="คำอธิบาย CRM-Agnostic"
+            data-help-title="CRM-Agnostic คืออะไร?"
+            data-help-what="ระบบนี้ทำงานร่วมกับ LINE OA, Facebook, Google Sheets, Excel, HubSpot หรือ CRM เดิมของทีมขายได้ทันทีโดยไม่ต้องย้ายฐานข้อมูล"
+            data-help-when="เช็กเมื่อกังวลว่าต้องทิ้ง CRM เดิมหรือซื้อแพลตฟอร์มรายปีเพิ่ม"
+            data-help-effect="แค่เปิด Web App หรือรัน 6 Skills กับไฟล์ CSV/บันทึกแชทที่มีอยู่แล้ว ก็ได้วิเคราะห์ดีลและซ้อมปิดการขายทันที">?</button>
+        </span>
+        <button type="button" class="btn btn-guide" id="openGuideBtn">? คู่มือหน้านี้</button>
+        <button type="button" class="btn btn-primary" data-open-modal="sme">จอง SME 5,900 บ.</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span>⚡ Winnie + Hyperbound ฉบับ SME ไทย · จ่ายครั้งเดียว ไม่ผูก CRM</span>
+          </div>
+          <h1>
+            ติดอาวุธทีมขายด้วย <span class="text-gradient">AI Sales Co-Pilot + AI ซ้อมปิดดีล (Role-Play)</span> ภาษาไทย
+            — ไม่ต้องจ่าย SaaS ปีละแสน ไม่ต้องย้าย CRM
+          </h1>
+          <p class="lead">
+            เปลี่ยนทีมขายและแอดมินที่ตอบแชทแบบเดาใจ ให้มี <strong>ผู้ช่วยวิเคราะห์ดีล 5 โมดูล</strong> +
+            <strong>สนามซ้อมปิดดีลกับลูกค้า AI ภาษาไทยสายโหด</strong> พร้อมลูปปิดงานอัตโนมัติ 4 ขั้นตอน:
+            <strong>🎙️ อัดเสียงประชุม → 📝 สรุป MoM → 🎯 Next Best Action → 🔄 กรอกอัปเดต CRM อัตโนมัติ</strong>
+            (Google Sheets / HubSpot / Notion / R-CRM)
+          </p>
+
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,0.9);border:1px solid rgba(37,99,235,0.22);margin-bottom:22px;font-size:0.84rem;color:#1E293B;box-shadow:0 6px 18px -8px rgba(29,78,216,0.12);">
+            <span style="font-weight:700;color:var(--cyan);">⚡ 4-Step Auto-CRM Loop:</span>
+            <span>🎙️ อัดเสียงประชุมสด</span>
+            <span style="color:var(--text-dim);">→</span>
+            <span>📝 สรุป MoM ทันที</span>
+            <span style="color:var(--text-dim);">→</span>
+            <span>🎯 Next Best Action &amp; LINE Follow-Up</span>
+            <span style="color:var(--text-dim);">→</span>
+            <span style="color:var(--emerald-light);font-weight:700;">🔄 กรอกอัปเดต CRM อัตโนมัติ</span>
+          </div>
+
+          <div class="hero-ctas">
+            <button type="button" class="btn btn-primary btn-lg" data-open-modal="sme">
+              จองรอบสด SME 5,900 บ.
+            </button>
+            <button type="button" class="btn btn-b2b btn-lg" data-open-modal="b2b">
+              ขอใบเสนอราคาทีมขาย B2B 49,000 บ. หักภาษี 200%
+            </button>
+          </div>
+
+          <div class="trust-pills tabular">
+            <div class="trust-pill">
+              <span>🎙️</span>
+              <span><b>อัดเสียง → MoM → อัปเดต CRM</b> ไม่ต้องนั่งพิมพ์สรุปหรือคีย์ลง Sheets เอง</span>
+            </div>
+            <div class="trust-pill">
+              <span>🥊</span>
+              <span><b>AI Role-Play 4 นิสัยลูกค้าไทย</b> พร้อม Scorecard 0–100 เรียลไทม์</span>
+            </div>
+            <div class="trust-pill">
+              <span>💸</span>
+              <span><b>ต้นทุนรัน ~20 บ./คน/สัปดาห์</b> ไม่ล็อก License รายปี</span>
+            </div>
+            <div class="trust-pill">
+              <span>🧾</span>
+              <span><b>B2B หักภาษีได้ 200%</b> ออกใบกำกับภาษีเต็มรูปแบบ</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Executive Live Product Preview Card -->
+        <div class="studio-card" aria-label="ตัวอย่างหน้าจอ AI Sales Role-Play & Pipeline Co-Pilot">
+          <div class="preview-topbar">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <div class="dots" aria-hidden="true">
+                <span style="background:#f87171;"></span>
+                <span style="background:#fbbf24;"></span>
+                <span style="background:#34d399;"></span>
+              </div>
+              <span class="mono" style="font-size:0.78rem;color:var(--text-muted);">sales-copilot-app · Module 06</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <span class="badge-good tabular">Live Demo Ready</span>
+              <button type="button" class="help-tip" aria-label="คำอธิบายตัวอย่างหน้าจอ Role-Play"
+                data-help-title="ตัวอย่างหน้าจอ AI Role-Play Simulator"
+                data-help-what="แสดงการทำงานจริงของโมดูล 06 ที่ให้เซลส์ฝึกโต้ตอบกับลูกค้า AI ภาษาไทย พร้อมคะแนนประเมิน 0–100 และคำแนะนำแก้ประโยคแบบเรียลไทม์"
+                data-help-when="ดูเพื่อเห็นภาพว่าทีมขายจะได้ใช้หน้าตา Web App แบบไหนหลังติดตั้งเสร็จ"
+                data-help-effect="เลื่อนลงไปที่ส่วน 6 โมดูลด้านล่างเพื่อกดสลับดู Output จริงครบทั้ง 6 โมดูล">?</button>
+            </div>
+          </div>
+
+          <div class="preview-body">
+            <div class="roleplay-header">
+              <span class="persona-badge"><span aria-hidden="true">🥊</span><span>คู่ซ้อม AI: เจ้าของ SME สายต่อราคาโหด</span></span>
+              <span class="score-ring tabular">Score: 86/100</span>
+            </div>
+
+            <div class="chat-bubble chat-buyer">
+              <span class="chat-label" style="color:#BE123C;">AI BUYER (ด่านต่อราคา)</span>
+              "เจ้าอื่นเขาเสนอมาถูกกว่าคุณตั้ง 18,000 บาท แถมทำคล้ายๆ กันเลย ถ้าไม่ลดให้เท่ากัน พี่คงยังไม่ตัดสินใจวันนี้"
+            </div>
+
+            <div class="chat-bubble chat-rep">
+              <span class="chat-label" style="color:var(--emerald-light);">SALES REP (คำตอบที่ผ่าน Coaching)</span>
+              "เข้าใจเลยครับพี่ ถ้าดูแค่ราคาตั้งต้นต่างกัน 18,000 จริงครับ แต่ถ้าเทียบต้นทุนดีลที่หลุดเพราะตอบช้าเดือนละแค่ 2 เคส (70,000 บ.) ของเราติดตั้งพร้อมทีมซ้อมปิดดีลให้คืนทุนใน 14 วัน พี่สะดวกให้ผมกางตารางเทียบ ROI 2 นาทีไหมครับ?"
+            </div>
+
+            <div class="coach-strip">
+              <strong>💡 AI Coach Feedback:</strong> ยอมรับอารมณ์ลูกค้าได้ดี (Empathy 92%) และพลิกเกมจาก "ลดราคา" เป็น "ต้นทุนเสียโอกาส" ชัดเจน — <em>คำแนะนำเพิ่ม:</em> ปิดท้ายด้วย 2 ตัวเลือกเวลาเพื่อเร่งนัดหมาย
+            </div>
+
+            <div class="mini-kpi-row tabular">
+              <div class="mini-kpi">
+                <span class="mini-kpi-label">Discovery</span>
+                <span class="mini-kpi-val" style="color:var(--cyan);">84/100</span>
+              </div>
+              <div class="mini-kpi">
+                <span class="mini-kpi-label">Value Framing</span>
+                <span class="mini-kpi-val" style="color:var(--emerald-light);">91/100</span>
+              </div>
+              <div class="mini-kpi">
+                <span class="mini-kpi-label">Pipeline Alert</span>
+                <span class="mini-kpi-val" style="color:var(--amber-light);">฿420K เสี่ยง</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. INTERACTIVE WIN-RATE & REVENUE LIFT CALCULATOR -->
+    <section id="calculator">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">01 · Revenue Lift Calculator</span>
+            <div class="section-title-row">
+              <h2>คำนวณยอดขายที่จะเพิ่มขึ้น เมื่อทีมขายปิดดีลเก่งขึ้น +5% ถึง +15%</h2>
+              <button type="button" class="help-tip" aria-label="วิธีใช้เครื่องคำนวณยอดขาย"
+                data-help-title="เครื่องคำนวณ Win-Rate & Revenue Lift"
+                data-help-what="จำลองยอดขายส่วนเพิ่มต่อเดือนและต่อปี จากการที่เซลส์เตรียมตัวก่อนคุยได้ดีขึ้นและซ้อมปิดดีลกับ AI จนอัตราปิดการขาย (Close Rate) เพิ่มขึ้น +5%, +10% หรือ +15%"
+                data-help-when="ใช้ก่อนตัดสินใจเลือกแพ็กเกจ SME หรือ B2B เพื่อดูระยะเวลาคืนทุนจริงจากตัวเลขทีมขายของคุณ"
+                data-help-effect="เลื่อนสไลเดอร์หรือกดปุ่มขนาดทีมสำเร็จรูป ตัวเลขรายได้ส่วนเพิ่มและวันคืนทุนจะอัปเดตทันที">?</button>
+            </div>
+            <p class="section-sub">
+              ใส่ตัวเลขทีมขายจริงของคุณ (จำนวนเซลส์ × ลีดต่อเดือน × อัตราปิดเดิม × มูลค่าดีลเฉลี่ย) เพื่อเห็นตัวเลขคืนทุนแบบตรงไปตรงมา
+            </p>
+          </div>
+        </div>
+
+        <div class="studio-card calc-shell">
+          <!-- Inputs -->
+          <div>
+            <div class="preset-row">
+              <span style="font-size:0.82rem;color:var(--text-muted);font-weight:600;">ขนาดทีมตัวอย่าง:</span>
+              <button type="button" class="preset-btn active" data-preset="sme">SME ทีม 5 คน</button>
+              <button type="button" class="preset-btn" data-preset="clinic">คลินิก/เอเจนซี่ 10 คน</button>
+              <button type="button" class="preset-btn" data-preset="b2b">ทีมขาย B2B 15 คน</button>
+              <button type="button" class="help-tip" aria-label="คำอธิบายปุ่มขนาดทีมตัวอย่าง"
+                data-help-title="ปุ่ม Preset ขนาดทีม"
+                data-help-what="กรอกค่าเริ่มต้นตามโปรไฟล์ธุรกิจจริงในไทย 3 ขนาดให้อัตโนมัติ"
+                data-help-when="ใช้เมื่ออยากเปรียบเทียบผลตอบแทนเร็วๆ โดยไม่ต้องเลื่อนทีละช่อง"
+                data-help-effect="เปลี่ยนค่าทั้ง 4 สไลเดอร์และคำนวณยอดขายส่วนเพิ่มใหม่ทันที">?</button>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-item">
+                <div class="slider-top">
+                  <label for="inReps">จำนวนเซลส์ / แอดมินปิดการขาย</label>
+                  <span class="slider-val tabular" id="outReps">5 คน</span>
+                </div>
+                <input id="inReps" type="range" min="1" max="40" step="1" value="5" />
+              </div>
+
+              <div class="slider-item">
+                <div class="slider-top">
+                  <label for="inLeads">ลีด / ลูกค้าที่คุยต่อเซลส์ต่อเดือน</label>
+                  <span class="slider-val tabular" id="outLeads">40 ราย/คน</span>
+                </div>
+                <input id="inLeads" type="range" min="10" max="250" step="5" value="40" />
+              </div>
+
+              <div class="slider-item">
+                <div class="slider-top">
+                  <label for="inRate">อัตราปิดการขายปัจจุบัน (Close Rate)</label>
+                  <span class="slider-val tabular" id="outRate">15%</span>
+                </div>
+                <input id="inRate" type="range" min="5" max="50" step="1" value="15" />
+              </div>
+
+              <div class="slider-item">
+                <div class="slider-top">
+                  <label for="inDeal">มูลค่าดีลเฉลี่ยต่อเคส (Avg. Deal Size)</label>
+                  <span class="slider-val tabular" id="outDeal">฿35,000</span>
+                </div>
+                <input id="inDeal" type="range" min="3000" max="300000" step="1000" value="35000" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Outputs -->
+          <div class="calc-results tabular">
+            <div class="lift-tabs" role="tablist" aria-label="ระดับการเพิ่มอัตราปิดการขาย">
+              <button type="button" class="lift-tab" data-lift="5" role="tab" aria-selected="false">
+                <span class="lift-tag">อนุรักษ์นิยม (+5%)</span>
+                <span class="lift-money" id="lift5Val">+฿350,000</span>
+                <span class="lift-sub">ยอดเพิ่ม/เดือน</span>
+              </button>
+              <button type="button" class="lift-tab active" data-lift="10" role="tab" aria-selected="true">
+                <span class="lift-tag">มาตรฐาน (+10%)</span>
+                <span class="lift-money" id="lift10Val">+฿700,000</span>
+                <span class="lift-sub">ยอดเพิ่ม/เดือน</span>
+              </button>
+              <button type="button" class="lift-tab" data-lift="15" role="tab" aria-selected="false">
+                <span class="lift-tag">ใช้ครบ 6 โมดูล (+15%)</span>
+                <span class="lift-money" id="lift15Val">+฿1,050,000</span>
+                <span class="lift-sub">ยอดเพิ่ม/เดือน</span>
+              </button>
+            </div>
+
+            <div class="hero-metric-box">
+              <div class="hero-metric-label" id="calcHeadline">ยอดขายเพิ่มขึ้นต่อเดือน (กรณี Close Rate เพิ่ม +10 จุดเป็น 25%)</div>
+              <div class="hero-metric-number" id="calcExtraMonthly">+฿700,000 / เดือน</div>
+              <div style="font-size:0.9rem;color:var(--text-secondary);">
+                คิดเป็นยอดขายส่วนเพิ่มต่อปี <strong style="color:var(--emerald-light);" id="calcExtraYearly">+฿8,400,000 / ปี</strong>
+                · ปิดดีลเพิ่ม <strong style="color:var(--text-primary);" id="calcExtraDeals">+20 ดีล/เดือน</strong> (จาก <span id="calcTotalLeads">200</span> ลีดรวม)
+              </div>
+
+              <div class="bar-compare">
+                <div class="bar-row">
+                  <div class="bar-head">
+                    <span>ยอดขายปัจจุบัน (<span id="barBaseRate">15%</span>)</span>
+                    <strong id="barBaseMoney">฿1,050,000/ด.</strong>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill" id="barBaseFill" style="width:60%;background:#94A3B8;"></div>
+                  </div>
+                </div>
+                <div class="bar-row">
+                  <div class="bar-head">
+                    <span>ยอดขายหลังติด AI Co-Pilot + Role-Play (<span id="barNewRate">25%</span>)</span>
+                    <strong style="color:var(--emerald-light);" id="barNewMoney">฿1,750,000/ด.</strong>
+                  </div>
+                  <div class="bar-track">
+                    <div class="bar-fill" id="barNewFill" style="width:100%;background:linear-gradient(90deg,#1E40AF,#2563EB,#0EA5E9);"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="payback-grid">
+              <div class="payback-card">
+                <small>ระยะคืนทุนแพ็ก SME (5,900 บ.)</small>
+                <strong id="paybackSme">คืนทุนใน 1 วัน</strong>
+              </div>
+              <div class="payback-card">
+                <small>ระยะคืนทุนแพ็ก B2B (49,000 บ. / หักภาษี 200%)</small>
+                <strong id="paybackB2b">คืนทุนใน 3 วัน</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 6-MODULE INTERACTIVE SHOWCASE -->
+    <section id="modules">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">02 · 6-Module AI Sales Suite</span>
+            <div class="section-title-row">
+              <h2>ครบทุกด่านการขายในเครื่องเดียว: 5 Co-Pilot + 1 สนามซ้อม Role-Play</h2>
+              <button type="button" class="help-tip" aria-label="คำอธิบาย 6 โมดูล"
+                data-help-title="6 โมดูล AI Sales Co-Pilot & Role-Play"
+                data-help-what="แสดง Input และ Output จริงของทั้ง 6 โมดูลที่คุณจะได้รับทั้งในรูปแบบ Web App และ AI Skills (s01–s06)"
+                data-help-when="คลิกสลับแต่ละแท็บ (หรือกดปุ่มเลข 1–6 บนคีย์บอร์ด) เพื่อตรวจดูคุณภาพผลลัพธ์ภาษาไทยก่อนจอง"
+                data-help-effect="แสดงตัวอย่างหน้างานจริงฝั่งซ้ายและผลลัพธ์จาก AI ฝั่งขวา พร้อมปุ่มคัดลอกตัวอย่าง"
+                data-help-kbd="คีย์ลัด: กด 1–6 เพื่อสลับโมดูล">?</button>
+            </div>
+            <p class="section-sub">
+              ผสานความฉลาดของ <strong>Sales Advisor แบบ Readyplanet Winnie</strong> เข้ากับ <strong>AI Role-Play แบบ Hyperbound</strong> โดยไม่ผูกมัดกับ CRM เจ้าใดเจ้าหนึ่ง
+            </p>
+          </div>
+        </div>
+
+        <div class="module-tabs" role="tablist" aria-label="6 โมดูล AI Sales Co-Pilot">
+          <button type="button" class="mod-tab" data-mod="0" role="tab" aria-selected="false">
+            <span class="mod-num">MODULE 01</span>
+            <span class="mod-name">Pre-Meeting Intelligence</span>
+          </button>
+          <button type="button" class="mod-tab" data-mod="1" role="tab" aria-selected="false">
+            <span class="mod-num">MODULE 02</span>
+            <span class="mod-name">Next Best Action</span>
+          </button>
+          <button type="button" class="mod-tab" data-mod="2" role="tab" aria-selected="false">
+            <span class="mod-num">MODULE 03</span>
+            <span class="mod-name">Objection &amp; Win-Loss</span>
+          </button>
+          <button type="button" class="mod-tab" data-mod="3" role="tab" aria-selected="false">
+            <span class="mod-num">MODULE 04</span>
+            <span class="mod-name">Pipeline Risk Alert</span>
+          </button>
+          <button type="button" class="mod-tab" data-mod="4" role="tab" aria-selected="false">
+            <span class="mod-num">MODULE 05</span>
+            <span class="mod-name">🎙️ อัดเสียง → MoM → อัปเดต CRM</span>
+          </button>
+          <button type="button" class="mod-tab hero-mod active" data-mod="5" role="tab" aria-selected="true">
+            <span class="mod-num">MODULE 06</span>
+            <span class="mod-name">🥊 AI Sales Role-Play</span>
+            <span class="mod-badge">HERO MODULE</span>
+          </button>
+        </div>
+
+        <div class="studio-card module-stage" id="moduleStage">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COMPARISON MATRIX -->
+    <section id="compare">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">03 · Head-to-Head Comparison</span>
+            <div class="section-title-row">
+              <h2>เทียบให้เห็นชัดๆ: ทำไมทีมขายไทยถึงไม่ต้องจ่าย SaaS ปีละแสน?</h2>
+              <button type="button" class="help-tip" aria-label="คำอธิบายตารางเปรียบเทียบ"
+                data-help-title="ตารางเทียบ Winnie vs Hyperbound vs ของเรา"
+                data-help-what="เปรียบเทียบต้นทุน การผูกมัด CRM ฟีเจอร์ซ้อมปิดดีลภาษาไทย และสิทธิความเป็นเจ้าของระบบ"
+                data-help-when="ใช้เมื่อต้องเทียบความคุ้มค่าก่อนขออนุมัติงบทีมขายหรือตัดสินใจเลือกเครื่องมือ"
+                data-help-effect="เห็นความต่างของต้นทุนรวมต่อปี (TCO) และจุดแข็งด้าน CRM-Agnostic + Role-Play ทันที">?</button>
+            </div>
+            <p class="section-sub">
+              ถ้าคุณไม่อยากถูกบังคับย้ายฐานลูกค้าไป CRM ใหม่ และไม่อยากแบกค่า SaaS ต่างประเทศปีละ 350,000–1,000,000+ บาท นี่คือทางเลือกที่ออกแบบมาเพื่อ SME และ B2B ไทยโดยเฉพาะ
+            </p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th style="width:20%;">เกณฑ์เปรียบเทียบ</th>
+                <th style="width:25%;">Readyplanet Winnie<br><span style="font-weight:400;font-size:0.78rem;color:var(--text-muted);">AI Sales Advisor ใน R-CRM</span></th>
+                <th style="width:25%;">Hyperbound / Second Nature<br><span style="font-weight:400;font-size:0.78rem;color:var(--text-muted);">AI Role-Play SaaS ต่างประเทศ</span></th>
+                <th class="col-ours" style="width:30%;">AI Sales Co-Pilot &amp; Role-Play Engine<br><span style="font-weight:500;font-size:0.78rem;color:var(--text-primary);">Winnie + Hyperbound ฉบับ SME ไทย</span></th>
+              </tr>
+            </thead>
+            <tbody class="tabular">
+              <tr>
+                <td><strong>ค่าใช้จ่ายรวม (TCO)</strong></td>
+                <td><span class="badge-warn">จ่ายรายปีตามแพ็ก R-CRM</span><br>บวกค่า Add-on ตามจำนวนทีมขาย</td>
+                <td><span class="badge-bad">$10,000–$30,000 / ปี</span><br>(≈ 350,000–1,050,000 บ./ปี)</td>
+                <td class="col-ours"><span class="badge-good">จ่ายครั้งเดียว 5,900 บ. (SME)</span><br><strong>49,000 บ. (B2B ทีม 15 คน)</strong> · ค่า API ~20 บ./คน/สัปดาห์</td>
+              </tr>
+              <tr>
+                <td><strong>การผูกมัด CRM</strong></td>
+                <td><span class="badge-bad">ล็อกเฉพาะ R-CRM</span><br>ต้องย้ายข้อมูลและ Workflow ทั้งทีมเข้า R-CRM</td>
+                <td><span class="badge-warn">ผูก Salesforce / HubSpot</span><br>ไม่รองรับแชท LINE OA / Sheets ของ SME ไทย</td>
+                <td class="col-ours"><span class="badge-good">CRM-Agnostic 100%</span><br>ใช้กับ LINE OA, Facebook, Sheets, Excel, HubSpot หรือ CRM เดิมได้ทันที</td>
+              </tr>
+              <tr>
+                <td><strong>AI ซ้อมปิดดีล (Role-Play)</strong></td>
+                <td><span class="badge-bad">ไม่มีโหมด Role-Play</span><br>เน้นช่วยวิเคราะห์และร่างข้อความใน CRM</td>
+                <td><span class="badge-warn">เน้นภาษาอังกฤษ / สคริปต์ฝรั่ง</span><br>บริบทการต่อราคาแบบไทยไม่เป็นธรรมชาติ</td>
+                <td class="col-ours"><span class="badge-good">🥊 มีครบ 4 นิสัยลูกค้าไทยสายโหด</span><br>ซ้อมโต้ตอบจริง + Scorecard 0–100 + แก้ประโยคต่อประโยค</td>
+              </tr>
+              <tr>
+                <td><strong>วิเคราะห์ Pipeline Risk</strong></td>
+                <td>ดูได้เฉพาะดีลที่กรอกใน R-CRM เท่านั้น</td>
+                <td>ไม่มีโมดูลตรวจ Pipeline Risk</td>
+                <td class="col-ours"><span class="badge-good">อัปโหลด CSV/Sheets ตรวจได้ทันที</span><br>จับดีลค้างท่อ &gt;7–14 วัน + ขาดผู้ตัดสินใจ + แนะนำ Action ผู้จัดการ</td>
+              </tr>
+              <tr>
+                <td><strong>อัดเสียง → MoM → อัปเดต CRM</strong></td>
+                <td>ต้องจดและกรอกฟิลด์ลง R-CRM เองเป็นส่วนใหญ่</td>
+                <td>เน้นฝึก Role-Play ไม่มีลูปอัดเสียงสรุป MoM ส่งเข้า CRM</td>
+                <td class="col-ours"><span class="badge-good">🎙️ ครบ 4 ขั้นตอนในคลิกเดียว</span><br>อัดเสียงสด/อัปโหลดไฟล์ → สรุป MoM ทางการ → Next Best Action → <strong>กรอกอัปเดต Pipeline &amp; ยิง Webhook เข้า Google Sheets / HubSpot / Notion / R-CRM อัตโนมัติ</strong></td>
+              </tr>
+              <tr>
+                <td><strong>ความเป็นเจ้าของ &amp; ปรับแต่ง</strong></td>
+                <td>เช่าใช้ตามเงื่อนไขแพลตฟอร์ม ปรับ Prompt ลึกไม่ได้</td>
+                <td>เช่าใช้รายปี ยกเลิกเมื่อไหร่ระบบหาย</td>
+                <td class="col-ours"><span class="badge-good">ได้ Web App + 6 Skills เป็นของคุณ</span><br>ปรับ Persona สินค้า/ราคา/คู่แข่งของบริษัทเองได้ไม่จำกัด</td>
+              </tr>
+              <tr>
+                <td><strong>สิทธิลดหย่อนภาษีองค์กร</strong></td>
+                <td>หักค่าใช้จ่ายตามจริง 100%</td>
+                <td>ใบเสร็จต่างประเทศ จัดการภาษีหัก ณ ที่จ่ายยุ่งยาก</td>
+                <td class="col-ours"><span class="badge-good">แพ็ก B2B หักภาษีอบรมได้ 200%</span><br>ออกใบเสนอราคาและใบกำกับภาษีไทยครบชุด</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DUAL PRICING CARDS -->
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">04 · Investment Plans</span>
+            <div class="section-title-row">
+              <h2>เลือกแพ็กเกจที่เหมาะกับขนาดทีมขายของคุณ</h2>
+              <button type="button" class="help-tip" aria-label="คำอธิบายการเลือกแพ็กเกจ"
+                data-help-title="เลือก SME Cohort หรือ B2B Corporate ดี?"
+                data-help-what="SME Cohort (5,900 บ.) เหมาะกับเจ้าของธุรกิจ/หัวหน้าทีมขาย 1–2 คนที่อยากติดตั้งใช้เองทันที ส่วน B2B Corporate (49,000 บ.) เหมาะกับบริษัทที่มีทีมขาย 5–15 คนและต้องการปรับ AI Buyer Personas เฉพาะสินค้าบริษัท + หักภาษี 200%"
+                data-help-when="ใช้เปรียบเทียบก่อนกดปุ่มจองหรือออกใบเสนอราคา"
+                data-help-effect="กดปุ่มในแต่ละการ์ดจะเปิดหน้าต่างจองหรือสร้างใบเสนอราคา B2B พร้อมคำนวณ VAT และภาษีทันที">?</button>
+            </div>
+            <p class="section-sub">
+              จ่ายครั้งเดียว ไม่มีค่ารายเดือนผูกมัด — รับประกันติดตั้งและรันใช้งานจริงได้ภายใน 14 วัน
+            </p>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Card A: SME / Sales Pro Cohort -->
+          <article class="price-card">
+            <span class="price-ribbon ribbon-sme">🚀 Early Bird · จำกัดรุ่นละ 20 ที่นั่ง</span>
+            <div class="price-head">
+              <h3>SME / Sales Pro Cohort</h3>
+              <button type="button" class="help-tip" aria-label="รายละเอียด SME Cohort"
+                data-help-title="แพ็กเกจ SME / Sales Pro Cohort"
+                data-help-what="เวิร์กช็อปสด 4 ชม. พาติดตั้งและใช้งานจริงทั้ง Web App และ 6 AI Sales Skills สำหรับเจ้าของธุรกิจ เซลส์ และผู้จัดการฝ่ายขาย"
+                data-help-when="เหมาะสำหรับทีม 1–3 คนที่อยากเริ่มใช้ภายในสุดสัปดาห์นี้"
+                data-help-effect="กดปุ่มเพื่อจองที่นั่งและรับหมายเลขยืนยัน (Booking ID) ทันที">?</button>
+            </div>
+            <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">
+              สำหรับเจ้าของธุรกิจ SME, หัวหน้าทีมขาย, และเซลส์มือโปรที่อยากปิดดีลไวขึ้นทันที
+            </p>
+
+            <div class="price-amount-row tabular">
+              <span class="price-amount">฿5,900</span>
+              <span class="price-strike">฿9,900</span>
+              <span style="font-size:0.82rem;color:var(--emerald-light);font-weight:600;">จ่ายครั้งเดียว · ไม่มีรายเดือน</span>
+            </div>
+
+            <div style="margin:8px 0 16px;padding:10px 13px;border-radius:11px;background:#ECFDF5;border:1px solid rgba(5,150,105,0.28);font-size:0.83rem;color:#065F46;">
+              💡 <strong>แพ็กคู่ทีมขาย (2 ท่าน):</strong> เพียง <strong>9,900 บ.</strong> (ประหยัด 1,900 บ. · เฉลี่ยคนละ 4,950 บ.) เลือกในหน้าจองได้เลย
+            </div>
+
+            <ul class="feature-list">
+              <li><span class="check-ico check-sme">✓</span><span><strong>เวิร์กช็อปสด 4 ชม. เต็ม (Live Zoom)</strong> พาติดตั้งจริงทีละขั้น + ซ้อม Role-Play หน้างาน</span></li>
+              <li><span class="check-ico check-sme">✓</span><span><strong>AI Sales Co-Pilot Web App (6 โมดูล)</strong> รวมถึง <strong>🎙️ อัดเสียงประชุม → สรุป MoM → Next Best Action → กรอกอัปเดต CRM อัตโนมัติ</strong></span></li>
+              <li><span class="check-ico check-sme">✓</span><span><strong>6 AI Sales Skills (<span class="mono" style="color:var(--cyan);">s01–s06</span>) + Python Pipeline Risk Analyzer + Google Sheets CRM Webhook Script</strong> เปลี่ยน Sheets ฟรีเป็น CRM อัปเดตอัตโนมัติใน 3 นาที</span></li>
+              <li><span class="check-ico check-sme">✓</span><span><strong>คลังสคริปต์รับมือข้อโต้แย้งไทย 40+ สถานการณ์</strong> + Template CRM-Agnostic Pipeline</span></li>
+              <li><span class="check-ico check-sme">✓</span><span><strong>วิดีโอบันทึกย้อนหลังตลอดชีพ + ประกัน 14 วัน</strong> หากติดตั้งแล้วใช้งานไม่ได้ ยินดีคืนเงิน 100%</span></li>
+            </ul>
+
+            <button type="button" class="btn btn-primary btn-lg" style="width:100%;" data-open-modal="sme">
+              จองรอบสด SME 5,900 บ.
+            </button>
+          </article>
+
+          <!-- Card B: B2B Corporate Team Package -->
+          <article class="price-card featured">
+            <span class="price-ribbon ribbon-b2b">🏆 BEST VALUE FOR TEAMS · หักภาษีองค์กร 200%</span>
+            <div class="price-head">
+              <h3>B2B Corporate Team Package</h3>
+              <button type="button" class="help-tip" aria-label="รายละเอียด B2B Corporate"
+                data-help-title="แพ็กเกจ B2B Corporate Team (49,000 บ.)"
+                data-help-what="Private Workshop + ปรับจูน AI Buyer Personas เฉพาะสินค้า ราคา และคู่แข่งของบริษัทคุณ สำหรับทีมขายสูงสุด 15 คน พร้อมใบกำกับภาษี"
+                data-help-when="เหมาะสำหรับบริษัทที่มีทีมขาย 5–15 คน หรือต้องการให้ทีมจัดซื้อเบิกงบอบรมองค์กร"
+                data-help-effect="กดปุ่มเพื่อออกใบเสนอราคาอัตโนมัติพร้อมคำนวณ VAT 7%, หัก ณ ที่จ่าย 3% และสิทธิประหยัดภาษี 200%">?</button>
+            </div>
+            <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">
+              สำหรับองค์กรและบริษัทที่มีทีมขาย 5–15 คน ต้องการระบบฝึกซ้อมและ Co-Pilot เฉพาะสินค้าบริษัท
+            </p>
+
+            <div class="price-amount-row tabular">
+              <span class="price-amount" style="color:var(--cyan);">฿49,000</span>
+              <span class="price-strike">฿79,000</span>
+              <span style="font-size:0.82rem;color:var(--text-secondary);">/ ทีมไม่เกิน 15 คน (เฉลี่ย ~3,266 บ./คน)</span>
+            </div>
+
+            <div class="tax-callout tabular">
+              🧾 <strong>สิทธิหักรายจ่ายฝึกอบรมได้ 200%:</strong> บริษัทที่มีกำไรสุทธิอัตราภาษี 20% ประหยัดภาษีนิติบุคคลได้สูงสุด <strong>19,600 บ.</strong> → <strong>ต้นทุนสุทธิจริงเทียบเท่าเพียง ~29,400 บ./ทั้งทีม!</strong>
+            </div>
+
+            <ul class="feature-list">
+              <li><span class="check-ico check-b2b">✓</span><span><strong>Private Workshop 1 วันเต็ม (Online หรือ Onsite กทม./ปริมณฑล)</strong> เฉพาะทีมขายบริษัทคุณสูงสุด 15 คน</span></li>
+              <li><span class="check-ico check-b2b">✓</span><span><strong>Custom AI Buyer Personas เฉพาะสินค้าบริษัท</strong> ฝังราคา จุดขาย คู่แข่ง และข้อโต้แย้งจริงของลูกค้าคุณลงใน Role-Play Simulator</span></li>
+              <li><span class="check-ico check-b2b">✓</span><span><strong>เชื่อมลูป 🎙️ อัดเสียง → MoM → กรอกอัปเดต CRM อัตโนมัติ</strong> เข้ากับไฟล์ Google Sheets / HubSpot / Notion / R-CRM เดิมของทีมขาย พร้อม Dashboard สำหรับ Sales Manager</span></li>
+              <li><span class="check-ico check-b2b">✓</span><span><strong>สิทธิ์ใช้งาน Web App &amp; 6 Skills ทั้งองค์กร</strong> ไม่จำกัดรอบซ้อม Role-Play ไม่มีค่า License รายปี</span></li>
+              <li><span class="check-ico check-b2b">✓</span><span><strong>เอกสารจัดซื้อครบชุด:</strong> ใบเสนอราคา, ใบกำกับภาษีเต็มรูปแบบ, หลักสูตรอบรมประกอบสิทธิหักภาษี 200% + Follow-up Clinic หลังสอน 30 วัน</span></li>
+            </ul>
+
+            <button type="button" class="btn btn-b2b btn-lg" style="width:100%;" data-open-modal="b2b">
+              ขอใบเสนอราคาทีมขาย B2B 49,000 บ. หักภาษี 200%
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FAQ SECTION -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">05 · Frequently Asked Questions</span>
+            <h2>คำถามที่เจ้าของธุรกิจ &amp; ผู้จัดการฝ่ายขายถามบ่อย</h2>
+          </div>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-item open">
+            <button type="button" class="faq-q" aria-expanded="true">
+              <span>ทีมขายไม่มีพื้นฐานโค้ด / ใช้แค่ LINE OA กับ Google Sheets จะใช้งานได้จริงไหม?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-a">
+              ใช้งานได้ 100% ครับ เพราะคุณจะได้ <strong>Web App สำเร็จรูป 6 โมดูล</strong> ที่กดใช้งานผ่านเบราว์เซอร์ได้ทันที (คล้ายแอป SaaS ทั่วไป) ไม่ต้องเขียนโค้ดเอง ส่วนตัววิเคราะห์ Pipeline ก็แค่อัปโหลดไฟล์ CSV ที่ Export จาก Google Sheets หรือ Excel เข้าไป ระบบจะสรุปความเสี่ยงและแนะนำ Action ภาษาไทยให้ทันทีครับ
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>ทำไมถึงไม่ต้องจ่ายค่า SaaS รายเดือนปีละแสน? มีค่าใช้จ่ายแฝงไหม?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-a">
+              เราออกแบบสถาปัตยกรรมแบบ <strong>Bring-Your-Own-Key (BYOK)</strong> คุณจ่ายค่าคอร์สและชุดซอฟต์แวร์ครั้งเดียว จากนั้นเชื่อมต่อ API Key ของ OpenAI หรือ Google Gemini โดยตรง จ่ายตามการใช้งานจริงเฉลี่ยเพียง <strong>15–25 บาทต่อเซลส์ต่อสัปดาห์</strong> (ถูกกว่า SaaS สำเร็จรูป 90%+) และข้อมูลลูกค้าจะไม่อยู่บนเซิร์ฟเวอร์คนกลาง
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>ถ้าสมัครรอบ SME 5,900 บ. มาลองก่อน แล้วอยากอัปเกรดเป็นแพ็กเกจ B2B 49,000 บ. ให้ทั้งทีมได้ไหม?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-a">
+              ได้เลยครับ และนี่คือเส้นทางที่หลายองค์กรใช้! หากหัวหน้าทีมหรือเจ้าของธุรกิจเข้าเรียนรอบ SME 5,900 บ. แล้วถูกใจ สามารถนำยอด <strong>5,900 บ. มาหักเป็นส่วนลดเต็มจำนวน</strong> เมื่ออัปเกรดเป็นแพ็กเกจ B2B Corporate 49,000 บ. ภายใน 30 วัน (จ่ายส่วนต่างเพียง 43,100 บ. พร้อมใบกำกับภาษีครบชุด)
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>AI Role-Play ภาษาไทยต่างจากการไปคุยกับ ChatGPT เองยังไง?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-a">
+              ถ้าพิมพ์คุยกับ ChatGPT ทั่วไป AI มักจะใจดีเกินไป ยอมปิดดีลง่ายเกินจริง และไม่ให้คะแนนตามมาตรฐานการขาย แต่ <strong>Module 06 AI Role-Play Simulator</strong> ของเราออกแบบคาแรคเตอร์ลูกค้าไทยสายโหดไว้ 4 แบบ (ต่อราคา, เทียบคู่แข่ง, ขอคิดดูก่อน, ผู้บริหารเวลาน้อย) พร้อมระบบ <strong>Scorecard 0–100 แยก 4 ทักษะ</strong> และคอมเมนต์แก้ประโยคต่อประโยคให้เซลส์ซ้อมซ้ำจนคล่องก่อนเจอเงินจริง
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>แพ็กเกจ B2B Corporate ออกเอกสารหักภาษี 200% และรับหัก ณ ที่จ่าย 3% ไหม?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-a">
+              ออกให้ครบครับ ทั้งใบเสนอราคาในนามบริษัท, ใบแจ้งหนี้, ใบกำกับภาษีเต็มรูปแบบ, รองรับหนังสือรับรองหัก ณ ที่จ่าย 3% และชุดเอกสารหลักสูตร/รายชื่อผู้เข้าอบรมเพื่อประกอบการยื่นใช้สิทธิลดหย่อนภาษีค่าฝึกอบรมพนักงาน 200% ตามเกณฑ์กรมพัฒนาฝีมือแรงงาน
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:var(--text-primary);">AI Sales Co-Pilot &amp; Role-Play Engine</strong> — Sales Edition (Winnie + Hyperbound ฉบับ SME &amp; B2B ไทย)
+      </div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="#calculator" style="color:var(--cyan);">คำนวณ ROI</a>
+        <a href="#modules" style="color:var(--cyan);">ดู 6 โมดูล</a>
+        <a href="#pricing" style="color:var(--emerald-light);">จองรอบสด / ขอใบเสนอราคา B2B</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-sticky">
+    <button type="button" class="btn btn-primary" data-open-modal="sme">จอง SME 5,900 บ.</button>
+    <button type="button" class="btn btn-b2b" data-open-modal="b2b">ใบเสนอราคา B2B</button>
+  </div>
+
+  <!-- Floating HelpTip Popover (Auto-clamped Portal) -->
+  <div class="help-popover" id="helpPopover" role="dialog" aria-modal="false" aria-hidden="true">
+    <div class="help-popover-head">
+      <h4 class="help-popover-title" id="hpTitle">คำอธิบาย</h4>
+      <button type="button" class="help-popover-close" id="hpClose" aria-label="ปิดคำอธิบาย">×</button>
+    </div>
+    <div class="help-list">
+      <div><strong>ส่วนนี้ทำอะไร:</strong> <span id="hpWhat"></span></div>
+      <div><strong>ใช้เมื่อไหร่:</strong> <span id="hpWhen"></span></div>
+      <div><strong>กดแล้วเกิดอะไรขึ้น:</strong> <span id="hpEffect"></span></div>
+    </div>
+    <div class="help-kbd" id="hpKbd" style="display:none;"></div>
+  </div>
+
+  <!-- Quick Guide Modal (? คู่มือหน้านี้) -->
+  <div class="modal-backdrop" id="guideModal" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
+    <div class="modal-box" style="width:min(620px, 100%);">
+      <div class="modal-head">
+        <div>
+          <span class="section-kicker" style="margin-bottom:4px;">Quick Start Guide</span>
+          <h3 id="guideTitle">วิธีใช้งานหน้านี้ (AI Sales Co-Pilot &amp; Role-Play Engine)</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="guideModal" aria-label="ปิดคู่มือ">×</button>
+      </div>
+
+      <div style="display:grid;gap:12px;font-size:0.91rem;color:var(--text-secondary);line-height:1.68;">
+        <div class="output-card-item">
+          <strong>1. ประเมินความคุ้มค่าของทีมคุณก่อน (ส่วนคำนวณยอดขายเพิ่ม)</strong>
+          เลื่อนจำนวนเซลส์ ลีดต่อเดือน อัตราปิดเดิม และมูลค่าดีลเฉลี่ย เพื่อดูรายได้ส่วนเพิ่ม (+5% ถึง +15%) และจำนวนวันคืนทุนของแพ็ก SME และ B2B
+        </div>
+        <div class="output-card-item">
+          <strong>2. กดทดสอบดู Output จริงครบทั้ง 6 โมดูล</strong>
+          สลับแท็บตั้งแต่ <code>01 Pre-Meeting</code> จนถึง <code>06 🥊 AI Sales Role-Play</code> (หรือกดปุ่มเลข <span class="mono" style="color:var(--cyan);">1–6</span> บนคีย์บอร์ด) พร้อมกดปุ่มคัดลอกตัวอย่างไปลองอ่าน
+        </div>
+        <div class="output-card-item">
+          <strong>3. เปรียบเทียบกับ SaaS รายปี (Winnie / Hyperbound)</strong>
+          ดูตารางเทียบต้นทุนรวม การไม่ผูกมัด CRM และสิทธิหักภาษี 200% สำหรับองค์กร
+        </div>
+        <div class="output-card-item">
+          <strong>4. กดจองรอบสด SME หรือสร้างใบเสนอราคา B2B ทันที</strong>
+          เลือกแท็บ <strong>SME 5,900 บ.</strong> เพื่อรับ Booking ID &amp; PromptPay หรือเลือกแท็บ <strong>B2B 49,000 บ.</strong> เพื่อสร้างใบเสนอราคาพร้อมคำนวณ VAT 7% และสิทธิหักภาษี 200% ส่งให้ฝ่ายจัดซื้อได้ทันที
+        </div>
+      </div>
+
+      <div style="margin-top:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <span style="font-size:0.8rem;color:var(--text-muted);">คีย์ลัด: <span class="mono" style="color:var(--cyan);">1–6</span> สลับโมดูล · <span class="mono" style="color:var(--cyan);">Esc</span> ปิดหน้าต่างนี้</span>
+        <button type="button" class="btn btn-primary" data-close-modal="guideModal">เข้าใจแล้ว เริ่มดูหน้านี้</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Checkout & B2B Quote Modal -->
+  <div class="modal-backdrop" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <span class="section-kicker" style="margin-bottom:4px;">Instant Booking &amp; B2B Quotation</span>
+          <h3 id="checkoutTitle">จองรอบสด SME หรือออกใบเสนอราคาทีมขาย B2B</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="checkoutModal" aria-label="ปิดหน้าต่างจอง">×</button>
+      </div>
+
+      <div class="modal-tabs" role="tablist">
+        <button type="button" class="modal-tab active-sme" id="tabSmeBtn" role="tab" aria-selected="true">
+          🚀 รอบสด SME (5,900 บ.)
+        </button>
+        <button type="button" class="modal-tab" id="tabB2bBtn" role="tab" aria-selected="false">
+          🏢 ใบเสนอราคา B2B (49,000 บ. · 200% Tax)
+        </button>
+      </div>
+
+      <!-- TAB 1: SME CHECKOUT -->
+      <div id="paneSme">
+        <form id="smeForm">
+          <div class="form-grid">
+            <div class="field">
+              <label for="smePack">เลือกแพ็กเกจ SME</label>
+              <select id="smePack">
+                <option value="5900">เดี่ยว (1 ท่าน) — 5,900 บ. (Early Bird)</option>
+                <option value="9900">แพ็กคู่ทีมขาย (2 ท่าน) — 9,900 บ. (ประหยัด 1,900 บ.)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="smeCohort">เลือกรอบเวิร์กช็อปสด (4 ชม.)</label>
+              <select id="smeCohort">
+                <option value="เสาร์ 20 ธ.ค. 2569 (13:00–17:00 น.)">เสาร์ 20 ธ.ค. 2569 (13:00–17:00 น.)</option>
+                <option value="อาทิตย์ 28 ธ.ค. 2569 (13:00–17:00 น.)">อาทิตย์ 28 ธ.ค. 2569 (13:00–17:00 น.)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="smeName">ชื่อ-นามสกุล ผู้เข้าเรียน *</label>
+              <input id="smeName" type="text" required placeholder="เช่น คุณธนากร วงศ์สุวรรณ" />
+            </div>
+            <div class="field">
+              <label for="smeContact">LINE ID หรือ เบอร์โทรติดต่อ *</label>
+              <input id="smeContact" type="text" required placeholder="เช่น @thanakorn หรือ 089-xxx-xxxx" />
+            </div>
+            <div class="field full">
+              <label for="smeEmail">อีเมลสำหรับรับ Web App + 6 Sales Skills + ลิงก์ Zoom *</label>
+              <input id="smeEmail" type="email" required placeholder="name@company.co.th" />
+            </div>
+          </div>
+
+          <div class="summary-box tabular">
+            <div class="summary-row">
+              <span>รายการที่เลือก</span>
+              <span id="smeSummaryLabel">SME / Sales Pro Cohort (1 ท่าน)</span>
+            </div>
+            <div class="summary-row">
+              <span>สิ่งที่ได้รับทันทีหลังยืนยัน</span>
+              <span style="color:var(--emerald-light);">Web App 6 โมดูล + 6 Skills + สิทธิ์เข้า Zoom สด</span>
+            </div>
+            <div class="summary-row total">
+              <span>ยอดชำระรวมสุทธิ</span>
+              <span style="color:var(--emerald-light);" id="smeSummaryTotal">฿5,900</span>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">
+            ยืนยันจองที่นั่ง &amp; รับรหัสชำระเงิน (PromptPay)
+          </button>
+        </form>
+
+        <div id="smeConfirm" class="confirmation-card" style="display:none;margin-top:14px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+            <strong style="color:var(--emerald-light);font-size:1.02rem;">✓ จองที่นั่งสำเร็จ (รอแนบสลิปยืนยัน)</strong>
+            <span class="mono" style="padding:4px 10px;border-radius:8px;background:#059669;color:#FFFFFF;font-weight:700;" id="smeBookingId">SCP-2026-8841</span>
+          </div>
+          <div style="font-size:0.88rem;color:var(--text-secondary);line-height:1.65;" id="smeConfirmText"></div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a href="upsell-oto.html" class="btn btn-primary" id="goOtoBtn">⚡ ไปรับสิทธิ์พิเศษหลังจอง (15 นาที) →</a>
+            <button type="button" class="btn btn-b2b" id="copySmeBtn">คัดลอกสรุปส่ง LINE OA</button>
+            <button type="button" class="btn btn-ghost" id="resetSmeBtn">แก้ไขข้อมูล</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: B2B QUOTE GENERATOR -->
+      <div id="paneB2b" style="display:none;">
+        <form id="b2bForm">
+          <div class="form-grid">
+            <div class="field">
+              <label for="b2bCompany">ชื่อบริษัท / นิติบุคคล *</label>
+              <input id="b2bCompany" type="text" required placeholder="เช่น บริษัท เอเป็กซ์ ซัพพลาย จำกัด" />
+            </div>
+            <div class="field">
+              <label for="b2bTaxId">เลขประจำตัวผู้เสียภาษี (13 หลัก)</label>
+              <input id="b2bTaxId" type="text" placeholder="01055xxxxxxxx (ไม่บังคับ)" />
+            </div>
+            <div class="field">
+              <label for="b2bSize">ขนาดทีมขายที่เข้าอบรม</label>
+              <select id="b2bSize">
+                <option value="49000">ทีมขายไม่เกิน 15 คน — 49,000 บ. (Standard Corporate)</option>
+                <option value="69000">ทีมขาย 16–25 คน + 2 กลุ่มสินค้า — 69,000 บ.</option>
+                <option value="89000">Enterprise 26–40 คน + Custom CRM Sync — 89,000 บ.</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b2bFormat">รูปแบบการจัดอบรม (1 วันเต็ม)</label>
+              <select id="b2bFormat">
+                <option value="Onsite ที่บริษัท (กทม./ปริมณฑล)">Onsite ที่บริษัท (กทม./ปริมณฑล)</option>
+                <option value="Live Private Zoom (ออนไลน์ทั้งทีม)">Live Private Zoom (ออนไลน์ทั้งทีม)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="b2bContactName">ผู้ติดต่อ (Sales Manager / HR / MD) *</label>
+              <input id="b2bContactName" type="text" required placeholder="เช่น คุณนภาวรรณ (Sales Director)" />
+            </div>
+            <div class="field">
+              <label for="b2bContactInfo">เบอร์โทร / อีเมลรับใบเสนอราคา *</label>
+              <input id="b2bContactInfo" type="text" required placeholder="08x-xxx-xxxx / email@company.co.th" />
+            </div>
+          </div>
+
+          <div class="summary-box tabular">
+            <div class="summary-row">
+              <span>ค่าบริการก่อน VAT (Pre-VAT)</span>
+              <span id="qSubtotal">฿49,000</span>
+            </div>
+            <div class="summary-row">
+              <span>ภาษีมูลค่าเพิ่ม (VAT 7%)</span>
+              <span id="qVat">฿3,430</span>
+            </div>
+            <div class="summary-row">
+              <span>หัก ณ ที่จ่าย 3% (ค่าบริการ/อบรม)</span>
+              <span style="color:var(--amber-light);" id="qWht">-฿1,470</span>
+            </div>
+            <div class="summary-row total">
+              <span>ยอดโอนสุทธิ (รวม VAT หัก WHT 3%)</span>
+              <span style="color:var(--cyan);" id="qNetPay">฿50,960</span>
+            </div>
+            <div class="summary-row" style="color:#B45309;font-size:0.83rem;">
+              <span>ประมาณการประหยัดภาษีนิติบุคคล (หักรายจ่าย 200% @ CIT 20%)</span>
+              <strong id="qTaxSave">ประหยัด ~฿19,600 (ต้นทุนจริง ~฿29,400)</strong>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-b2b btn-lg" style="width:100%;">
+            สร้างใบเสนอราคา B2B ทันที (พร้อมส่งฝ่ายจัดซื้อ/HR)
+          </button>
+        </form>
+
+        <div id="b2bConfirm" class="confirmation-card" style="display:none;margin-top:14px;background:#EFF6FF;border-color:rgba(37,99,235,0.3);">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+            <strong style="color:var(--cyan);font-size:1.02rem;">🧾 สร้างใบเสนอราคาเบื้องต้นสำเร็จ</strong>
+            <span class="mono" style="padding:4px 10px;border-radius:8px;background:#2563EB;color:#FFFFFF;font-weight:700;" id="b2bQuoteId">QT-B2B-2026-4102</span>
+          </div>
+          <pre style="margin:0;padding:12px;border-radius:10px;background:#FFFFFF;border:1px solid rgba(37,99,235,0.18);white-space:pre-wrap;font-family:var(--font-sans);font-size:0.84rem;color:#1E293B;line-height:1.65;" id="b2bQuotePreview"></pre>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary" id="copyB2bBtn">คัดลอกใบเสนอราคาส่ง HR / จัดซื้อ</button>
+            <button type="button" class="btn btn-ghost" id="resetB2bBtn">สร้างใบเสนอราคาใหม่</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Deterministic Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      const fmtTHB = (n) => '฿' + Math.round(n).toLocaleString('th-TH');
+
+      // ---------- Toast ----------
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2800);
+      }
+
+      // ---------- HelpTip Auto-clamped Portal ----------
+      const popover = document.getElementById('helpPopover');
+      const hpTitle = document.getElementById('hpTitle');
+      const hpWhat = document.getElementById('hpWhat');
+      const hpWhen = document.getElementById('hpWhen');
+      const hpEffect = document.getElementById('hpEffect');
+      const hpKbd = document.getElementById('hpKbd');
+      let activeHelpBtn = null;
+
+      function closeHelp() {
+        popover.classList.remove('open');
+        popover.setAttribute('aria-hidden', 'true');
+        if (activeHelpBtn) {
+          activeHelpBtn.setAttribute('aria-expanded', 'false');
+          activeHelpBtn = null;
+        }
+      }
+
+      function openHelp(btn) {
+        if (activeHelpBtn === btn && popover.classList.contains('open')) {
+          closeHelp();
+          return;
+        }
+        if (activeHelpBtn) activeHelpBtn.setAttribute('aria-expanded', 'false');
+        activeHelpBtn = btn;
+        btn.setAttribute('aria-expanded', 'true');
+
+        hpTitle.textContent = btn.dataset.helpTitle || 'คำอธิบาย';
+        hpWhat.textContent = btn.dataset.helpWhat || '';
+        hpWhen.textContent = btn.dataset.helpWhen || '';
+        hpEffect.textContent = btn.dataset.helpEffect || '';
+        if (btn.dataset.helpKbd) {
+          hpKbd.textContent = btn.dataset.helpKbd;
+          hpKbd.style.display = 'inline-block';
+        } else {
+          hpKbd.style.display = 'none';
+        }
+
+        popover.classList.add('open');
+        popover.setAttribute('aria-hidden', 'false');
+
+        // Measure and viewport-clamp
+        const rect = btn.getBoundingClientRect();
+        const pw = popover.offsetWidth;
+        const ph = popover.offsetHeight;
+        const margin = 12;
+
+        let left = rect.left + rect.width / 2 - pw / 2;
+        left = Math.max(margin, Math.min(left, window.innerWidth - pw - margin));
+
+        let top = rect.bottom + 10;
+        if (top + ph > window.innerHeight - margin) {
+          top = rect.top - ph - 10;
+        }
+        top = Math.max(margin, Math.min(top, window.innerHeight - ph - margin));
+
+        popover.style.left = left + 'px';
+        popover.style.top = top + 'px';
+      }
+
+      document.addEventListener('click', (e) => {
+        const btn = e.target.closest('.help-tip');
+        if (btn) {
+          e.stopPropagation();
+          e.preventDefault();
+          openHelp(btn);
+          return;
+        }
+        if (popover.classList.contains('open') && !e.target.closest('#helpPopover')) {
+          closeHelp();
+        }
+      });
+
+      document.getElementById('hpClose').addEventListener('click', closeHelp);
+      window.addEventListener('scroll', () => { if (popover.classList.contains('open')) closeHelp(); }, { passive: true });
+      window.addEventListener('resize', () => { if (popover.classList.contains('open')) closeHelp(); });
+
+      // ---------- Win-Rate & Revenue Lift Calculator ----------
+      const inReps = document.getElementById('inReps');
+      const inLeads = document.getElementById('inLeads');
+      const inRate = document.getElementById('inRate');
+      const inDeal = document.getElementById('inDeal');
+      let selectedLift = 10;
+
+      const presets = {
+        sme: { reps: 5, leads: 40, rate: 15, deal: 35000 },
+        clinic: { reps: 10, leads: 65, rate: 18, deal: 22000 },
+        b2b: { reps: 15, leads: 30, rate: 14, deal: 85000 }
+      };
+
+      function updateCalc() {
+        const reps = Number(inReps.value);
+        const leads = Number(inLeads.value);
+        const rate = Number(inRate.value);
+        const deal = Number(inDeal.value);
+
+        document.getElementById('outReps').textContent = reps + ' คน';
+        document.getElementById('outLeads').textContent = leads + ' ราย/คน';
+        document.getElementById('outRate').textContent = rate + '%';
+        document.getElementById('outDeal').textContent = fmtTHB(deal);
+
+        const totalLeads = reps * leads;
+        const baseDeals = totalLeads * (rate / 100);
+        const baseRev = baseDeals * deal;
+
+        const liftCalc = (pts) => {
+          const cappedNewRate = Math.min(85, rate + pts);
+          const actualPts = cappedNewRate - rate;
+          const extraDeals = totalLeads * (actualPts / 100);
+          return { newRate: cappedNewRate, actualPts, extraDeals, extraRev: extraDeals * deal };
+        };
+
+        const l5 = liftCalc(5);
+        const l10 = liftCalc(10);
+        const l15 = liftCalc(15);
+        const cur = selectedLift === 5 ? l5 : selectedLift === 15 ? l15 : l10;
+
+        document.getElementById('lift5Val').textContent = '+' + fmtTHB(l5.extraRev);
+        document.getElementById('lift10Val').textContent = '+' + fmtTHB(l10.extraRev);
+        document.getElementById('lift15Val').textContent = '+' + fmtTHB(l15.extraRev);
+
+        document.getElementById('calcHeadline').textContent =
+          `ยอดขายเพิ่มขึ้นต่อเดือน (กรณี Close Rate เพิ่ม +${cur.actualPts} จุด จาก ${rate}% → ${cur.newRate}%)`;
+        document.getElementById('calcExtraMonthly').textContent = '+' + fmtTHB(cur.extraRev) + ' / เดือน';
+        document.getElementById('calcExtraYearly').textContent = '+' + fmtTHB(cur.extraRev * 12) + ' / ปี';
+        document.getElementById('calcExtraDeals').textContent = '+' + Math.round(cur.extraDeals).toLocaleString('th-TH') + ' ดีล/เดือน';
+        document.getElementById('calcTotalLeads').textContent = totalLeads.toLocaleString('th-TH');
+
+        const newRev = baseRev + cur.extraRev;
+        document.getElementById('barBaseRate').textContent = rate + '%';
+        document.getElementById('barBaseMoney').textContent = fmtTHB(baseRev) + '/ด.';
+        document.getElementById('barNewRate').textContent = cur.newRate + '%';
+        document.getElementById('barNewMoney').textContent = fmtTHB(newRev) + '/ด.';
+
+        const basePct = newRev > 0 ? Math.max(12, Math.round((baseRev / newRev) * 100)) : 50;
+        document.getElementById('barBaseFill').style.width = basePct + '%';
+        document.getElementById('barNewFill').style.width = '100%';
+
+        const dailyExtra = cur.extraRev / 30;
+        const smeDays = dailyExtra > 0 ? Math.max(1, Math.ceil(5900 / dailyExtra)) : 30;
+        const b2bDays = dailyExtra > 0 ? Math.max(1, Math.ceil(29400 / dailyExtra)) : 30;
+        document.getElementById('paybackSme').textContent = smeDays <= 1 ? 'คืนทุนภายใน 1 วัน' : `คืนทุนใน ${smeDays} วัน`;
+        document.getElementById('paybackB2b').textContent = b2bDays <= 1 ? 'คืนทุนภายใน 1 วัน' : `คืนทุนใน ${b2bDays} วัน`;
+      }
+
+      [inReps, inLeads, inRate, inDeal].forEach((el) => el.addEventListener('input', updateCalc));
+
+      document.querySelectorAll('.preset-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.preset-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          const p = presets[btn.dataset.preset];
+          if (!p) return;
+          inReps.value = p.reps;
+          inLeads.value = p.leads;
+          inRate.value = p.rate;
+          inDeal.value = p.deal;
+          updateCalc();
+        });
+      });
+
+      document.querySelectorAll('.lift-tab').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          document.querySelectorAll('.lift-tab').forEach((t) => {
+            t.classList.remove('active');
+            t.setAttribute('aria-selected', 'false');
+          });
+          tab.classList.add('active');
+          tab.setAttribute('aria-selected', 'true');
+          selectedLift = Number(tab.dataset.lift);
+          updateCalc();
+        });
+      });
+
+      updateCalc();
+
+      // ---------- 6-Module Interactive Showcase ----------
+      const modulesData = [
+        {
+          code: '01 · Pre-Meeting Intelligence',
+          impact: 'เตรียมคุยใน 20 วิ',
+          inputLabel: 'INPUT: ข้อมูลลูกค้าดิบจากแชท/เว็บ',
+          inputText: 'ลูกค้า: คลินิกความงาม 4 สาขา (กทม.)\nข้อความทัก: "สนใจระบบดูแลทีมแอดมิน 8 คน ตอนนี้ยิงแอดเดือนละ 2.5 แสน แต่แอดมินตอบช้าและปิดเคสตกหล่นเยอะ"\nผู้ติดต่อ: คุณเมย์ (ผู้จัดการสาขา)',
+          outputLabel: 'AI CO-PILOT OUTPUT: Brief + 5 คำถามเจาะปิดดีล',
+          copyText: 'Executive Brief: คลินิก 4 สาขา งบแอด 2.5 แสน/ด. Pain หลักคือ Response ช้าและปิดเคสหลุด -> คำถามเปิด: ตอนนี้เคสที่ทักมาแล้วหลุดช่วง 15 นาทีแรก คิดเป็นประมาณกี่ % ต่อเดือนครับ?',
+          cards: [
+            { title: '🎯 Pain Point & มูลค่าความเสียหายแฝง', body: 'งบแอด 250,000 บ./ด. หากแชทตกหล่นแค่ 15% = สูญเสียโอกาสขาย ~37,500–80,000 บ./เดือน ทันที — เหมาะขายมุม ROI คืนทุนไว ไม่ใช่มุมซอฟต์แวร์' },
+            { title: '👤 สัญญาณผู้ตัดสินใจ (Decision-Maker Clue)', body: 'คุณเมย์เป็นผู้จัดการสาขา (Influencer) ต้องถามเพื่อเชื่อมต่อไปหาคุณหมอ/เจ้าของคลินิก (Economic Buyer) และเตรียมสรุป 1 หน้าสำหรับนำเสนอ' },
+            { title: '❓ 5 คำถาม Discovery ที่ควรถามทันที', body: '1) ตอนนี้แอดมิน 8 คนใช้เวลาตอบเฉลี่ยกี่นาที? 2) ช่วงไหนที่แชทหลุดหนักสุด? 3) เคสเฉลี่ยต่อบิลอยู่ที่เท่าไหร่? 4) เคยลองใช้เครื่องมืออะไรแล้วติดปัญหาไหน? 5) ถ้าลดเคสหลุดได้ 10% ใน 30 วัน ใครร่วมอนุมัติงบนี้กับคุณเมย์ครับ?' }
+          ]
+        },
+        {
+          code: '02 · Next Best Action & Follow-Up',
+          impact: 'กู้ดีลเงียบ +28%',
+          inputLabel: 'INPUT: สถานะดีลปัจจุบัน',
+          inputText: 'ดีล: บริษัท แพ็กเกจจิ้ง โปร จำกัด (฿145,000)\nStage: Proposal Sent (ส่งใบเสนอราคาแล้ว)\nเงียบมาแล้ว: 6 วัน\nหมายเหตุ: ลูกค้าอ่าน LINE แล้วไม่ตอบ',
+          outputLabel: 'AI CO-PILOT OUTPUT: ความเร่งด่วน + 3 ข้อความติดตามภาษาไทย',
+          copyText: 'สวัสดีครับคุณเอก ผมทำตารางเทียบต้นทุน 30 วันแบบสั้นๆ เผื่อช่วยคุณเอกสรุปให้ทีมบริหารง่ายขึ้นครับ สะดวกให้ผมโทรอัปเดตสั้นๆ 5 นาทีพรุ่งนี้ช่วง 10:30 หรือ 14:00 ดีครับ?',
+          cards: [
+            { title: '⚡ Urgency Score: 84/100 (ต้องทักภายในวันนี้ 10:30–11:30 น.)', body: 'ดีลระดับแสนที่เงียบเกิน 5 วันหลังส่งใบเสนอราคา มักติดที่ "เทียบราคาคู่แข่ง" หรือ "ยังไม่ได้นำเสนอผู้บริหาร" ห้ามทักแค่ว่า "ได้ดูหรือยังครับ?"' },
+            { title: '💬 โทนที่ 1 — ให้คุณค่าก่อน (Value Drop)', body: '"สวัสดีครับคุณเอก ผมสรุปตารางคืนทุน 1 หน้าแบบสั้นๆ สำหรับทีม 12 คนส่งแนบไว้ให้ครับ เผื่อคุณเอกใช้คุยกับ MD ได้เลยโดยไม่ต้องเสียเวลาสรุปเอง"' },
+            { title: '📅 โทนที่ 2 — ปิดนัดแบบให้เลือกเวลา (Micro-Commitment)', body: '"ถ้ามีจุดไหนอยากปรับขอบเขตให้เข้ากับงบไตรมาสนี้ ผมสะดวกโทรคุยสั้นๆ 5 นาที พรุ่งนี้ 10:30 หรือ 14:00 ดีครับ?"' }
+          ]
+        },
+        {
+          code: '03 · Objection & Win-Loss Coach',
+          impact: 'พลิกเกมข้อโต้แย้ง',
+          inputLabel: 'INPUT: ข้อโต้แย้งจริงจากลูกค้า',
+          inputText: 'ลูกค้าพิมพ์มาว่า:\n"ราคา 49,000 บาทสูงไปหน่อยครับ ขอคิดดูก่อนนะ อีกเจ้าเขาคิดแค่ 19,000 บาทเอง"',
+          outputLabel: 'AI CO-PILOT OUTPUT: 3 สคริปต์รับมือ + Win-Loss Insight',
+          copyText: 'เข้าใจเลยครับพี่ ถ้าดูแค่ตัวเลขเริ่มต้น 19,000 ถูกกว่าชัดเจนครับ แต่สิ่งที่ทำให้ทีมขายปิดยอดเพิ่มจริงคือการปรับ Role-Play ให้ตรงสินค้าบริษัท + หักภาษีอบรมได้ 200% เหลือต้นทุนจริง ~29,400 บ. ครับ',
+          cards: [
+            { title: '🛡️ สคริปต์ A — ยอมรับ + เทียบต้นทุนสุทธิหลังภาษี 200%', body: '"เข้าใจเลยครับพี่ ถ้าดูแค่ราคาหน้าใบเสนอราคาต่างกันจริงครับ แต่แพ็กเกจของเราหักภาษีอบรมได้ 200% ต้นทุนสุทธิของบริษัทเหลือราว 29,400 บ. (เฉลี่ยคนละ 1,960 บ. สำหรับ 15 คน) แถมได้ระบบซ้อมปิดดีลเฉพาะสินค้าพี่ใช้ต่อได้ตลอดไม่เสียรายเดือนครับ"' },
+            { title: '🎯 สคริปต์ B — แยกตัวจริงจากของถูก (Cost of Inaction)', body: '"ไม่ทราบว่าแพ็ก 19,000 บ. ของอีกเจ้าเขารวมการปรับ AI ซ้อมปิดดีลกับข้อโต้แย้งลูกค้าจริงของพี่ด้วยไหมครับ? เพราะถ้าเรียนแค่ทฤษฎีแล้วเซลส์ยังปิดดีลหลุดเดือนละ 2 เคส ต้นทุนที่หายไปจะสูงกว่าส่วนต่างหลายเท่าเลยครับ"' },
+            { title: '📊 Win-Loss Pattern Insight', body: 'จากสถิติเคสที่ชนะข้อโต้แย้ง "แพงไป": 74% ปิดได้เมื่อเปลี่ยนโฟกัสจาก "ราคารวม" เป็น "ราคาต่อหัว + ระยะคืนทุนภายใน 1 ดีล"' }
+          ]
+        },
+        {
+          code: '04 · Pipeline Health & Risk Alert',
+          impact: 'ไม่ต้องย้าย CRM',
+          inputLabel: 'INPUT: ไฟล์ CSV จาก Google Sheets / Excel เดิม',
+          inputText: 'อัปโหลด: q4_sales_pipeline.csv (10 ดีล · มูลค่ารวม ฿1,840,000)\nคอลัมน์: deal_id, company, owner, stage, value_thb, days_since_last_activity, has_decision_maker, next_step',
+          outputLabel: 'AI MANAGER REPORT: จับดีลค้างท่อ & สั่งการทันที',
+          copyText: 'Pipeline Alert: มูลค่ารวม ฿1,840,000 | Weighted Forecast ฿985,000 | เสี่ยงสูง ฿610,000 (3 ดีลค้างท่อ >14 วัน และ 2 ดีลยังไม่เจอผู้ตัดสินใจ)',
+          cards: [
+            { title: '🔴 ดีลเสี่ยงสูง (ค้างท่อ >14 วัน) — มูลค่ารวม ฿610,000', body: '• DEAL-004 บจก. สยามโลจิสติกส์ (฿280,000 · เงียบ 18 วัน · ไม่มี Next Step)\n• DEAL-007 โรงงานไทยแพ็ก (฿210,000 · เงียบ 15 วัน · ขาด Decision-Maker)' },
+            { title: '🟡 ดีลคอขวด (ขาดผู้ตัดสินใจ / Next Step)', body: 'DEAL-009 คลินิกออร่า (฿120,000) โอกาสปิด 60% แต่ยังคุยแค่ฝ่ายจัดซื้อ ยังไม่เคยนัด MD' },
+            { title: '✅ Top 3 Manager Interventions สัปดาห์นี้', body: '1) โทรประกบเซลส์ปิดนัด 3 สายกับ MD ของสยามโลจิสติกส์ภายในพฤหัสนี้ 2) ส่ง Case Study ROI ให้โรงงานไทยแพ็ก 3) บังคับกรอก Next Step ทุกดีลก่อนประชุมวันจันทร์' }
+          ]
+        },
+        {
+          code: '05 · 🎙️ อัดเสียงประชุม → MoM → Next Best Action → กรอกอัปเดต CRM อัตโนมัติ',
+          impact: 'ครบ 4 ขั้นตอนใน 1 คลิก',
+          inputLabel: 'STEP 1: 🎙️ อัดเสียงสด (th-TH) หรืออัปโหลดไฟล์เสียง (.mp3/.m4a/.webm)',
+          inputText: '🔴 Live Audio Recorder (00:15 / กำลังถอดเสียงภาษาไทยอัตโนมัติ):\n"คุยกับคุณบอย HR + คุณก้อง Sales Dir บจก. เมโทรเทค ทีมขาย 12 คน มูลค่าดีล 49,000 บ. ปัญหาคือเซลส์ใหม่เทรนนาน 2 เดือน อยากจัด Onsite กลางเดือนหน้า ขอใบเสนอราคาหักภาษี 200% ส่งวันศุกร์นี้ครับ"',
+          outputLabel: 'STEP 2–4: 📝 MoM ทางการ → 🎯 Next Best Action → 🔄 Auto-Update CRM',
+          copyText: 'MoM บจก. เมโทรเทค -> Next Best Action: ส่งใบเสนอราคา B2B 49,000 บ. (200% Tax) ภายในศุกร์ 15:00 น. -> Auto-CRM Sync: อัปเดต Stage=Proposal, Value=49000, Days_Silent=0 ลง Pipeline + Google Sheets/HubSpot Webhook สำเร็จ!',
+          cards: [
+            { title: '📝 STEP 2 — Formal Thai MoM (Minutes of Meeting)', body: 'สร้างรายงานการประชุมครบ 4 ส่วน: ข้อมูลการประชุม, สรุปประเด็นสำคัญ, มติที่ตกลงร่วมกัน, และตาราง Action Items (งาน / ผู้รับผิดชอบ / กำหนดส่ง) พร้อมปุ่ม Export .md & คัดลอกส่ง LINE' },
+            { title: '🎯 STEP 3 — Auto Next Best Action & Follow-Up (ส่งต่อ Module 02)', body: 'สร้างข้อความ LINE Recap + แนะนำจังหวะติดตามผลอัตโนมัติ พร้อมปุ่ม 1-Click ส่งข้อมูลดีลนี้เข้า Module 02 ทันที' },
+            { title: '🔄 STEP 4 — กรอกอัปเดต CRM อัตโนมัติ (Zero Manual Data Entry)', body: 'กรอกฟอร์ม 12 ฟิลด์ให้อัตโนมัติ (Company, Stage, Value ฿49,000, Decision-Maker, Next Step, Reset วันเงียบ = 0) → กด 1 คลิกอัปเดตเข้า Pipeline ในแอปทันที หรือยิง Webhook (POST JSON) เข้า Google Sheets / HubSpot / Notion / R-CRM!' }
+          ]
+        },
+        {
+          code: '06 · 🥊 AI Sales Role-Play Simulator (HERO)',
+          impact: 'ซ้อมก่อนลงสนามจริง',
+          inputLabel: 'SCENARIO: เลือกคู่ซ้อม AI 4 นิสัยลูกค้าไทยสายโหด',
+          inputText: 'คู่ซ้อมที่เลือก: 😤 จัดซื้อ B2B สายเทียบคู่แข่ง\nด่าน: ลูกค้ากดราคาและขอเทียบเจ้าอื่น 3 เจ้า\n\nคำถามท้าทายจาก AI Buyer:\n"ตอนนี้ทางจัดซื้อมีใบเสนอราคาอีก 2 เจ้าที่ถูกกว่าคุณ 20% คุณช่วยอธิบายหน่อยว่าทำไมบอร์ดต้องอนุมัติจ่ายแพงกว่าให้คุณ?"',
+          outputLabel: 'LIVE SCORECARD (0–100) + SENTENCE-LEVEL COACHING',
+          copyText: 'Scorecard รวม 88/100 (Discovery 86 | Empathy 90 | Value Framing 92 | Closing CTA 84) — คำแนะนำ: ปิดท้ายด้วยคำถามยืนยันเกณฑ์ตัดสินใจของบอร์ด',
+          isHero: true,
+          scores: [
+            { label: 'Discovery (ตั้งคำถามเจาะ)', val: 86, color: '#2563EB' },
+            { label: 'Empathy (รับฟังไม่เถียง)', val: 90, color: '#7C3AED' },
+            { label: 'Value Framing (ชูความคุ้มค่า)', val: 92, color: '#059669' },
+            { label: 'Closing CTA (ปิดนัดชัดเจน)', val: 84, color: '#D97706' }
+          ],
+          cards: [
+            { title: '🥊 4 คาแรคเตอร์ลูกค้า AI ในระบบพร้อมซ้อม', body: '1) เจ้าของ SME สายต่อราคาโหด  2) จัดซื้อ B2B สายเทียบคู่แข่ง  3) ลูกค้าทักแชทขอคิดดูก่อน  4) ผู้บริหารเวลาน้อยขี้รำคาญ (ปรับเพิ่มสินค้าบริษัทคุณได้ในแพ็ก B2B)' },
+            { title: '✍️ Sentence-by-Sentence Coaching', body: 'ประโยคเดิม: "ของเรามีฟีเจอร์เยอะกว่าครับ" → ควรปรับเป็น: "2 เจ้าที่เทียบมา เขาให้เซลส์ซ้อมโต้ตอบข้อโต้แย้งภาษาไทยก่อนโทรจริงไหมครับ? เพราะจุดนี้คือตัวที่ดันยอดปิดดีล +10% ใน 30 วันแรก"' }
+          ]
+        }
+      ];
+
+      const stageEl = document.getElementById('moduleStage');
+      const modTabs = Array.from(document.querySelectorAll('.mod-tab'));
+
+      function renderModule(idx) {
+        const m = modulesData[idx];
+        modTabs.forEach((t, i) => {
+          t.classList.toggle('active', i === idx);
+          t.setAttribute('aria-selected', i === idx ? 'true' : 'false');
+        });
+
+        let scoreHtml = '';
+        if (m.scores) {
+          scoreHtml = `<div class="score-bars tabular">` + m.scores.map((s) => `
+            <div class="score-metric">
+              <div class="score-metric-top">
+                <span style="color:var(--text-secondary);">${s.label}</span>
+                <strong class="mono" style="color:${s.color};">${s.val}/100</strong>
+              </div>
+              <div class="bar-track" style="height:7px;">
+                <div class="bar-fill" style="width:${s.val}%;background:${s.color};"></div>
+              </div>
+            </div>
+          `).join('') + `</div>`;
+        }
+
+        const cardsHtml = m.cards.map((c) => `
+          <div class="output-card-item">
+            <strong>${c.title}</strong>
+            <div style="white-space:pre-line;">${c.body}</div>
+          </div>
+        `).join('');
+
+        stageEl.innerHTML = `
+          <div class="mod-panel">
+            <div class="panel-kicker">
+              <span>${m.inputLabel}</span>
+              <span class="impact-pill">${m.impact}</span>
+            </div>
+            <div style="font-size:1.05rem;font-weight:700;color:var(--text-primary);margin-bottom:10px;">${m.code}</div>
+            <div class="code-box">${m.inputText}</div>
+            <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-ghost" id="copyModBtn" style="padding:8px 14px;font-size:0.84rem;">📋 คัดลอกตัวอย่าง Output</button>
+              <button type="button" class="btn btn-primary" data-open-modal="sme" style="padding:8px 14px;font-size:0.84rem;">รับโมดูลนี้ในรอบสด</button>
+            </div>
+          </div>
+          <div class="mod-panel" style="${m.isHero ? 'border-color:rgba(37,99,235,0.32);background:linear-gradient(155deg,#EFF6FF,#FFFFFF);' : ''}">
+            <div class="panel-kicker">
+              <span style="color:${m.isHero ? '#1E40AF' : 'var(--cyan)'};">${m.outputLabel}</span>
+              <span class="mono" style="font-size:0.74rem;color:var(--emerald-light);">✓ Ready in Web App + Skill</span>
+            </div>
+            <div class="output-block">
+              ${scoreHtml}
+              ${cardsHtml}
+            </div>
+          </div>
+        `;
+
+        const copyBtn = document.getElementById('copyModBtn');
+        if (copyBtn) {
+          copyBtn.addEventListener('click', () => {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(m.copyText).catch(() => {});
+            }
+            showToast(`คัดลอกตัวอย่าง ${m.code} เรียบร้อยแล้ว`);
+          });
+        }
+      }
+
+      modTabs.forEach((tab, i) => {
+        tab.addEventListener('click', () => renderModule(i));
+      });
+      renderModule(5); // Start on Hero Module 06
+
+      // Keyboard shortcuts 1-6 for modules, Esc for closing modals/popovers
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeHelp();
+          document.querySelectorAll('.modal-backdrop.open').forEach((m) => m.classList.remove('open'));
+          return;
+        }
+        const tag = (e.target && e.target.tagName) || '';
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+        if (e.key >= '1' && e.key <= '6') {
+          renderModule(Number(e.key) - 1);
+          showToast(`สลับไปยังโมดูล 0${e.key} แล้ว`);
+        }
+      });
+
+      // ---------- FAQ Accordion ----------
+      document.querySelectorAll('.faq-q').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = btn.closest('.faq-item');
+          const isOpen = item.classList.toggle('open');
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      });
+
+      // ---------- Modals (Guide + Checkout / B2B Quote) ----------
+      const guideModal = document.getElementById('guideModal');
+      const checkoutModal = document.getElementById('checkoutModal');
+      const tabSmeBtn = document.getElementById('tabSmeBtn');
+      const tabB2bBtn = document.getElementById('tabB2bBtn');
+      const paneSme = document.getElementById('paneSme');
+      const paneB2b = document.getElementById('paneB2b');
+
+      function switchCheckoutTab(mode) {
+        const isSme = mode === 'sme';
+        paneSme.style.display = isSme ? 'block' : 'none';
+        paneB2b.style.display = isSme ? 'none' : 'block';
+        tabSmeBtn.className = 'modal-tab' + (isSme ? ' active-sme' : '');
+        tabB2bBtn.className = 'modal-tab' + (!isSme ? ' active-b2b' : '');
+        tabSmeBtn.setAttribute('aria-selected', isSme ? 'true' : 'false');
+        tabB2bBtn.setAttribute('aria-selected', !isSme ? 'true' : 'false');
+      }
+
+      document.getElementById('openGuideBtn').addEventListener('click', () => {
+        closeHelp();
+        guideModal.classList.add('open');
+      });
+
+      document.addEventListener('click', (e) => {
+        const openBtn = e.target.closest('[data-open-modal]');
+        if (openBtn) {
+          closeHelp();
+          switchCheckoutTab(openBtn.dataset.openModal);
+          checkoutModal.classList.add('open');
+          return;
+        }
+        const closeBtn = e.target.closest('[data-close-modal]');
+        if (closeBtn) {
+          document.getElementById(closeBtn.dataset.closeModal).classList.remove('open');
+          return;
+        }
+        if (e.target.classList.contains('modal-backdrop')) {
+          e.target.classList.remove('open');
+        }
+      });
+
+      tabSmeBtn.addEventListener('click', () => switchCheckoutTab('sme'));
+      tabB2bBtn.addEventListener('click', () => switchCheckoutTab('b2b'));
+
+      // SME Pack price sync
+      const smePack = document.getElementById('smePack');
+      function updateSmeSummary() {
+        const val = Number(smePack.value);
+        document.getElementById('smeSummaryLabel').textContent =
+          val === 9900 ? 'แพ็กคู่ทีมขาย SME (2 ท่าน · ประหยัด 1,900 บ.)' : 'SME / Sales Pro Cohort (1 ท่าน)';
+        document.getElementById('smeSummaryTotal').textContent = fmtTHB(val);
+      }
+      smePack.addEventListener('change', updateSmeSummary);
+      updateSmeSummary();
+
+      let lastSmeSummaryText = '';
+      document.getElementById('smeForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const code = 'SCP-2026-' + Math.floor(1000 + Math.random() * 9000);
+        const val = Number(smePack.value);
+        const cohort = document.getElementById('smeCohort').value;
+        const name = document.getElementById('smeName').value.trim();
+        const contact = document.getElementById('smeContact').value.trim();
+        const email = document.getElementById('smeEmail').value.trim();
+
+        document.getElementById('smeBookingId').textContent = code;
+        const otoLink = document.getElementById('goOtoBtn');
+        if (otoLink) otoLink.href = 'upsell-oto.html?ref=' + encodeURIComponent(code);
+        document.getElementById('smeConfirmText').innerHTML =
+          `ผู้จอง: <strong>${name}</strong> (${contact})<br>` +
+          `รอบเรียน: <strong>${cohort}</strong><br>` +
+          `ยอดโอน PromptPay: <strong style="color:var(--emerald-light);">${fmtTHB(val)}</strong> (ส่งลิงก์ Web App + 6 Skills ไปที่ ${email} ทันทีหลังยืนยันสลิป)`;
+
+        lastSmeSummaryText =
+          `[จองรอบสด AI Sales Co-Pilot & Role-Play]\nรหัสจอง: ${code}\nชื่อ: ${name}\nติดต่อ: ${contact}\nอีเมล: ${email}\nรอบ: ${cohort}\nยอดชำระ: ${fmtTHB(val)}`;
+
+        document.getElementById('smeForm').style.display = 'none';
+        document.getElementById('smeConfirm').style.display = 'grid';
+        showToast(`สร้างรหัสจอง ${code} สำเร็จแล้ว`);
+      });
+
+      document.getElementById('copySmeBtn').addEventListener('click', () => {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(lastSmeSummaryText).catch(() => {});
+        }
+        showToast('คัดลอกสรุปการจองพร้อมส่ง LINE OA แล้ว');
+      });
+
+      document.getElementById('resetSmeBtn').addEventListener('click', () => {
+        document.getElementById('smeForm').style.display = 'block';
+        document.getElementById('smeConfirm').style.display = 'none';
+      });
+
+      // B2B Quote math sync
+      const b2bSize = document.getElementById('b2bSize');
+      function updateB2bMath() {
+        const sub = Number(b2bSize.value);
+        const vat = Math.round(sub * 0.07);
+        const wht = Math.round(sub * 0.03);
+        const net = sub + vat - wht;
+        const taxSave = Math.round(sub * 0.40); // 200% deduction * 20% CIT
+        const effCost = sub - taxSave;
+
+        document.getElementById('qSubtotal').textContent = fmtTHB(sub);
+        document.getElementById('qVat').textContent = fmtTHB(vat);
+        document.getElementById('qWht').textContent = '-' + fmtTHB(wht);
+        document.getElementById('qNetPay').textContent = fmtTHB(net);
+        document.getElementById('qTaxSave').textContent = `ประหยัด ~${fmtTHB(taxSave)} (ต้นทุนจริง ~${fmtTHB(effCost)})`;
+      }
+      b2bSize.addEventListener('change', updateB2bMath);
+      updateB2bMath();
+
+      let lastB2bQuoteText = '';
+      document.getElementById('b2bForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const qid = 'QT-B2B-2026-' + Math.floor(1000 + Math.random() * 9000);
+        const comp = document.getElementById('b2bCompany').value.trim();
+        const taxId = document.getElementById('b2bTaxId').value.trim() || 'ระบุภายหลังในใบกำกับภาษี';
+        const sub = Number(b2bSize.value);
+        const vat = Math.round(sub * 0.07);
+        const wht = Math.round(sub * 0.03);
+        const net = sub + vat - wht;
+        const eff = sub - Math.round(sub * 0.40);
+        const fmt = document.getElementById('b2bFormat').value;
+        const cname = document.getElementById('b2bContactName').value.trim();
+        const cinfo = document.getElementById('b2bContactInfo').value.trim();
+
+        lastB2bQuoteText =
+          `ใบเสนอราคาเบื้องต้น: ${qid}\n` +
+          `เรียน: ${cname} — ${comp} (Tax ID: ${taxId})\n` +
+          `หลักสูตร: AI Sales Co-Pilot & Role-Play Engine (Corporate In-House)\n` +
+          `รูปแบบ: ${fmt} + Custom AI Buyer Personas เฉพาะสินค้าบริษัท + 6 Skills\n` +
+          `--------------------------------------------------\n` +
+          `ค่าบริการก่อน VAT: ${fmtTHB(sub)}\n` +
+          `VAT 7%: ${fmtTHB(vat)} | หัก ณ ที่จ่าย 3%: -${fmtTHB(wht)}\n` +
+          `ยอดชำระสุทธิ: ${fmtTHB(net)}\n` +
+          `สิทธิลดหย่อนภาษีฝึกอบรม 200%: ต้นทุนสุทธิเทียบเท่า ~${fmtTHB(eff)}\n` +
+          `ผู้ติดต่อ: ${cname} (${cinfo})`;
+
+        document.getElementById('b2bQuoteId').textContent = qid;
+        document.getElementById('b2bQuotePreview').textContent = lastB2bQuoteText;
+        document.getElementById('b2bForm').style.display = 'none';
+        document.getElementById('b2bConfirm').style.display = 'grid';
+        showToast(`สร้างใบเสนอราคา ${qid} สำเร็จแล้ว`);
+      });
+
+      document.getElementById('copyB2bBtn').addEventListener('click', () => {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(lastB2bQuoteText).catch(() => {});
+        }
+        showToast('คัดลอกใบเสนอราคา B2B เรียบร้อยแล้ว');
+      });
+
+      document.getElementById('resetB2bBtn').addEventListener('click', () => {
+        document.getElementById('b2bForm').style.display = 'block';
+        document.getElementById('b2bConfirm').style.display = 'none';
+      });
+    })();
+  </script>
+</body>
+</html>
