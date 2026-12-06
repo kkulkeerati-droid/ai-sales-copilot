@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Sales Co-Pilot &amp; Role-Play Engine — ติดอาวุธทีมขาย SME &amp; B2B ไทย ไม่ต้องย้าย CRM</title>
-  <meta name="description" content="ติดอาวุธทีมขายด้วย AI Sales Co-Pilot + AI ซ้อมปิดดีล (Role-Play) ภาษาไทย 6 โมดูลครบวงจร ไม่ต้องจ่าย SaaS ปีละแสน ไม่ต้องย้าย CRM เดิม รอบสด SME 5,900 บ. และแพ็กเกจทีมขาย B2B 49,000 บ. หักภาษี 200%" />
+  <title>Crystal Sales OS — ระบบปฏิบัติการทีมขาย AI ครบวงจร (Core 3,990 / Pro 4,990 / Corporate 49K–69K)</title>
+  <meta name="description" content="Crystal Sales OS ระบบปฏิบัติการทีมขาย B2B &amp; SME ไทย: 7-Stage Flow, AI Proposal Deal Room (/proposals), Workflow X-Ray (/xray), Leader Benchmark Role-Play และ Coaching 30-60-90 วัน เริ่ม 3,990 บ. หรือ Corporate 49,000–69,000 บ. หักภาษี 200%" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%231E40AF'/%3E%3Cstop offset='100%25' stop-color='%230EA5E9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M8 21l5-5 4 3 7-9' stroke='%23FFFFFF' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='24' cy='10' r='2.2' fill='%23BAE6FD'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <style>
 :root {
       --bg-canvas: #F6FAFF;
@@ -48,7 +48,7 @@
       --grad-crystal: linear-gradient(135deg, #1E40AF 0%, #2563EB 52%, #0EA5E9 100%);
       --grad-sapphire: linear-gradient(135deg, #1D4ED8 0%, #0EA5E9 100%);
 
-      --font-sans: 'IBM Plex Sans Thai', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-sans: 'Plus Jakarta Sans', 'IBM Plex Sans Thai', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
       --radius-sm: 10px;
@@ -180,8 +180,8 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 18px;
-      font-size: 0.88rem;
+      gap: 14px;
+      font-size: 0.84rem;
       font-weight: 500;
       color: #334155;
       white-space: nowrap;
@@ -197,8 +197,13 @@
     .nav-actions {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       flex-shrink: 0;
+    }
+
+    .nav-actions .btn-primary {
+      padding: 8px 14px;
+      font-size: 0.84rem;
     }
 
     .status-pill {
@@ -866,8 +871,8 @@
 
     .payback-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
     }
 
     .payback-card {
@@ -890,12 +895,76 @@
       color: #1E40AF;
     }
 
-    /* ---------- 6-Module Interactive Showcase ---------- */
+    /* ---------- 7-Module Interactive Showcase ---------- */
     .module-tabs {
       display: grid;
-      grid-template-columns: repeat(6, minmax(0, 1fr));
-      gap: 10px;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 8px;
       margin-bottom: 20px;
+    }
+
+    .live-routes-bar {
+      margin-top: 20px;
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.90);
+      border: 1px solid rgba(37, 99, 235, 0.16);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .route-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .route-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #F8FAFC;
+      border: 1px solid rgba(37, 99, 235, 0.20);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #1E3A8A;
+      transition: all 150ms var(--ease);
+    }
+
+    .route-pill:hover {
+      background: #EFF6FF;
+      border-color: #2563EB;
+      transform: translateY(-1px);
+    }
+
+    .route-pill.new-route {
+      background: #EFF6FF;
+      border-color: rgba(37, 99, 235, 0.36);
+      color: #1D4ED8;
+    }
+
+    .route-pill code {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: #2563EB;
+    }
+
+    .ico-chip {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: #EFF6FF;
+      border: 1px solid rgba(37, 99, 235, 0.18);
+      color: #1D4ED8;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
     }
 
     .mod-tab {
@@ -1138,18 +1207,18 @@
       font-weight: 700;
     }
 
-    /* ---------- Dual Pricing Cards ---------- */
+    /* ---------- 3-Tier Pricing Cards ---------- */
     .pricing-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 24px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
       align-items: stretch;
     }
 
     .price-card {
-      padding: 30px;
+      padding: 26px;
       border-radius: var(--radius-xl);
-      background: rgba(255, 255, 255, 0.88);
+      background: rgba(255, 255, 255, 0.90);
       backdrop-filter: blur(18px);
       border: 1px solid rgba(37, 99, 235, 0.16);
       box-shadow: var(--shadow-card);
@@ -1160,9 +1229,9 @@
     }
 
     .price-card.featured {
-      background: linear-gradient(160deg, rgba(255, 255, 255, 0.96), rgba(239, 246, 255, 0.95));
-      border: 2px solid rgba(37, 99, 235, 0.42);
-      box-shadow: 0 22px 54px -14px rgba(37, 99, 235, 0.22), inset 0 1px 0 #FFFFFF;
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.98), rgba(239, 246, 255, 0.96));
+      border: 2px solid rgba(37, 99, 235, 0.46);
+      box-shadow: 0 22px 54px -14px rgba(37, 99, 235, 0.24), inset 0 1px 0 #FFFFFF;
     }
 
     .price-ribbon {
@@ -1171,22 +1240,28 @@
       gap: 6px;
       padding: 5px 12px;
       border-radius: 999px;
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-weight: 700;
       width: fit-content;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
-    .ribbon-sme {
-      background: #ECFDF5;
-      color: #047857;
-      border: 1px solid rgba(5, 150, 105, 0.28);
+    .ribbon-core {
+      background: #F1F5F9;
+      color: #334155;
+      border: 1px solid rgba(100, 116, 139, 0.28);
+    }
+
+    .ribbon-pro {
+      background: var(--grad-crystal);
+      color: #FFFFFF;
+      border: 1px solid rgba(29, 78, 216, 0.35);
     }
 
     .ribbon-b2b {
-      background: var(--grad-sapphire);
+      background: #0F172A;
       color: #FFFFFF;
-      border: 1px solid rgba(29, 78, 216, 0.35);
+      border: 1px solid rgba(15, 23, 42, 0.4);
     }
 
     .price-head {
@@ -1513,7 +1588,11 @@
       gap: 8px;
     }
 
-    @media (max-width: 1040px) {
+    @media (max-width: 1220px) {
+      .status-pill { display: none; }
+    }
+
+    @media (max-width: 1080px) {
       .nav-links, .status-pill { display: none; }
       .hero-grid, .calc-shell, .module-stage, .pricing-grid { grid-template-columns: 1fr; }
       .module-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -1552,30 +1631,22 @@
             <circle cx="20" cy="6" r="2.2" fill="#BAE6FD"/>
           </svg>
         </span>
-        <span>AI Sales Co-Pilot</span>
-        <span class="brand-tag">Sales Edition</span>
+        <span>Crystal Sales OS</span>
+        <span class="brand-tag">7-Stage Engine</span>
       </a>
 
       <nav class="nav-links" aria-label="หลัก">
-        <a href="lead-magnet-quiz.html" style="color:var(--amber-light);font-weight:600;">วัดยอดรั่วไหลฟรี (60 วิ)</a>
-        <a href="#calculator">คำนวณยอดขายเพิ่ม</a>
-        <a href="#modules">6 โมดูลจริง</a>
-        <a href="#compare">เทียบ Winnie / Hyperbound</a>
-        <a href="#pricing">ราคา SME &amp; B2B</a>
+        <a href="lead-magnet-quiz.html" style="color:var(--amber-light);font-weight:600;">วัดยอดรั่วไหล (60 วิ)</a>
+        <a href="#calculator">คำนวณ ROI</a>
+        <a href="#modules">7 โมดูลจริง</a>
+        <a href="#compare">เทียบคู่แข่ง</a>
+        <a href="#pricing">ราคา 3,990–69K</a>
+        <a href="https://kkulkeerati-droid.github.io/ai-sales-copilot/" target="_blank" rel="noopener noreferrer" style="color:#1D4ED8;font-weight:600;">เปิดแอปจริง</a>
       </nav>
 
       <div class="nav-actions">
-        <span class="status-pill tabular">
-          <span class="pulse-dot" aria-hidden="true"></span>
-          CRM-Agnostic · 6 Modules
-          <button type="button" class="help-tip" aria-label="คำอธิบาย CRM-Agnostic"
-            data-help-title="CRM-Agnostic คืออะไร?"
-            data-help-what="ระบบนี้ทำงานร่วมกับ LINE OA, Facebook, Google Sheets, Excel, HubSpot หรือ CRM เดิมของทีมขายได้ทันทีโดยไม่ต้องย้ายฐานข้อมูล"
-            data-help-when="เช็กเมื่อกังวลว่าต้องทิ้ง CRM เดิมหรือซื้อแพลตฟอร์มรายปีเพิ่ม"
-            data-help-effect="แค่เปิด Web App หรือรัน 6 Skills กับไฟล์ CSV/บันทึกแชทที่มีอยู่แล้ว ก็ได้วิเคราะห์ดีลและซ้อมปิดการขายทันที">?</button>
-        </span>
         <button type="button" class="btn btn-guide" id="openGuideBtn">? คู่มือหน้านี้</button>
-        <button type="button" class="btn btn-primary" data-open-modal="sme">จอง SME 5,900 บ.</button>
+        <button type="button" class="btn btn-primary" data-open-modal="core">เริ่ม Core 3,990 บ.</button>
       </div>
     </div>
   </header>
@@ -1586,61 +1657,68 @@
       <div class="container hero-grid">
         <div>
           <div class="eyebrow">
-            <span>⚡ Winnie + Hyperbound ฉบับ SME ไทย · จ่ายครั้งเดียว ไม่ผูก CRM</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/></svg>
+            <span>Crystal Sales OS · ระบบปฏิบัติการทีมขาย B2B &amp; SME ไทย · จ่ายครั้งเดียว ไม่ผูก CRM</span>
           </div>
           <h1>
-            ติดอาวุธทีมขายด้วย <span class="text-gradient">AI Sales Co-Pilot + AI ซ้อมปิดดีล (Role-Play)</span> ภาษาไทย
-            — ไม่ต้องจ่าย SaaS ปีละแสน ไม่ต้องย้าย CRM
+            ติดอาวุธทีมขายด้วย <span class="text-gradient">Crystal Sales OS</span> —
+            7-Stage Flow + AI Proposal + Workflow X-Ray + AI Role-Play ครบในระบบเดียว
           </h1>
           <p class="lead">
-            เปลี่ยนทีมขายและแอดมินที่ตอบแชทแบบเดาใจ ให้มี <strong>ผู้ช่วยวิเคราะห์ดีล 5 โมดูล</strong> +
-            <strong>สนามซ้อมปิดดีลกับลูกค้า AI ภาษาไทยสายโหด</strong> พร้อมลูปปิดงานอัตโนมัติ 4 ขั้นตอน:
-            <strong>🎙️ อัดเสียงประชุม → 📝 สรุป MoM → 🎯 Next Best Action → 🔄 กรอกอัปเดต CRM อัตโนมัติ</strong>
-            (Google Sheets / HubSpot / Notion / R-CRM)
+            เปลี่ยนทีมขายที่ปิดดีลแบบเดาใจ ให้ทำงานบน <strong>7-Stage New Customer Flow</strong> อัตโนมัติตั้งแต่
+            <strong>Cold Email → Pre-Meeting + Case Study → อัดเสียง MoM + Auto-CRM → AI Proposal Deal Room → 3-Pillar Loss Analysis → Master Account Brief Sheet + Workflow X-Ray</strong>
+            พร้อมตัวเลือก On-Top Training &amp; Coaching เพิ่มเพียง <strong>+1,000 บ.</strong>
           </p>
 
-          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,0.9);border:1px solid rgba(37,99,235,0.22);margin-bottom:22px;font-size:0.84rem;color:#1E293B;box-shadow:0 6px 18px -8px rgba(29,78,216,0.12);">
-            <span style="font-weight:700;color:var(--cyan);">⚡ 4-Step Auto-CRM Loop:</span>
-            <span>🎙️ อัดเสียงประชุมสด</span>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,0.92);border:1px solid rgba(37,99,235,0.22);margin-bottom:22px;font-size:0.83rem;color:#1E293B;box-shadow:0 6px 18px -8px rgba(29,78,216,0.12);">
+            <span style="font-weight:700;color:var(--cyan);">7-Stage Core Flow:</span>
+            <span>Cold Email</span>
             <span style="color:var(--text-dim);">→</span>
-            <span>📝 สรุป MoM ทันที</span>
+            <span>Pre-Meeting</span>
             <span style="color:var(--text-dim);">→</span>
-            <span>🎯 Next Best Action &amp; LINE Follow-Up</span>
+            <span>MoM + Auto-CRM</span>
             <span style="color:var(--text-dim);">→</span>
-            <span style="color:var(--emerald-light);font-weight:700;">🔄 กรอกอัปเดต CRM อัตโนมัติ</span>
+            <span>AI Proposal</span>
+            <span style="color:var(--text-dim);">→</span>
+            <span>3-Pillar Loss</span>
+            <span style="color:var(--text-dim);">→</span>
+            <span style="color:var(--emerald-light);font-weight:700;">Workflow X-Ray + Master Brief</span>
           </div>
 
           <div class="hero-ctas">
-            <button type="button" class="btn btn-primary btn-lg" data-open-modal="sme">
-              จองรอบสด SME 5,900 บ.
+            <button type="button" class="btn btn-primary btn-lg" data-open-modal="pro">
+              เลือก Pro Team + Coaching 4,990 บ.
             </button>
-            <button type="button" class="btn btn-b2b btn-lg" data-open-modal="b2b">
-              ขอใบเสนอราคาทีมขาย B2B 49,000 บ. หักภาษี 200%
+            <button type="button" class="btn btn-b2b btn-lg" data-open-modal="core">
+              เริ่มที่ Core Flow 3,990 บ.
+            </button>
+            <button type="button" class="btn btn-ghost btn-lg" data-open-modal="b2b">
+              Corporate B2B 49K–69K (200% Tax)
             </button>
           </div>
 
           <div class="trust-pills tabular">
             <div class="trust-pill">
-              <span>🎙️</span>
-              <span><b>อัดเสียง → MoM → อัปเดต CRM</b> ไม่ต้องนั่งพิมพ์สรุปหรือคีย์ลง Sheets เอง</span>
+              <span class="ico-chip" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/></svg></span>
+              <span><b>อัดเสียง → MoM → Auto-CRM</b> พร้อม Master Account Brief Sheet 1 คลิก</span>
             </div>
             <div class="trust-pill">
-              <span>🥊</span>
-              <span><b>AI Role-Play 4 นิสัยลูกค้าไทย</b> พร้อม Scorecard 0–100 เรียลไทม์</span>
+              <span class="ico-chip" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/></svg></span>
+              <span><b>Workflow X-Ray + AI Proposal</b> ผ่าคอขวด 3 เลน และออกใบเสนอราคา 3-Tier สด</span>
             </div>
             <div class="trust-pill">
-              <span>💸</span>
-              <span><b>ต้นทุนรัน ~20 บ./คน/สัปดาห์</b> ไม่ล็อก License รายปี</span>
+              <span class="ico-chip" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg></span>
+              <span><b>On-Top (+1,000 บ. → 4,990)</b> Leader Roleplay + Product Training + Coaching 30-60-90D</span>
             </div>
             <div class="trust-pill">
-              <span>🧾</span>
-              <span><b>B2B หักภาษีได้ 200%</b> ออกใบกำกับภาษีเต็มรูปแบบ</span>
+              <span class="ico-chip" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
+              <span><b>Corporate 49K–69K หักภาษี 200%</b> พร้อม Custom Webhook &amp; Manager War-Room 30 วัน</span>
             </div>
           </div>
         </div>
 
         <!-- Executive Live Product Preview Card -->
-        <div class="studio-card" aria-label="ตัวอย่างหน้าจอ AI Sales Role-Play & Pipeline Co-Pilot">
+        <div class="studio-card" aria-label="ตัวอย่างหน้าจอ Crystal Sales OS Role-Play & Pipeline Co-Pilot">
           <div class="preview-topbar">
             <div style="display:flex;align-items:center;gap:10px;">
               <div class="dots" aria-hidden="true">
@@ -1648,21 +1726,21 @@
                 <span style="background:#fbbf24;"></span>
                 <span style="background:#34d399;"></span>
               </div>
-              <span class="mono" style="font-size:0.78rem;color:var(--text-muted);">sales-copilot-app · Module 06</span>
+              <span class="mono" style="font-size:0.78rem;color:var(--text-muted);">crystal-sales-os · /roleplay/</span>
             </div>
             <div style="display:flex;align-items:center;gap:8px;">
-              <span class="badge-good tabular">Live Demo Ready</span>
+              <span class="badge-good tabular">Live App Ready</span>
               <button type="button" class="help-tip" aria-label="คำอธิบายตัวอย่างหน้าจอ Role-Play"
-                data-help-title="ตัวอย่างหน้าจอ AI Role-Play Simulator"
-                data-help-what="แสดงการทำงานจริงของโมดูล 06 ที่ให้เซลส์ฝึกโต้ตอบกับลูกค้า AI ภาษาไทย พร้อมคะแนนประเมิน 0–100 และคำแนะนำแก้ประโยคแบบเรียลไทม์"
-                data-help-when="ดูเพื่อเห็นภาพว่าทีมขายจะได้ใช้หน้าตา Web App แบบไหนหลังติดตั้งเสร็จ"
-                data-help-effect="เลื่อนลงไปที่ส่วน 6 โมดูลด้านล่างเพื่อกดสลับดู Output จริงครบทั้ง 6 โมดูล">?</button>
+                data-help-title="ตัวอย่างหน้าจอ Leader Benchmark Role-Play"
+                data-help-what="แสดงการทำงานจริงของโมดูล /roleplay/ ที่ให้เซลส์ฝึกโต้ตอบกับลูกค้า AI ภาษาไทย เทียบมาตรฐานหัวหน้าทีม พร้อมคะแนน 0–100"
+                data-help-when="ดูเพื่อเห็นภาพการใช้งานจริงก่อนกดเปิดแอปเดโม"
+                data-help-effect="กดปุ่มเปิดใช้งานจริงหรือเลื่อนลงไปส่วน 7 โมดูลด้านล่างเพื่อทดสอบทุกเส้นทาง">?</button>
             </div>
           </div>
 
           <div class="preview-body">
             <div class="roleplay-header">
-              <span class="persona-badge"><span aria-hidden="true">🥊</span><span>คู่ซ้อม AI: เจ้าของ SME สายต่อราคาโหด</span></span>
+              <span class="persona-badge"><span>AI BUYER: เจ้าของ SME สายต่อราคาโหด</span></span>
               <span class="score-ring tabular">Score: 86/100</span>
             </div>
 
@@ -1672,12 +1750,12 @@
             </div>
 
             <div class="chat-bubble chat-rep">
-              <span class="chat-label" style="color:var(--emerald-light);">SALES REP (คำตอบที่ผ่าน Coaching)</span>
+              <span class="chat-label" style="color:var(--emerald-light);">SALES REP (คำตอบที่ผ่าน Leader Benchmark)</span>
               "เข้าใจเลยครับพี่ ถ้าดูแค่ราคาตั้งต้นต่างกัน 18,000 จริงครับ แต่ถ้าเทียบต้นทุนดีลที่หลุดเพราะตอบช้าเดือนละแค่ 2 เคส (70,000 บ.) ของเราติดตั้งพร้อมทีมซ้อมปิดดีลให้คืนทุนใน 14 วัน พี่สะดวกให้ผมกางตารางเทียบ ROI 2 นาทีไหมครับ?"
             </div>
 
             <div class="coach-strip">
-              <strong>💡 AI Coach Feedback:</strong> ยอมรับอารมณ์ลูกค้าได้ดี (Empathy 92%) และพลิกเกมจาก "ลดราคา" เป็น "ต้นทุนเสียโอกาส" ชัดเจน — <em>คำแนะนำเพิ่ม:</em> ปิดท้ายด้วย 2 ตัวเลือกเวลาเพื่อเร่งนัดหมาย
+              <strong>AI Coach Feedback:</strong> ยอมรับอารมณ์ลูกค้าได้ดี (Empathy 92%) และพลิกเกมจาก "ลดราคา" เป็น "ต้นทุนเสียโอกาส" ชัดเจน — <em>คำแนะนำเพิ่ม:</em> ปิดท้ายด้วย 2 ตัวเลือกเวลาเพื่อเร่งนัดหมาย
             </div>
 
             <div class="mini-kpi-row tabular">
@@ -1693,6 +1771,11 @@
                 <span class="mini-kpi-label">Pipeline Alert</span>
                 <span class="mini-kpi-val" style="color:var(--amber-light);">฿420K เสี่ยง</span>
               </div>
+            </div>
+
+            <div style="display:flex;gap:8px;flex-wrap:wrap;padding-top:2px;">
+              <a href="https://kkulkeerati-droid.github.io/ai-sales-copilot/xray/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="flex:1;padding:9px 14px;font-size:0.84rem;">ทดลอง Workflow X-Ray (/xray/)</a>
+              <a href="https://kkulkeerati-droid.github.io/ai-sales-copilot/proposals/" target="_blank" rel="noopener noreferrer" class="btn btn-b2b" style="flex:1;padding:9px 14px;font-size:0.84rem;">เปิด AI Proposal (/proposals/)</a>
             </div>
           </div>
         </div>
@@ -1783,7 +1866,7 @@
                 <span class="lift-sub">ยอดเพิ่ม/เดือน</span>
               </button>
               <button type="button" class="lift-tab" data-lift="15" role="tab" aria-selected="false">
-                <span class="lift-tag">ใช้ครบ 6 โมดูล (+15%)</span>
+                <span class="lift-tag">ใช้ครบ 7 โมดูล (+15%)</span>
                 <span class="lift-money" id="lift15Val">+฿1,050,000</span>
                 <span class="lift-sub">ยอดเพิ่ม/เดือน</span>
               </button>
@@ -1821,11 +1904,15 @@
 
             <div class="payback-grid">
               <div class="payback-card">
-                <small>ระยะคืนทุนแพ็ก SME (5,900 บ.)</small>
-                <strong id="paybackSme">คืนทุนใน 1 วัน</strong>
+                <small>คืนทุน Core Flow (3,990 บ.)</small>
+                <strong id="paybackCore">คืนทุนใน 1 วัน</strong>
               </div>
               <div class="payback-card">
-                <small>ระยะคืนทุนแพ็ก B2B (49,000 บ. / หักภาษี 200%)</small>
+                <small>คืนทุน Pro Team (4,990 บ.)</small>
+                <strong id="paybackPro">คืนทุนใน 1 วัน</strong>
+              </div>
+              <div class="payback-card">
+                <small>คืนทุน Corporate (49K · 200% Tax)</small>
                 <strong id="paybackB2b">คืนทุนใน 3 วัน</strong>
               </div>
             </div>
@@ -1834,133 +1921,158 @@
       </div>
     </section>
 
-    <!-- 3. 6-MODULE INTERACTIVE SHOWCASE -->
+    <!-- 3. 7-MODULE INTERACTIVE SHOWCASE & LIVE ROUTES -->
     <section id="modules">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-kicker">02 · 6-Module AI Sales Suite</span>
+            <span class="section-kicker">02 · Crystal Sales OS — 7 Live Modules</span>
             <div class="section-title-row">
-              <h2>ครบทุกด่านการขายในเครื่องเดียว: 5 Co-Pilot + 1 สนามซ้อม Role-Play</h2>
-              <button type="button" class="help-tip" aria-label="คำอธิบาย 6 โมดูล"
-                data-help-title="6 โมดูล AI Sales Co-Pilot & Role-Play"
-                data-help-what="แสดง Input และ Output จริงของทั้ง 6 โมดูลที่คุณจะได้รับทั้งในรูปแบบ Web App และ AI Skills (s01–s06)"
-                data-help-when="คลิกสลับแต่ละแท็บ (หรือกดปุ่มเลข 1–6 บนคีย์บอร์ด) เพื่อตรวจดูคุณภาพผลลัพธ์ภาษาไทยก่อนจอง"
-                data-help-effect="แสดงตัวอย่างหน้างานจริงฝั่งซ้ายและผลลัพธ์จาก AI ฝั่งขวา พร้อมปุ่มคัดลอกตัวอย่าง"
-                data-help-kbd="คีย์ลัด: กด 1–6 เพื่อสลับโมดูล">?</button>
+              <h2>ครบทุกด่านการขายในเว็บแอปจริง: Core Flow 5 หน้าจอ + Training On-Top 2 หน้าจอ</h2>
+              <button type="button" class="help-tip" aria-label="คำอธิบาย 7 โมดูล"
+                data-help-title="7 โมดูลจริงใน Crystal Sales OS"
+                data-help-what="แสดง Input, Output และลิงก์เปิดใช้งานจริงครบทั้ง 5 โมดูล Core Flow (รวม /proposals และ /xray) และ 2 โมดูล Training & Coaching On-Top (+1,000 บ.)"
+                data-help-when="คลิกสลับแต่ละแท็บ (หรือกดปุ่มเลข 1–7 บนคีย์บอร์ด) เพื่อดูตัวอย่างจริงและคลิกเปิดหน้าจอ Live ได้ทันที"
+                data-help-effect="แสดงตัวอย่างหน้างานจริงฝั่งซ้าย ผลลัพธ์จาก AI ฝั่งขวา พร้อมปุ่มเปิดใช้งานหน้าจอนั้นบนระบบจริง"
+                data-help-kbd="คีย์ลัด: กด 1–7 เพื่อสลับโมดูล">?</button>
             </div>
             <p class="section-sub">
-              ผสานความฉลาดของ <strong>Sales Advisor แบบ Readyplanet Winnie</strong> เข้ากับ <strong>AI Role-Play แบบ Hyperbound</strong> โดยไม่ผูกมัดกับ CRM เจ้าใดเจ้าหนึ่ง
+              ไม่ใช่แค่คอร์สสไลด์หรือ Prompt ที่ต้องกลับไปต่อเอง — ทุกโมดูลด้านล่างออนไลน์พร้อมใช้งานจริงบน <strong>Crystal Sales OS</strong>
             </p>
           </div>
         </div>
 
-        <div class="module-tabs" role="tablist" aria-label="6 โมดูล AI Sales Co-Pilot">
+        <div class="module-tabs" role="tablist" aria-label="7 โมดูล Crystal Sales OS">
           <button type="button" class="mod-tab" data-mod="0" role="tab" aria-selected="false">
-            <span class="mod-num">MODULE 01</span>
-            <span class="mod-name">Pre-Meeting Intelligence</span>
+            <span class="mod-num">CORE 01</span>
+            <span class="mod-name">Dashboard &amp; 3-Pillar Loss</span>
           </button>
           <button type="button" class="mod-tab" data-mod="1" role="tab" aria-selected="false">
-            <span class="mod-num">MODULE 02</span>
-            <span class="mod-name">Next Best Action</span>
+            <span class="mod-num">CORE 02</span>
+            <span class="mod-name">7-Stage Pipeline CRM</span>
           </button>
           <button type="button" class="mod-tab" data-mod="2" role="tab" aria-selected="false">
-            <span class="mod-num">MODULE 03</span>
-            <span class="mod-name">Objection &amp; Win-Loss</span>
+            <span class="mod-num">CORE 03</span>
+            <span class="mod-name">Voice MoM + Auto-CRM</span>
           </button>
           <button type="button" class="mod-tab" data-mod="3" role="tab" aria-selected="false">
-            <span class="mod-num">MODULE 04</span>
-            <span class="mod-name">Pipeline Risk Alert</span>
+            <span class="mod-num">NEW 04</span>
+            <span class="mod-name">AI Proposal Deal Room</span>
           </button>
-          <button type="button" class="mod-tab" data-mod="4" role="tab" aria-selected="false">
-            <span class="mod-num">MODULE 05</span>
-            <span class="mod-name">🎙️ อัดเสียง → MoM → อัปเดต CRM</span>
+          <button type="button" class="mod-tab active" data-mod="4" role="tab" aria-selected="true">
+            <span class="mod-num">NEW 05</span>
+            <span class="mod-name">AI Workflow X-Ray</span>
+            <span class="mod-badge">NEW ENGINE</span>
           </button>
-          <button type="button" class="mod-tab hero-mod active" data-mod="5" role="tab" aria-selected="true">
-            <span class="mod-num">MODULE 06</span>
-            <span class="mod-name">🥊 AI Sales Role-Play</span>
-            <span class="mod-badge">HERO MODULE</span>
+          <button type="button" class="mod-tab hero-mod" data-mod="5" role="tab" aria-selected="false">
+            <span class="mod-num">ON-TOP 06</span>
+            <span class="mod-name">Leader Role-Play Studio</span>
+            <span class="mod-badge">+1,000 PRO</span>
+          </button>
+          <button type="button" class="mod-tab hero-mod" data-mod="6" role="tab" aria-selected="false">
+            <span class="mod-num">ON-TOP 07</span>
+            <span class="mod-name">Training &amp; 1-on-1 Coaching</span>
+            <span class="mod-badge">+1,000 PRO</span>
           </button>
         </div>
 
         <div class="studio-card module-stage" id="moduleStage">
           <!-- Populated dynamically by JS -->
         </div>
+
+        <!-- Direct Clickable Live Routes Directory -->
+        <div class="live-routes-bar">
+          <div>
+            <div style="font-size:0.84rem;font-weight:700;color:#0F172A;">เข้าทดสอบทุกเส้นทาง Live ของ Crystal Sales OS ได้ทันที:</div>
+            <div style="font-size:0.78rem;color:#64748B;">เปิดใช้งานผ่านเบราว์เซอร์ได้ทันที (รองรับ Smart Demo Mode ไม่ต้องตั้งค่าก่อน)</div>
+          </div>
+          <div class="route-pill-row">
+            <a class="route-pill" href="https://kkulkeerati-droid.github.io/ai-sales-copilot/" target="_blank" rel="noopener noreferrer">Dashboard <code>/</code></a>
+            <a class="route-pill" href="https://kkulkeerati-droid.github.io/ai-sales-copilot/crm/" target="_blank" rel="noopener noreferrer">7-Stage CRM <code>/crm/</code></a>
+            <a class="route-pill" href="https://kkulkeerati-droid.github.io/ai-sales-copilot/record/" target="_blank" rel="noopener noreferrer">Voice MoM <code>/record/</code></a>
+            <a class="route-pill new-route" href="https://kkulkeerati-droid.github.io/ai-sales-copilot/proposals/" target="_blank" rel="noopener noreferrer">AI Proposal <code>/proposals/</code></a>
+            <a class="route-pill new-route" href="https://kkulkeerati-droid.github.io/ai-sales-copilot/xray/" target="_blank" rel="noopener noreferrer">Workflow X-Ray <code>/xray/</code></a>
+            <a class="route-pill" href="https://kkulkeerati-droid.github.io/ai-sales-copilot/roleplay/" target="_blank" rel="noopener noreferrer">Role-Play <code>/roleplay/</code></a>
+            <a class="route-pill" href="https://kkulkeerati-droid.github.io/ai-sales-copilot/team/" target="_blank" rel="noopener noreferrer">Training &amp; 1-1 <code>/team/</code></a>
+            <a class="route-pill" href="partner-pitch-deck.html">Partner Deck</a>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- 4. COMPARISON MATRIX -->
+    <!-- 4. COMPETITOR DOMINATION MATRIX -->
     <section id="compare">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-kicker">03 · Head-to-Head Comparison</span>
+            <span class="section-kicker">03 · Competitor Domination Matrix</span>
             <div class="section-title-row">
-              <h2>เทียบให้เห็นชัดๆ: ทำไมทีมขายไทยถึงไม่ต้องจ่าย SaaS ปีละแสน?</h2>
-              <button type="button" class="help-tip" aria-label="คำอธิบายตารางเปรียบเทียบ"
-                data-help-title="ตารางเทียบ Winnie vs Hyperbound vs ของเรา"
-                data-help-what="เปรียบเทียบต้นทุน การผูกมัด CRM ฟีเจอร์ซ้อมปิดดีลภาษาไทย และสิทธิความเป็นเจ้าของระบบ"
-                data-help-when="ใช้เมื่อต้องเทียบความคุ้มค่าก่อนขออนุมัติงบทีมขายหรือตัดสินใจเลือกเครื่องมือ"
-                data-help-effect="เห็นความต่างของต้นทุนรวมต่อปี (TCO) และจุดแข็งด้าน CRM-Agnostic + Role-Play ทันที">?</button>
+              <h2>ตารางเทียบชัดๆ: Crystal Sales OS vs ครูชัย M.I.B vs Pakorn AI vs Global SaaS</h2>
+              <button type="button" class="help-tip" aria-label="คำอธิบายตารางเปรียบเทียบคู่แข่ง"
+                data-help-title="Competitor Domination Matrix"
+                data-help-what="เปรียบเทียบให้เห็นความต่างระหว่างคอร์ส Blueprint-Only (ครูชัย M.I.B), คอร์ส Content (Pakorn AI), ซอฟต์แวร์ระดับโลก (Gong / HubSpot) และ Crystal Sales OS"
+                data-help-when="ใช้ประเมินความคุ้มค่าและเลือกเครื่องมือที่ทำให้ทีมขายปิดยอดเพิ่มจริงโดยไม่ต้องเสียเวลารื้อระบบ"
+                data-help-effect="เห็นชัดว่าทำไม Crystal Sales OS ถึงได้ Live Software ครบทั้ง 7-Stage Flow ในราคาที่คุ้มค่ากว่าหลายสิบเท่า">?</button>
             </div>
             <p class="section-sub">
-              ถ้าคุณไม่อยากถูกบังคับย้ายฐานลูกค้าไป CRM ใหม่ และไม่อยากแบกค่า SaaS ต่างประเทศปีละ 350,000–1,000,000+ บาท นี่คือทางเลือกที่ออกแบบมาเพื่อ SME และ B2B ไทยโดยเฉพาะ
+              ตลาดไทยมีแต่คอร์สแจกแผนผังทฤษฎี หรือคอร์สทำคอนเทนต์ ส่วน SaaS ต่างประเทศก็คิดเดือนละครึ่งแสน — นี่คือระบบปฏิบัติการทีมขายไทยที่ให้ <strong>Live Web App ใช้งานจริงครบวงจร</strong> ในราคาจับต้องได้
             </p>
           </div>
         </div>
 
         <div class="table-wrap">
-          <table class="compare-table">
+          <table class="compare-table" style="min-width:920px;">
             <thead>
               <tr>
-                <th style="width:20%;">เกณฑ์เปรียบเทียบ</th>
-                <th style="width:25%;">Readyplanet Winnie<br><span style="font-weight:400;font-size:0.78rem;color:var(--text-muted);">AI Sales Advisor ใน R-CRM</span></th>
-                <th style="width:25%;">Hyperbound / Second Nature<br><span style="font-weight:400;font-size:0.78rem;color:var(--text-muted);">AI Role-Play SaaS ต่างประเทศ</span></th>
-                <th class="col-ours" style="width:30%;">AI Sales Co-Pilot &amp; Role-Play Engine<br><span style="font-weight:500;font-size:0.78rem;color:var(--text-primary);">Winnie + Hyperbound ฉบับ SME ไทย</span></th>
+                <th style="width:17%;">เกณฑ์เปรียบเทียบ</th>
+                <th style="width:19%;">ครูชัย M.I.B<br><span style="font-weight:500;font-size:0.76rem;color:var(--text-muted);">1,290 บ. · Blueprint-Only</span></th>
+                <th style="width:19%;">Pakorn AI<br><span style="font-weight:500;font-size:0.76rem;color:var(--text-muted);">14,900 บ. · Content Focus</span></th>
+                <th style="width:19%;">Global SaaS<br><span style="font-weight:500;font-size:0.76rem;color:var(--text-muted);">Gong / HubSpot 50,000+/ด.</span></th>
+                <th class="col-ours" style="width:26%;">Crystal Sales OS (เรา)<br><span style="font-weight:500;font-size:0.76rem;">Core 3,990 · Pro 4,990 · Corp 49K–69K</span></th>
               </tr>
             </thead>
             <tbody class="tabular">
               <tr>
-                <td><strong>ค่าใช้จ่ายรวม (TCO)</strong></td>
-                <td><span class="badge-warn">จ่ายรายปีตามแพ็ก R-CRM</span><br>บวกค่า Add-on ตามจำนวนทีมขาย</td>
-                <td><span class="badge-bad">$10,000–$30,000 / ปี</span><br>(≈ 350,000–1,050,000 บ./ปี)</td>
-                <td class="col-ours"><span class="badge-good">จ่ายครั้งเดียว 5,900 บ. (SME)</span><br><strong>49,000 บ. (B2B ทีม 15 คน)</strong> · ค่า API ~20 บ./คน/สัปดาห์</td>
+                <td><strong>ราคาและความคุ้มค่า (TCO)</strong></td>
+                <td><span class="badge-warn">1,290 บ.</span><br>ราคาประหยัด แต่ได้เฉพาะแนวคิด/แผนผัง Blueprint ต้องไปต่อระบบเอง</td>
+                <td><span class="badge-warn">14,900 บ.</span><br>เน้นการทำคอนเทนต์/การตลาด ไม่ใช่ระบบบริหารทีมขาย B2B</td>
+                <td><span class="badge-bad">50,000+ บ./เดือน</span><br>(600,000–1,200,000+ บ./ปี) ผูกสัญญาและคิดราคาตามจำนวนคน</td>
+                <td class="col-ours"><span class="badge-good">จ่ายครั้งเดียว 3,990 / 4,990 บ.</span><br><strong>Corporate 49,000–69,000 บ.</strong> หักภาษีอบรมได้ 200% ไม่มีค่ารายเดือนผูกมัด</td>
               </tr>
               <tr>
-                <td><strong>การผูกมัด CRM</strong></td>
-                <td><span class="badge-bad">ล็อกเฉพาะ R-CRM</span><br>ต้องย้ายข้อมูลและ Workflow ทั้งทีมเข้า R-CRM</td>
-                <td><span class="badge-warn">ผูก Salesforce / HubSpot</span><br>ไม่รองรับแชท LINE OA / Sheets ของ SME ไทย</td>
-                <td class="col-ours"><span class="badge-good">CRM-Agnostic 100%</span><br>ใช้กับ LINE OA, Facebook, Sheets, Excel, HubSpot หรือ CRM เดิมได้ทันที</td>
+                <td><strong>ระบบ Live App vs สไลด์ทฤษฎี</strong></td>
+                <td><span class="badge-bad">Blueprint-Only</span><br>ไม่มี Web App สำเร็จรูปให้ทีมขายเปิดใช้งานได้ทันที</td>
+                <td><span class="badge-warn">Template &amp; Prompt</span><br>เน้นชุดคำสั่งผลิตสื่อ ไม่มีหน้าจอ Pipeline และรายงานผู้บริหาร</td>
+                <td><span class="badge-good">Enterprise SaaS</span><br>ระบบใหญ่ แต่ Setup ยาก ต้องใช้ทีม IT 4–8 สัปดาห์</td>
+                <td class="col-ours"><span class="badge-good">Live Web App 7 หน้าจอพร้อมใช้</span><br>เปิดลิงก์ใช้งานจริงได้ภายในวันเดียว รองรับ LINE / Google Sheets / CRM เดิม</td>
               </tr>
               <tr>
-                <td><strong>AI ซ้อมปิดดีล (Role-Play)</strong></td>
-                <td><span class="badge-bad">ไม่มีโหมด Role-Play</span><br>เน้นช่วยวิเคราะห์และร่างข้อความใน CRM</td>
-                <td><span class="badge-warn">เน้นภาษาอังกฤษ / สคริปต์ฝรั่ง</span><br>บริบทการต่อราคาแบบไทยไม่เป็นธรรมชาติ</td>
-                <td class="col-ours"><span class="badge-good">🥊 มีครบ 4 นิสัยลูกค้าไทยสายโหด</span><br>ซ้อมโต้ตอบจริง + Scorecard 0–100 + แก้ประโยคต่อประโยค</td>
+                <td><strong>Workflow X-Ray &amp; AI Proposal</strong></td>
+                <td><span class="badge-warn">Static Workshop</span><br>วาด Workflow X-Ray บนกระดาษ/สไลด์ ไม่คำนวณ ROI สด</td>
+                <td><span class="badge-bad">ไม่มีโมดูลนี้</span><br>ไม่รองรับใบเสนอราคา 3-Tier หรือคำนวณ VAT 7%</td>
+                <td><span class="badge-warn">ต้องซื้อ Add-on แยก</span><br>ค่า CPQ/Proposal เพิ่มอีกหลายหมื่นต่อเดือน</td>
+                <td class="col-ours"><span class="badge-good">มีครบทั้ง /xray/ และ /proposals/</span><br>ผ่าคอขวด 3 เลนพร้อมคำนวณ ROI สด + ออกใบเสนอราคา 3-Tier พร้อม VAT 7%</td>
               </tr>
               <tr>
-                <td><strong>วิเคราะห์ Pipeline Risk</strong></td>
-                <td>ดูได้เฉพาะดีลที่กรอกใน R-CRM เท่านั้น</td>
-                <td>ไม่มีโมดูลตรวจ Pipeline Risk</td>
-                <td class="col-ours"><span class="badge-good">อัปโหลด CSV/Sheets ตรวจได้ทันที</span><br>จับดีลค้างท่อ &gt;7–14 วัน + ขาดผู้ตัดสินใจ + แนะนำ Action ผู้จัดการ</td>
+                <td><strong>7-Stage Flow + Voice MoM Auto-CRM</strong></td>
+                <td><span class="badge-bad">ไม่มีระบบ CRM</span><br>ไม่มีตัวอัดเสียงประชุม ถอด MoM และส่งอัปเดตท่อขาย</td>
+                <td><span class="badge-bad">ไม่มีระบบปิดดีล</span><br>ไม่ครอบคลุม Cold Email → Pre-Meeting → Loss Analysis</td>
+                <td><span class="badge-warn">ล็อก CRM เจ้าเดียว</span><br>ฟังสำนวนต่อราคา/เงื่อนไข PO และแชท LINE ไทยไม่แตก</td>
+                <td class="col-ours"><span class="badge-good">7-Stage Flow + Auto-CRM 100%</span><br>อัดเสียง → MoM → อัปเดต CRM + 3-Pillar Loss Analysis + Master Brief Sheet</td>
               </tr>
               <tr>
-                <td><strong>อัดเสียง → MoM → อัปเดต CRM</strong></td>
-                <td>ต้องจดและกรอกฟิลด์ลง R-CRM เองเป็นส่วนใหญ่</td>
-                <td>เน้นฝึก Role-Play ไม่มีลูปอัดเสียงสรุป MoM ส่งเข้า CRM</td>
-                <td class="col-ours"><span class="badge-good">🎙️ ครบ 4 ขั้นตอนในคลิกเดียว</span><br>อัดเสียงสด/อัปโหลดไฟล์ → สรุป MoM ทางการ → Next Best Action → <strong>กรอกอัปเดต Pipeline &amp; ยิง Webhook เข้า Google Sheets / HubSpot / Notion / R-CRM อัตโนมัติ</strong></td>
+                <td><strong>AI Role-Play &amp; Team Coaching</strong></td>
+                <td><span class="badge-bad">ไม่มีสนามซ้อม</span><br>ไม่มี Role-Play หรือแผน Coaching 30-60-90 วัน</td>
+                <td><span class="badge-bad">ไม่มีระบบเทรนเซลส์</span><br>ไม่มี Product Knowledge Quiz หรือ Scorecard</td>
+                <td><span class="badge-warn">ภาษาอังกฤษล้วน</span><br>เน้นฟังเทปย้อนหลัง (Passive) ไม่ได้ซ้อมบริบทลูกค้าไทย</td>
+                <td class="col-ours"><span class="badge-good">On-Top (+1,000 บ. → 4,990 บ.)</span><br>Leader Benchmark Video Roleplay + Dynamic Product Training + 1-on-1 Coaching 30-60-90 วัน</td>
               </tr>
               <tr>
-                <td><strong>ความเป็นเจ้าของ &amp; ปรับแต่ง</strong></td>
-                <td>เช่าใช้ตามเงื่อนไขแพลตฟอร์ม ปรับ Prompt ลึกไม่ได้</td>
-                <td>เช่าใช้รายปี ยกเลิกเมื่อไหร่ระบบหาย</td>
-                <td class="col-ours"><span class="badge-good">ได้ Web App + 6 Skills เป็นของคุณ</span><br>ปรับ Persona สินค้า/ราคา/คู่แข่งของบริษัทเองได้ไม่จำกัด</td>
-              </tr>
-              <tr>
-                <td><strong>สิทธิลดหย่อนภาษีองค์กร</strong></td>
-                <td>หักค่าใช้จ่ายตามจริง 100%</td>
-                <td>ใบเสร็จต่างประเทศ จัดการภาษีหัก ณ ที่จ่ายยุ่งยาก</td>
-                <td class="col-ours"><span class="badge-good">แพ็ก B2B หักภาษีอบรมได้ 200%</span><br>ออกใบเสนอราคาและใบกำกับภาษีไทยครบชุด</td>
+                <td><strong>การนำไปใช้ในองค์กร &amp; ภาษี</strong></td>
+                <td>เรียนรายบุคคล ไม่มี War-Room วางระบบองค์กร</td>
+                <td>เน้นเจ้าของเพจ/ครีเอเตอร์ ไม่เน้นจัดซื้อ B2B</td>
+                <td>ใบเสร็จต่างประเทศ หัก ณ ที่จ่ายและขอ 200% ยุ่งยาก</td>
+                <td class="col-ours"><span class="badge-good">Corporate 49K–69K หักภาษี 200%</span><br>Custom CRM/LINE/Sheets Webhook + 30-Day Manager War-Room + ใบกำกับภาษีไทย</td>
               </tr>
             </tbody>
           </table>
@@ -1968,100 +2080,131 @@
       </div>
     </section>
 
-    <!-- 5. DUAL PRICING CARDS -->
+    <!-- 5. 3-TIER PRICING LADDER -->
     <section id="pricing">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-kicker">04 · Investment Plans</span>
+            <span class="section-kicker">04 · Pricing Ladder</span>
             <div class="section-title-row">
-              <h2>เลือกแพ็กเกจที่เหมาะกับขนาดทีมขายของคุณ</h2>
+              <h2>เลือกแพ็กเกจ Crystal Sales OS ที่เหมาะกับทีมขายของคุณ</h2>
               <button type="button" class="help-tip" aria-label="คำอธิบายการเลือกแพ็กเกจ"
-                data-help-title="เลือก SME Cohort หรือ B2B Corporate ดี?"
-                data-help-what="SME Cohort (5,900 บ.) เหมาะกับเจ้าของธุรกิจ/หัวหน้าทีมขาย 1–2 คนที่อยากติดตั้งใช้เองทันที ส่วน B2B Corporate (49,000 บ.) เหมาะกับบริษัทที่มีทีมขาย 5–15 คนและต้องการปรับ AI Buyer Personas เฉพาะสินค้าบริษัท + หักภาษี 200%"
-                data-help-when="ใช้เปรียบเทียบก่อนกดปุ่มจองหรือออกใบเสนอราคา"
-                data-help-effect="กดปุ่มในแต่ละการ์ดจะเปิดหน้าต่างจองหรือสร้างใบเสนอราคา B2B พร้อมคำนวณ VAT และภาษีทันที">?</button>
+                data-help-title="เลือก Core 3,990, Pro 4,990 หรือ Corporate 49K–69K ดี?"
+                data-help-what="Core Flow (3,990 บ.) ได้ระบบหาลูกค้าใหม่ครบ 7 ขั้นตอน + /proposals + /xray · Pro Team (4,990 บ.) เพิ่มเพียง +1,000 บ. ได้ระบบเทรนและ Coaching ทีมครบชุด · Corporate (49,000–69,000 บ.) วางระบบทั้งองค์กรพร้อม Webhook + หักภาษี 200%"
+                data-help-when="ใช้เปรียบเทียบก่อนกดปุ่มสมัครหรือออกใบเสนอราคาจัดซื้อ"
+                data-help-effect="กดปุ่มในแต่ละการ์ดจะเปิดหน้าต่างสมัคร (เลือก Tier ให้อัตโนมัติ) หรือหน้าสร้างใบเสนอราคา Corporate พร้อมคำนวณ VAT 7% และภาษี 200%">?</button>
             </div>
             <p class="section-sub">
-              จ่ายครั้งเดียว ไม่มีค่ารายเดือนผูกมัด — รับประกันติดตั้งและรันใช้งานจริงได้ภายใน 14 วัน
+              จ่ายครั้งเดียว ไม่มีค่ารายเดือนผูกมัด — เริ่มที่ Core <strong>3,990 บ.</strong> หรือเพิ่มเพียง <strong>+1,000 บ.</strong> ปลดล็อก Pro Team + Coaching ครบทั้งระบบ
             </p>
           </div>
         </div>
 
         <div class="pricing-grid">
-          <!-- Card A: SME / Sales Pro Cohort -->
+          <!-- Tier 1: Core Flow (3,990 THB) -->
           <article class="price-card">
-            <span class="price-ribbon ribbon-sme">🚀 Early Bird · จำกัดรุ่นละ 20 ที่นั่ง</span>
+            <span class="price-ribbon ribbon-core">CORE FLOW · จ่ายครั้งเดียว</span>
             <div class="price-head">
-              <h3>SME / Sales Pro Cohort</h3>
-              <button type="button" class="help-tip" aria-label="รายละเอียด SME Cohort"
-                data-help-title="แพ็กเกจ SME / Sales Pro Cohort"
-                data-help-what="เวิร์กช็อปสด 4 ชม. พาติดตั้งและใช้งานจริงทั้ง Web App และ 6 AI Sales Skills สำหรับเจ้าของธุรกิจ เซลส์ และผู้จัดการฝ่ายขาย"
-                data-help-when="เหมาะสำหรับทีม 1–3 คนที่อยากเริ่มใช้ภายในสุดสัปดาห์นี้"
-                data-help-effect="กดปุ่มเพื่อจองที่นั่งและรับหมายเลขยืนยัน (Booking ID) ทันที">?</button>
+              <h3>Core Flow</h3>
+              <button type="button" class="help-tip" aria-label="รายละเอียด Core Flow 3,990"
+                data-help-title="แพ็กเกจ Core Flow (3,990 บ.)"
+                data-help-what="ครบทุกเครื่องมือใน 7-Stage New Customer Flow ตั้งแต่ Cold Email, Pre-Meeting, Voice MoM Auto-CRM, Loss Analysis, Master Brief Sheet จนถึง /proposals และ /xray"
+                data-help-when="เหมาะสำหรับผู้ที่ต้องการระบบทำงานขายครบทั้งท่อก่อน และสามารถอัปเกรด On-Top (+1,000 บ.) ภายหลังได้"
+                data-help-effect="กดปุ่มเพื่อเปิดหน้าต่างสมัคร Core Flow 3,990 บ. และรับรหัสเปิดสิทธิ์ทันที">?</button>
             </div>
-            <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">
-              สำหรับเจ้าของธุรกิจ SME, หัวหน้าทีมขาย, และเซลส์มือโปรที่อยากปิดดีลไวขึ้นทันที
+            <p style="margin:0;color:var(--text-muted);font-size:0.88rem;">
+              ระบบปฏิบัติการหาลูกค้าใหม่และปิดดีลครบ 7 ขั้นตอน สำหรับเจ้าของธุรกิจและเซลส์มือโปร
             </p>
 
             <div class="price-amount-row tabular">
-              <span class="price-amount">฿5,900</span>
-              <span class="price-strike">฿9,900</span>
-              <span style="font-size:0.82rem;color:var(--emerald-light);font-weight:600;">จ่ายครั้งเดียว · ไม่มีรายเดือน</span>
-            </div>
-
-            <div style="margin:8px 0 16px;padding:10px 13px;border-radius:11px;background:#ECFDF5;border:1px solid rgba(5,150,105,0.28);font-size:0.83rem;color:#065F46;">
-              💡 <strong>แพ็กคู่ทีมขาย (2 ท่าน):</strong> เพียง <strong>9,900 บ.</strong> (ประหยัด 1,900 บ. · เฉลี่ยคนละ 4,950 บ.) เลือกในหน้าจองได้เลย
+              <span class="price-amount">฿3,990</span>
+              <span class="price-strike">฿6,900</span>
+              <span style="font-size:0.78rem;color:var(--emerald-light);font-weight:600;">จ่ายครั้งเดียว</span>
             </div>
 
             <ul class="feature-list">
-              <li><span class="check-ico check-sme">✓</span><span><strong>เวิร์กช็อปสด 4 ชม. เต็ม (Live Zoom)</strong> พาติดตั้งจริงทีละขั้น + ซ้อม Role-Play หน้างาน</span></li>
-              <li><span class="check-ico check-sme">✓</span><span><strong>AI Sales Co-Pilot Web App (6 โมดูล)</strong> รวมถึง <strong>🎙️ อัดเสียงประชุม → สรุป MoM → Next Best Action → กรอกอัปเดต CRM อัตโนมัติ</strong></span></li>
-              <li><span class="check-ico check-sme">✓</span><span><strong>6 AI Sales Skills (<span class="mono" style="color:var(--cyan);">s01–s06</span>) + Python Pipeline Risk Analyzer + Google Sheets CRM Webhook Script</strong> เปลี่ยน Sheets ฟรีเป็น CRM อัปเดตอัตโนมัติใน 3 นาที</span></li>
-              <li><span class="check-ico check-sme">✓</span><span><strong>คลังสคริปต์รับมือข้อโต้แย้งไทย 40+ สถานการณ์</strong> + Template CRM-Agnostic Pipeline</span></li>
-              <li><span class="check-ico check-sme">✓</span><span><strong>วิดีโอบันทึกย้อนหลังตลอดชีพ + ประกัน 14 วัน</strong> หากติดตั้งแล้วใช้งานไม่ได้ ยินดีคืนเงิน 100%</span></li>
+              <li><span class="check-ico check-sme">✓</span><span><strong>7-Stage New Customer Flow ครบวงจร:</strong> Cold Email → Pre-Meeting + Case Study → First/Proposal Meeting MoM + Auto-CRM → Follow-Up</span></li>
+              <li><span class="check-ico check-sme">✓</span><span><strong>3-Pillar Loss Analysis:</strong> วิเคราะห์สาเหตุปิดไม่ได้แยกชัด (ที่คน vs ที่สินค้า vs ที่ราคา) พร้อม Action แก้เกม</span></li>
+              <li><span class="check-ico check-sme">✓</span><span><strong>Master Account Brief Sheet:</strong> รวมประวัติ MoM + ข้อมูลธุรกิจจากเว็บส่งลง Google Sheets / Excel ใน 1 คลิก</span></li>
+              <li><span class="check-ico check-sme">✓</span><span><strong>AI Proposal Deal Room (<code>/proposals/</code>):</strong> สร้างใบเสนอราคา 3-Tier + คำนวณ VAT 7% + ROI Payback พร้อมส่ง LINE/PDF</span></li>
+              <li><span class="check-ico check-sme">✓</span><span><strong>Interactive Workflow X-Ray (<code>/xray/</code>):</strong> ผ่าคอขวดงานขาย 3 เลน (AI Agent / Automation / Human) + ส่งออก Blueprint ทันที</span></li>
             </ul>
 
-            <button type="button" class="btn btn-primary btn-lg" style="width:100%;" data-open-modal="sme">
-              จองรอบสด SME 5,900 บ.
+            <button type="button" class="btn btn-b2b btn-lg" style="width:100%;" data-open-modal="core">
+              เลือก Core Flow 3,990 บ.
             </button>
           </article>
 
-          <!-- Card B: B2B Corporate Team Package -->
+          <!-- Tier 2: Pro Team + Training & Coaching (4,990 THB — Best Value) -->
           <article class="price-card featured">
-            <span class="price-ribbon ribbon-b2b">🏆 BEST VALUE FOR TEAMS · หักภาษีองค์กร 200%</span>
+            <span class="price-ribbon ribbon-pro">BEST VALUE · เพิ่มเพียง +1,000 บ. จาก Core</span>
             <div class="price-head">
-              <h3>B2B Corporate Team Package</h3>
-              <button type="button" class="help-tip" aria-label="รายละเอียด B2B Corporate"
-                data-help-title="แพ็กเกจ B2B Corporate Team (49,000 บ.)"
-                data-help-what="Private Workshop + ปรับจูน AI Buyer Personas เฉพาะสินค้า ราคา และคู่แข่งของบริษัทคุณ สำหรับทีมขายสูงสุด 15 คน พร้อมใบกำกับภาษี"
-                data-help-when="เหมาะสำหรับบริษัทที่มีทีมขาย 5–15 คน หรือต้องการให้ทีมจัดซื้อเบิกงบอบรมองค์กร"
-                data-help-effect="กดปุ่มเพื่อออกใบเสนอราคาอัตโนมัติพร้อมคำนวณ VAT 7%, หัก ณ ที่จ่าย 3% และสิทธิประหยัดภาษี 200%">?</button>
+              <h3>Pro Team + Training &amp; Coaching</h3>
+              <button type="button" class="help-tip" aria-label="รายละเอียด Pro Team 4,990"
+                data-help-title="แพ็กเกจ Pro Team + Training & Coaching (4,990 บ.)"
+                data-help-what="ได้ครบทุกอย่างใน Core Flow (3,990 บ.) บวกเพิ่มระบบพัฒนาทีมขายครบทั้ง 3 แกน: Leader Benchmark Video Roleplay, Dynamic Product Training และ 1-on-1 Coaching 30-60-90 วัน"
+                data-help-when="คุ้มที่สุดสำหรับหัวหน้าทีมขายและเจ้าของธุรกิจ SME ที่ต้องการให้ลูกทีมซ้อมปิดดีลเก่งขึ้นจริง"
+                data-help-effect="กดปุ่มเพื่อเปิดหน้าต่างสมัคร Pro Team 4,990 บ. (ปลดล็อกทุกเส้นทางรวม /roleplay/ และ /team/)">?</button>
             </div>
-            <p style="margin:0;color:var(--text-muted);font-size:0.9rem;">
-              สำหรับองค์กรและบริษัทที่มีทีมขาย 5–15 คน ต้องการระบบฝึกซ้อมและ Co-Pilot เฉพาะสินค้าบริษัท
+            <p style="margin:0;color:var(--text-muted);font-size:0.88rem;">
+              ครบทั้งเครื่องมือปิดดีลและระบบเทรน+โค้ชชิ่งทีมขายให้ปิดเก่งเท่าตัวท็อป
             </p>
 
             <div class="price-amount-row tabular">
-              <span class="price-amount" style="color:var(--cyan);">฿49,000</span>
-              <span class="price-strike">฿79,000</span>
-              <span style="font-size:0.82rem;color:var(--text-secondary);">/ ทีมไม่เกิน 15 คน (เฉลี่ย ~3,266 บ./คน)</span>
+              <span class="price-amount" style="color:var(--cyan);">฿4,990</span>
+              <span class="price-strike">฿9,900</span>
+              <span style="font-size:0.78rem;color:var(--cyan);font-weight:700;">+1,000 บ. จาก Core</span>
             </div>
 
-            <div class="tax-callout tabular">
-              🧾 <strong>สิทธิหักรายจ่ายฝึกอบรมได้ 200%:</strong> บริษัทที่มีกำไรสุทธิอัตราภาษี 20% ประหยัดภาษีนิติบุคคลได้สูงสุด <strong>19,600 บ.</strong> → <strong>ต้นทุนสุทธิจริงเทียบเท่าเพียง ~29,400 บ./ทั้งทีม!</strong>
+            <div style="margin:6px 0 14px;padding:10px 13px;border-radius:11px;background:#EFF6FF;border:1px solid rgba(37,99,235,0.28);font-size:0.82rem;color:#1E40AF;">
+              <strong>คุ้มค่าที่สุด:</strong> จ่ายเพิ่มจาก Core แค่ <strong>+1,000 บ.</strong> ปลดล็อกระบบ Role-Play + Training + 1-on-1 Coaching ครบทั้ง 7 หน้าจอ
             </div>
 
             <ul class="feature-list">
-              <li><span class="check-ico check-b2b">✓</span><span><strong>Private Workshop 1 วันเต็ม (Online หรือ Onsite กทม./ปริมณฑล)</strong> เฉพาะทีมขายบริษัทคุณสูงสุด 15 คน</span></li>
-              <li><span class="check-ico check-b2b">✓</span><span><strong>Custom AI Buyer Personas เฉพาะสินค้าบริษัท</strong> ฝังราคา จุดขาย คู่แข่ง และข้อโต้แย้งจริงของลูกค้าคุณลงใน Role-Play Simulator</span></li>
-              <li><span class="check-ico check-b2b">✓</span><span><strong>เชื่อมลูป 🎙️ อัดเสียง → MoM → กรอกอัปเดต CRM อัตโนมัติ</strong> เข้ากับไฟล์ Google Sheets / HubSpot / Notion / R-CRM เดิมของทีมขาย พร้อม Dashboard สำหรับ Sales Manager</span></li>
-              <li><span class="check-ico check-b2b">✓</span><span><strong>สิทธิ์ใช้งาน Web App &amp; 6 Skills ทั้งองค์กร</strong> ไม่จำกัดรอบซ้อม Role-Play ไม่มีค่า License รายปี</span></li>
-              <li><span class="check-ico check-b2b">✓</span><span><strong>เอกสารจัดซื้อครบชุด:</strong> ใบเสนอราคา, ใบกำกับภาษีเต็มรูปแบบ, หลักสูตรอบรมประกอบสิทธิหักภาษี 200% + Follow-up Clinic หลังสอน 30 วัน</span></li>
+              <li><span class="check-ico check-b2b">✓</span><span><strong>ได้ครบทุกฟีเจอร์ใน Core Flow (3,990 บ.):</strong> 7-Stage Flow, Voice MoM Auto-CRM, Master Brief Sheet, <code>/proposals/</code> และ <code>/xray/</code></span></li>
+              <li><span class="check-ico check-b2b">✓</span><span><strong>Leader Benchmark Video Roleplay (<code>/roleplay/</code>):</strong> สนามซ้อมปิดดีลกับลูกค้า AI ภาษาไทย เทียบมาตรฐานหัวหน้าทีม พร้อม Scorecard 0–100</span></li>
+              <li><span class="check-ico check-b2b">✓</span><span><strong>Dynamic Product Training (<code>/team/</code>):</strong> ระบบสอบความแม่นสินค้า ราคา โปรโมชัน และข้อโต้แย้งก่อนลงสนามจริง</span></li>
+              <li><span class="check-ico check-b2b">✓</span><span><strong>1-on-1 Coaching 30-60-90 Days:</strong> แผนพัฒนาเซลส์รายบุคคล + ส่งจุดอ่อนจากสายจริงเข้าซ้อมแก้มืออัตโนมัติ</span></li>
+              <li><span class="check-ico check-b2b">✓</span><span><strong>แพ็กคู่ทีมขาย (2 ท่าน) 8,900 บ.</strong> (ประหยัด 1,080 บ.) + ประกันความพอใจ 14 วัน</span></li>
+            </ul>
+
+            <button type="button" class="btn btn-primary btn-lg" style="width:100%;" data-open-modal="pro">
+              เลือก Pro Team + Coaching 4,990 บ.
+            </button>
+          </article>
+
+          <!-- Tier 3: Corporate B2B In-House (49,000–69,000 THB — 200% Tax) -->
+          <article class="price-card">
+            <span class="price-ribbon ribbon-b2b">CORPORATE IN-HOUSE · หักภาษีได้ 200%</span>
+            <div class="price-head">
+              <h3>Corporate B2B In-House</h3>
+              <button type="button" class="help-tip" aria-label="รายละเอียด Corporate B2B 49,000–69,000"
+                data-help-title="แพ็กเกจ Corporate B2B In-House (49,000–69,000 บ.)"
+                data-help-what="Full Team Onboarding วางระบบทั้งองค์กร, Custom CRM/LINE/Sheets Webhook เฉพาะบริษัท, Custom AI Personas และ 30-Day Manager War-Room พร้อมเอกสารหักภาษี 200%"
+                data-help-when="เหมาะสำหรับบริษัทที่มีทีมขาย 5–25 คน และต้องการให้ฝ่ายจัดซื้อ/HR เบิกงบอบรมนิติบุคคล"
+                data-help-effect="กดปุ่มเพื่อสร้างใบเสนอราคา Corporate ทันที พร้อมคำนวณ VAT 7%, หัก ณ ที่จ่าย 3% และสิทธิประหยัดภาษี 200%">?</button>
+            </div>
+            <p style="margin:0;color:var(--text-muted);font-size:0.88rem;">
+              วางระบบและเทรนทีมขายทั้งองค์กร เชื่อมหลังบ้านจริง พร้อมดูแลใกล้ชิด 30 วัน
+            </p>
+
+            <div class="price-amount-row tabular">
+              <span class="price-amount" style="font-size:2rem;color:#0F172A;">฿49,000–69,000</span>
+            </div>
+
+            <div class="tax-callout tabular">
+              <strong>สิทธิหักรายจ่ายฝึกอบรมได้ 200%:</strong> แพ็ก 49,000 บ. ประหยัดภาษีนิติบุคคลสูงสุด ~19,600 บ. → <strong>ต้นทุนสุทธิจริงเทียบเท่าเพียง ~29,400 บ./ทั้งทีม</strong>
+            </div>
+
+            <ul class="feature-list">
+              <li><span class="check-ico check-b2b">✓</span><span><strong>Full Team Onboarding (1 วันเต็ม Onsite/Online):</strong> 49,000 บ. (≤15 คน) · 69,000 บ. (16–25 คน + 2 กลุ่มสินค้า)</span></li>
+              <li><span class="check-ico check-b2b">✓</span><span><strong>Custom CRM / LINE / Google Sheets Webhook:</strong> เชื่อมต่อ Auto-CRM Loop และ Master Brief Sheet เข้ากับระบบเดิมของบริษัท</span></li>
+              <li><span class="check-ico check-b2b">✓</span><span><strong>30-Day Manager War-Room:</strong> ติดตาม KPI ทีมขาย 30 วันเต็ม + ปรับจูน Custom AI Buyer Personas &amp; Proposal Template จากสายจริง</span></li>
+              <li><span class="check-ico check-b2b">✓</span><span><strong>เอกสารจัดซื้อครบชุด:</strong> ใบเสนอราคา, ใบกำกับภาษีเต็มรูปแบบ, หัก ณ ที่จ่าย 3% และหลักสูตรประกอบสิทธิหักภาษี 200%</span></li>
             </ul>
 
             <button type="button" class="btn btn-b2b btn-lg" style="width:100%;" data-open-modal="b2b">
-              ขอใบเสนอราคาทีมขาย B2B 49,000 บ. หักภาษี 200%
+              ขอใบเสนอราคา Corporate 49K–69K
             </button>
           </article>
         </div>
@@ -2081,51 +2224,51 @@
         <div class="faq-grid">
           <div class="faq-item open">
             <button type="button" class="faq-q" aria-expanded="true">
+              <span>Core Flow (3,990 บ.) กับ Pro Team + Coaching (4,990 บ.) ต่างกันตรงไหน?</span>
+              <span class="faq-chevron">▾</span>
+            </button>
+            <div class="faq-a">
+              <strong>Core Flow (3,990 บ.)</strong> ได้ระบบหาลูกค้าใหม่ครบ 7 ขั้นตอน (Cold Email → Pre-Meeting + Case Study → Voice MoM Auto-CRM → Follow-Up → 3-Pillar Loss Analysis → Master Account Brief Sheet + AI Proposal Deal Room <code>/proposals/</code> + Workflow X-Ray <code>/xray/</code>) ส่วน <strong>Pro Team (4,990 บ.)</strong> เพิ่มเพียง <strong>+1,000 บ.</strong> เพื่อปลดล็อกระบบพัฒนาทีมขายทั้ง 3 ตัว ได้แก่ Leader Benchmark Video Roleplay (<code>/roleplay/</code>), Dynamic Product Training และ 1-on-1 Coaching 30-60-90 วัน (<code>/team/</code>)
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
               <span>ทีมขายไม่มีพื้นฐานโค้ด / ใช้แค่ LINE OA กับ Google Sheets จะใช้งานได้จริงไหม?</span>
               <span class="faq-chevron">▾</span>
             </button>
             <div class="faq-a">
-              ใช้งานได้ 100% ครับ เพราะคุณจะได้ <strong>Web App สำเร็จรูป 6 โมดูล</strong> ที่กดใช้งานผ่านเบราว์เซอร์ได้ทันที (คล้ายแอป SaaS ทั่วไป) ไม่ต้องเขียนโค้ดเอง ส่วนตัววิเคราะห์ Pipeline ก็แค่อัปโหลดไฟล์ CSV ที่ Export จาก Google Sheets หรือ Excel เข้าไป ระบบจะสรุปความเสี่ยงและแนะนำ Action ภาษาไทยให้ทันทีครับ
+              ใช้งานได้ 100% ครับ เพราะ Crystal Sales OS เป็น <strong>Live Web App สำเร็จรูป 7 หน้าจอ</strong> เปิดผ่านเบราว์เซอร์ใช้งานได้ทันที ไม่ต้องเขียนโค้ดเอง รองรับ Export CSV/Master Brief Sheet ลง Google Sheets และเชื่อมต่อ LINE/CRM Webhook ได้โดยไม่ต้องย้ายฐานข้อมูลเดิม
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-q" aria-expanded="false">
-              <span>ทำไมถึงไม่ต้องจ่ายค่า SaaS รายเดือนปีละแสน? มีค่าใช้จ่ายแฝงไหม?</span>
+              <span>ถ้าเริ่มที่ Core 3,990 บ. หรือ Pro 4,990 บ. ก่อน แล้วอยากอัปเกรดเป็น Corporate 49,000–69,000 บ. ได้ไหม?</span>
               <span class="faq-chevron">▾</span>
             </button>
             <div class="faq-a">
-              เราออกแบบสถาปัตยกรรมแบบ <strong>Bring-Your-Own-Key (BYOK)</strong> คุณจ่ายค่าคอร์สและชุดซอฟต์แวร์ครั้งเดียว จากนั้นเชื่อมต่อ API Key ของ OpenAI หรือ Google Gemini โดยตรง จ่ายตามการใช้งานจริงเฉลี่ยเพียง <strong>15–25 บาทต่อเซลส์ต่อสัปดาห์</strong> (ถูกกว่า SaaS สำเร็จรูป 90%+) และข้อมูลลูกค้าจะไม่อยู่บนเซิร์ฟเวอร์คนกลาง
+              ได้เลยครับ และนี่คือเส้นทางที่หลายองค์กรใช้! หากหัวหน้าทีมหรือเจ้าของธุรกิจเริ่มที่ 3,990 หรือ 4,990 บ. แล้วถูกใจ สามารถนำยอดดังกล่าว <strong>มาหักเป็นส่วนลดเต็มจำนวน</strong> เมื่ออัปเกรดเป็น Corporate B2B In-House (49,000–69,000 บ.) ภายใน 30 วัน พร้อมออกเอกสารหักภาษี 200% ครบชุด
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-q" aria-expanded="false">
-              <span>ถ้าสมัครรอบ SME 5,900 บ. มาลองก่อน แล้วอยากอัปเกรดเป็นแพ็กเกจ B2B 49,000 บ. ให้ทั้งทีมได้ไหม?</span>
+              <span>ต่างจากคอร์ส AI Blueprint ทั่วไป (เช่น 1,290 บ.) หรือ Global SaaS (50,000+/ด.) ยังไง?</span>
               <span class="faq-chevron">▾</span>
             </button>
             <div class="faq-a">
-              ได้เลยครับ และนี่คือเส้นทางที่หลายองค์กรใช้! หากหัวหน้าทีมหรือเจ้าของธุรกิจเข้าเรียนรอบ SME 5,900 บ. แล้วถูกใจ สามารถนำยอด <strong>5,900 บ. มาหักเป็นส่วนลดเต็มจำนวน</strong> เมื่ออัปเกรดเป็นแพ็กเกจ B2B Corporate 49,000 บ. ภายใน 30 วัน (จ่ายส่วนต่างเพียง 43,100 บ. พร้อมใบกำกับภาษีครบชุด)
+              คอร์ส Blueprint ทั่วไปให้เฉพาะสไลด์หรือแนวคิดที่ผู้เรียนต้องกลับไปประกอบเอง ส่วนคอร์ส Content AI เน้นทำสื่อการตลาดไม่ได้ออกแบบมาเพื่อท่อขาย B2B ขณะที่ Global SaaS (Gong / HubSpot) คิดค่าบริการเดือนละ 50,000+ บาทและไม่เข้าใจบริบทลูกค้าไทย แต่ <strong>Crystal Sales OS</strong> ให้เว็บแอปใช้งานจริงครบทุกด่านการขาย พร้อมจ่ายครั้งเดียวและหักภาษีองค์กรได้ 200%
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-q" aria-expanded="false">
-              <span>AI Role-Play ภาษาไทยต่างจากการไปคุยกับ ChatGPT เองยังไง?</span>
+              <span>แพ็กเกจ Corporate B2B ออกเอกสารหักภาษี 200% และรับหัก ณ ที่จ่าย 3% ไหม?</span>
               <span class="faq-chevron">▾</span>
             </button>
             <div class="faq-a">
-              ถ้าพิมพ์คุยกับ ChatGPT ทั่วไป AI มักจะใจดีเกินไป ยอมปิดดีลง่ายเกินจริง และไม่ให้คะแนนตามมาตรฐานการขาย แต่ <strong>Module 06 AI Role-Play Simulator</strong> ของเราออกแบบคาแรคเตอร์ลูกค้าไทยสายโหดไว้ 4 แบบ (ต่อราคา, เทียบคู่แข่ง, ขอคิดดูก่อน, ผู้บริหารเวลาน้อย) พร้อมระบบ <strong>Scorecard 0–100 แยก 4 ทักษะ</strong> และคอมเมนต์แก้ประโยคต่อประโยคให้เซลส์ซ้อมซ้ำจนคล่องก่อนเจอเงินจริง
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-q" aria-expanded="false">
-              <span>แพ็กเกจ B2B Corporate ออกเอกสารหักภาษี 200% และรับหัก ณ ที่จ่าย 3% ไหม?</span>
-              <span class="faq-chevron">▾</span>
-            </button>
-            <div class="faq-a">
-              ออกให้ครบครับ ทั้งใบเสนอราคาในนามบริษัท, ใบแจ้งหนี้, ใบกำกับภาษีเต็มรูปแบบ, รองรับหนังสือรับรองหัก ณ ที่จ่าย 3% และชุดเอกสารหลักสูตร/รายชื่อผู้เข้าอบรมเพื่อประกอบการยื่นใช้สิทธิลดหย่อนภาษีค่าฝึกอบรมพนักงาน 200% ตามเกณฑ์กรมพัฒนาฝีมือแรงงาน
+              ออกให้ครบครับ ทั้งใบเสนอราคาในนามบริษัท, ใบแจ้งหนี้, ใบกำกับภาษีเต็มรูปแบบ, รองรับหนังสือรับรองหัก ณ ที่จ่าย 3% และชุดเอกสารหลักสูตร/รายชื่อผู้เข้าอบรมเพื่อประกอบการยื่นใช้สิทธิลดหย่อนภาษีค่าฝึกอบรมพนักงาน 200%
             </div>
           </div>
         </div>
@@ -2136,20 +2279,26 @@
   <footer>
     <div class="container footer-inner">
       <div>
-        <strong style="color:var(--text-primary);">AI Sales Co-Pilot &amp; Role-Play Engine</strong> — Sales Edition (Winnie + Hyperbound ฉบับ SME &amp; B2B ไทย)
+        <strong style="color:var(--text-primary);">Crystal Sales OS</strong> — AI Sales Operations Engine (Core 3,990 · Pro 4,990 · Corporate 49K–69K)
       </div>
-      <div style="display:flex;gap:16px;flex-wrap:wrap;">
-        <a href="#calculator" style="color:var(--cyan);">คำนวณ ROI</a>
-        <a href="#modules" style="color:var(--cyan);">ดู 6 โมดูล</a>
-        <a href="#pricing" style="color:var(--emerald-light);">จองรอบสด / ขอใบเสนอราคา B2B</a>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;font-size:0.82rem;">
+        <a href="https://kkulkeerati-droid.github.io/ai-sales-copilot/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);">Dashboard</a>
+        <a href="https://kkulkeerati-droid.github.io/ai-sales-copilot/crm/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);">CRM</a>
+        <a href="https://kkulkeerati-droid.github.io/ai-sales-copilot/record/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);">Voice MoM</a>
+        <a href="https://kkulkeerati-droid.github.io/ai-sales-copilot/proposals/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);font-weight:600;">/proposals/</a>
+        <a href="https://kkulkeerati-droid.github.io/ai-sales-copilot/xray/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);font-weight:600;">/xray/</a>
+        <a href="https://kkulkeerati-droid.github.io/ai-sales-copilot/roleplay/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);">Role-Play</a>
+        <a href="https://kkulkeerati-droid.github.io/ai-sales-copilot/team/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);">Coaching</a>
+        <a href="partner-pitch-deck.html" style="color:var(--text-secondary);">Partner Deck</a>
+        <a href="upsell-oto.html" style="color:var(--emerald-light);font-weight:600;">อัปเกรด +1,000</a>
       </div>
     </div>
   </footer>
 
   <!-- Mobile Sticky Bar -->
   <div class="mobile-sticky">
-    <button type="button" class="btn btn-primary" data-open-modal="sme">จอง SME 5,900 บ.</button>
-    <button type="button" class="btn btn-b2b" data-open-modal="b2b">ใบเสนอราคา B2B</button>
+    <button type="button" class="btn btn-primary" data-open-modal="pro">Pro 4,990 บ.</button>
+    <button type="button" class="btn btn-b2b" data-open-modal="b2b">Corporate 49K–69K</button>
   </div>
 
   <!-- Floating HelpTip Popover (Auto-clamped Portal) -->
@@ -2172,77 +2321,78 @@
       <div class="modal-head">
         <div>
           <span class="section-kicker" style="margin-bottom:4px;">Quick Start Guide</span>
-          <h3 id="guideTitle">วิธีใช้งานหน้านี้ (AI Sales Co-Pilot &amp; Role-Play Engine)</h3>
+          <h3 id="guideTitle">วิธีใช้งานหน้านี้ (Crystal Sales OS)</h3>
         </div>
         <button type="button" class="modal-close" data-close-modal="guideModal" aria-label="ปิดคู่มือ">×</button>
       </div>
 
-      <div style="display:grid;gap:12px;font-size:0.91rem;color:var(--text-secondary);line-height:1.68;">
+      <div style="display:grid;gap:12px;font-size:0.9rem;color:var(--text-secondary);line-height:1.68;">
         <div class="output-card-item">
-          <strong>1. ประเมินความคุ้มค่าของทีมคุณก่อน (ส่วนคำนวณยอดขายเพิ่ม)</strong>
-          เลื่อนจำนวนเซลส์ ลีดต่อเดือน อัตราปิดเดิม และมูลค่าดีลเฉลี่ย เพื่อดูรายได้ส่วนเพิ่ม (+5% ถึง +15%) และจำนวนวันคืนทุนของแพ็ก SME และ B2B
+          <strong>1. ประเมินยอดขายส่วนเพิ่มและวันคืนทุน (ส่วนคำนวณ ROI)</strong>
+          เลื่อนจำนวนเซลส์ ลีดต่อเดือน อัตราปิดเดิม และมูลค่าดีลเฉลี่ย เพื่อดูวันคืนทุนของ Core (3,990), Pro (4,990) และ Corporate (49K)
         </div>
         <div class="output-card-item">
-          <strong>2. กดทดสอบดู Output จริงครบทั้ง 6 โมดูล</strong>
-          สลับแท็บตั้งแต่ <code>01 Pre-Meeting</code> จนถึง <code>06 🥊 AI Sales Role-Play</code> (หรือกดปุ่มเลข <span class="mono" style="color:var(--cyan);">1–6</span> บนคีย์บอร์ด) พร้อมกดปุ่มคัดลอกตัวอย่างไปลองอ่าน
+          <strong>2. กดทดสอบดู Output จริงครบทั้ง 7 โมดูล + เปิดแอปจริง</strong>
+          สลับแท็บตั้งแต่ <code>01 Dashboard</code>, <code>04 /proposals/</code>, <code>05 /xray/</code> จนถึง <code>07 Coaching</code> (หรือกดเลข <span class="mono" style="color:var(--cyan);">1–7</span>) พร้อมลิงก์คลิกเปิดหน้าจอ Live ทันที
         </div>
         <div class="output-card-item">
-          <strong>3. เปรียบเทียบกับ SaaS รายปี (Winnie / Hyperbound)</strong>
-          ดูตารางเทียบต้นทุนรวม การไม่ผูกมัด CRM และสิทธิหักภาษี 200% สำหรับองค์กร
+          <strong>3. เปรียบเทียบใน Competitor Domination Matrix</strong>
+          ดูความต่างชัดๆ ระหว่าง Crystal Sales OS กับ ครูชัย M.I.B (1,290 Blueprint-only), Pakorn AI (14,900 Content) และ Global SaaS (50,000+/ด.)
         </div>
         <div class="output-card-item">
-          <strong>4. กดจองรอบสด SME หรือสร้างใบเสนอราคา B2B ทันที</strong>
-          เลือกแท็บ <strong>SME 5,900 บ.</strong> เพื่อรับ Booking ID &amp; PromptPay หรือเลือกแท็บ <strong>B2B 49,000 บ.</strong> เพื่อสร้างใบเสนอราคาพร้อมคำนวณ VAT 7% และสิทธิหักภาษี 200% ส่งให้ฝ่ายจัดซื้อได้ทันที
+          <strong>4. เลือกสมัคร Core 3,990 / Pro 4,990 หรือสร้างใบเสนอราคา Corporate 49K–69K</strong>
+          รับรหัสยืนยันการจอง หรือสร้างใบเสนอราคาพร้อมคำนวณ VAT 7% และสิทธิหักภาษี 200% ส่งให้ฝ่ายจัดซื้อได้ทันที
         </div>
       </div>
 
       <div style="margin-top:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
-        <span style="font-size:0.8rem;color:var(--text-muted);">คีย์ลัด: <span class="mono" style="color:var(--cyan);">1–6</span> สลับโมดูล · <span class="mono" style="color:var(--cyan);">Esc</span> ปิดหน้าต่างนี้</span>
+        <span style="font-size:0.8rem;color:var(--text-muted);">คีย์ลัด: <span class="mono" style="color:var(--cyan);">1–7</span> สลับโมดูล · <span class="mono" style="color:var(--cyan);">Esc</span> ปิดหน้าต่างนี้</span>
         <button type="button" class="btn btn-primary" data-close-modal="guideModal">เข้าใจแล้ว เริ่มดูหน้านี้</button>
       </div>
     </div>
   </div>
 
-  <!-- Interactive Checkout & B2B Quote Modal -->
+  <!-- Interactive Checkout & Corporate Quote Modal -->
   <div class="modal-backdrop" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
     <div class="modal-box">
       <div class="modal-head">
         <div>
-          <span class="section-kicker" style="margin-bottom:4px;">Instant Booking &amp; B2B Quotation</span>
-          <h3 id="checkoutTitle">จองรอบสด SME หรือออกใบเสนอราคาทีมขาย B2B</h3>
+          <span class="section-kicker" style="margin-bottom:4px;">Instant Booking &amp; Corporate Quotation</span>
+          <h3 id="checkoutTitle">สมัคร Crystal Sales OS หรือออกใบเสนอราคา Corporate B2B</h3>
         </div>
         <button type="button" class="modal-close" data-close-modal="checkoutModal" aria-label="ปิดหน้าต่างจอง">×</button>
       </div>
 
       <div class="modal-tabs" role="tablist">
         <button type="button" class="modal-tab active-sme" id="tabSmeBtn" role="tab" aria-selected="true">
-          🚀 รอบสด SME (5,900 บ.)
+          Core 3,990 / Pro 4,990 บ.
         </button>
         <button type="button" class="modal-tab" id="tabB2bBtn" role="tab" aria-selected="false">
-          🏢 ใบเสนอราคา B2B (49,000 บ. · 200% Tax)
+          Corporate B2B (49K–69K · 200% Tax)
         </button>
       </div>
 
-      <!-- TAB 1: SME CHECKOUT -->
+      <!-- TAB 1: CORE / PRO CHECKOUT -->
       <div id="paneSme">
         <form id="smeForm">
           <div class="form-grid">
             <div class="field">
-              <label for="smePack">เลือกแพ็กเกจ SME</label>
+              <label for="smePack">เลือกแพ็กเกจ Crystal Sales OS</label>
               <select id="smePack">
-                <option value="5900">เดี่ยว (1 ท่าน) — 5,900 บ. (Early Bird)</option>
-                <option value="9900">แพ็กคู่ทีมขาย (2 ท่าน) — 9,900 บ. (ประหยัด 1,900 บ.)</option>
+                <option value="3990">Core Flow (7-Stage + /proposals + /xray) — 3,990 บ.</option>
+                <option value="4990" selected>Pro Team + Training &amp; Coaching (Best Value) — 4,990 บ.</option>
+                <option value="8900">แพ็กคู่ Pro Team (2 ท่าน · ประหยัด 1,080 บ.) — 8,900 บ.</option>
               </select>
             </div>
             <div class="field">
-              <label for="smeCohort">เลือกรอบเวิร์กช็อปสด (4 ชม.)</label>
+              <label for="smeCohort">เลือกรอบ Live Onboarding &amp; Workshop</label>
               <select id="smeCohort">
                 <option value="เสาร์ 20 ธ.ค. 2569 (13:00–17:00 น.)">เสาร์ 20 ธ.ค. 2569 (13:00–17:00 น.)</option>
                 <option value="อาทิตย์ 28 ธ.ค. 2569 (13:00–17:00 น.)">อาทิตย์ 28 ธ.ค. 2569 (13:00–17:00 น.)</option>
               </select>
             </div>
             <div class="field">
-              <label for="smeName">ชื่อ-นามสกุล ผู้เข้าเรียน *</label>
+              <label for="smeName">ชื่อ-นามสกุล ผู้สมัคร *</label>
               <input id="smeName" type="text" required placeholder="เช่น คุณธนากร วงศ์สุวรรณ" />
             </div>
             <div class="field">
@@ -2250,7 +2400,7 @@
               <input id="smeContact" type="text" required placeholder="เช่น @thanakorn หรือ 089-xxx-xxxx" />
             </div>
             <div class="field full">
-              <label for="smeEmail">อีเมลสำหรับรับ Web App + 6 Sales Skills + ลิงก์ Zoom *</label>
+              <label for="smeEmail">อีเมลสำหรับรับสิทธิ์เข้า Crystal Sales OS + ลิงก์ Onboarding *</label>
               <input id="smeEmail" type="email" required placeholder="name@company.co.th" />
             </div>
           </div>
@@ -2258,38 +2408,38 @@
           <div class="summary-box tabular">
             <div class="summary-row">
               <span>รายการที่เลือก</span>
-              <span id="smeSummaryLabel">SME / Sales Pro Cohort (1 ท่าน)</span>
+              <span id="smeSummaryLabel">Pro Team + Training &amp; Coaching (Best Value)</span>
             </div>
             <div class="summary-row">
-              <span>สิ่งที่ได้รับทันทีหลังยืนยัน</span>
-              <span style="color:var(--emerald-light);">Web App 6 โมดูล + 6 Skills + สิทธิ์เข้า Zoom สด</span>
+              <span>สิทธิ์ที่ได้รับทันทีหลังยืนยัน</span>
+              <span id="smeSummaryPerks" style="color:var(--emerald-light);">ครบทั้ง 7 หน้าจอรวม /xray, /proposals, /roleplay &amp; /team</span>
             </div>
             <div class="summary-row total">
               <span>ยอดชำระรวมสุทธิ</span>
-              <span style="color:var(--emerald-light);" id="smeSummaryTotal">฿5,900</span>
+              <span style="color:var(--emerald-light);" id="smeSummaryTotal">฿4,990</span>
             </div>
           </div>
 
           <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">
-            ยืนยันจองที่นั่ง &amp; รับรหัสชำระเงิน (PromptPay)
+            ยืนยันสมัครสิทธิ์ &amp; รับรหัสชำระเงิน (PromptPay)
           </button>
         </form>
 
         <div id="smeConfirm" class="confirmation-card" style="display:none;margin-top:14px;">
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-            <strong style="color:var(--emerald-light);font-size:1.02rem;">✓ จองที่นั่งสำเร็จ (รอแนบสลิปยืนยัน)</strong>
-            <span class="mono" style="padding:4px 10px;border-radius:8px;background:#059669;color:#FFFFFF;font-weight:700;" id="smeBookingId">SCP-2026-8841</span>
+            <strong style="color:var(--emerald-light);font-size:1.02rem;">✓ บันทึกสิทธิ์สำเร็จ (รอแนบสลิปยืนยัน)</strong>
+            <span class="mono" style="padding:4px 10px;border-radius:8px;background:#059669;color:#FFFFFF;font-weight:700;" id="smeBookingId">CSO-2026-8841</span>
           </div>
           <div style="font-size:0.88rem;color:var(--text-secondary);line-height:1.65;" id="smeConfirmText"></div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
-            <a href="upsell-oto.html" class="btn btn-primary" id="goOtoBtn">⚡ ไปรับสิทธิ์พิเศษหลังจอง (15 นาที) →</a>
+            <a href="upsell-oto.html" class="btn btn-primary" id="goOtoBtn">ไปหน้าอัปเกรดพิเศษ (+1,000 / VIP Audit) →</a>
             <button type="button" class="btn btn-b2b" id="copySmeBtn">คัดลอกสรุปส่ง LINE OA</button>
             <button type="button" class="btn btn-ghost" id="resetSmeBtn">แก้ไขข้อมูล</button>
           </div>
         </div>
       </div>
 
-      <!-- TAB 2: B2B QUOTE GENERATOR -->
+      <!-- TAB 2: CORPORATE B2B QUOTE GENERATOR -->
       <div id="paneB2b" style="display:none;">
         <form id="b2bForm">
           <div class="form-grid">
@@ -2302,15 +2452,14 @@
               <input id="b2bTaxId" type="text" placeholder="01055xxxxxxxx (ไม่บังคับ)" />
             </div>
             <div class="field">
-              <label for="b2bSize">ขนาดทีมขายที่เข้าอบรม</label>
+              <label for="b2bSize">ขนาดแพ็กเกจ Corporate In-House</label>
               <select id="b2bSize">
-                <option value="49000">ทีมขายไม่เกิน 15 คน — 49,000 บ. (Standard Corporate)</option>
-                <option value="69000">ทีมขาย 16–25 คน + 2 กลุ่มสินค้า — 69,000 บ.</option>
-                <option value="89000">Enterprise 26–40 คน + Custom CRM Sync — 89,000 บ.</option>
+                <option value="49000">Corporate Standard (≤15 คน + Custom Webhook + War-Room 30 วัน) — 49,000 บ.</option>
+                <option value="69000">Corporate Scale (16–25 คน + 2 กลุ่มสินค้า + Custom CRM/LINE Sync) — 69,000 บ.</option>
               </select>
             </div>
             <div class="field">
-              <label for="b2bFormat">รูปแบบการจัดอบรม (1 วันเต็ม)</label>
+              <label for="b2bFormat">รูปแบบ Full Team Onboarding (1 วันเต็ม)</label>
               <select id="b2bFormat">
                 <option value="Onsite ที่บริษัท (กทม./ปริมณฑล)">Onsite ที่บริษัท (กทม./ปริมณฑล)</option>
                 <option value="Live Private Zoom (ออนไลน์ทั้งทีม)">Live Private Zoom (ออนไลน์ทั้งทีม)</option>
@@ -2350,13 +2499,13 @@
           </div>
 
           <button type="submit" class="btn btn-b2b btn-lg" style="width:100%;">
-            สร้างใบเสนอราคา B2B ทันที (พร้อมส่งฝ่ายจัดซื้อ/HR)
+            สร้างใบเสนอราคา Corporate ทันที (พร้อมส่งฝ่ายจัดซื้อ/HR)
           </button>
         </form>
 
         <div id="b2bConfirm" class="confirmation-card" style="display:none;margin-top:14px;background:#EFF6FF;border-color:rgba(37,99,235,0.3);">
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-            <strong style="color:var(--cyan);font-size:1.02rem;">🧾 สร้างใบเสนอราคาเบื้องต้นสำเร็จ</strong>
+            <strong style="color:var(--cyan);font-size:1.02rem;">สร้างใบเสนอราคาเบื้องต้นสำเร็จ</strong>
             <span class="mono" style="padding:4px 10px;border-radius:8px;background:#2563EB;color:#FFFFFF;font-weight:700;" id="b2bQuoteId">QT-B2B-2026-4102</span>
           </div>
           <pre style="margin:0;padding:12px;border-radius:10px;background:#FFFFFF;border:1px solid rgba(37,99,235,0.18);white-space:pre-wrap;font-family:var(--font-sans);font-size:0.84rem;color:#1E293B;line-height:1.65;" id="b2bQuotePreview"></pre>
@@ -2525,9 +2674,11 @@
         document.getElementById('barNewFill').style.width = '100%';
 
         const dailyExtra = cur.extraRev / 30;
-        const smeDays = dailyExtra > 0 ? Math.max(1, Math.ceil(5900 / dailyExtra)) : 30;
+        const coreDays = dailyExtra > 0 ? Math.max(1, Math.ceil(3990 / dailyExtra)) : 30;
+        const proDays = dailyExtra > 0 ? Math.max(1, Math.ceil(4990 / dailyExtra)) : 30;
         const b2bDays = dailyExtra > 0 ? Math.max(1, Math.ceil(29400 / dailyExtra)) : 30;
-        document.getElementById('paybackSme').textContent = smeDays <= 1 ? 'คืนทุนภายใน 1 วัน' : `คืนทุนใน ${smeDays} วัน`;
+        document.getElementById('paybackCore').textContent = coreDays <= 1 ? 'คืนทุนภายใน 1 วัน' : `คืนทุนใน ${coreDays} วัน`;
+        document.getElementById('paybackPro').textContent = proDays <= 1 ? 'คืนทุนภายใน 1 วัน' : `คืนทุนใน ${proDays} วัน`;
         document.getElementById('paybackB2b').textContent = b2bDays <= 1 ? 'คืนทุนภายใน 1 วัน' : `คืนทุนใน ${b2bDays} วัน`;
       }
 
@@ -2562,80 +2713,100 @@
 
       updateCalc();
 
-      // ---------- 6-Module Interactive Showcase ----------
+      // ---------- 7-Module Interactive Showcase ----------
+      const LIVE_BASE = 'https://kkulkeerati-droid.github.io/ai-sales-copilot';
       const modulesData = [
         {
-          code: '01 · Pre-Meeting Intelligence',
-          impact: 'เตรียมคุยใน 20 วิ',
-          inputLabel: 'INPUT: ข้อมูลลูกค้าดิบจากแชท/เว็บ',
-          inputText: 'ลูกค้า: คลินิกความงาม 4 สาขา (กทม.)\nข้อความทัก: "สนใจระบบดูแลทีมแอดมิน 8 คน ตอนนี้ยิงแอดเดือนละ 2.5 แสน แต่แอดมินตอบช้าและปิดเคสตกหล่นเยอะ"\nผู้ติดต่อ: คุณเมย์ (ผู้จัดการสาขา)',
-          outputLabel: 'AI CO-PILOT OUTPUT: Brief + 5 คำถามเจาะปิดดีล',
-          copyText: 'Executive Brief: คลินิก 4 สาขา งบแอด 2.5 แสน/ด. Pain หลักคือ Response ช้าและปิดเคสหลุด -> คำถามเปิด: ตอนนี้เคสที่ทักมาแล้วหลุดช่วง 15 นาทีแรก คิดเป็นประมาณกี่ % ต่อเดือนครับ?',
+          code: '01 · Dashboard, 3-Pillar Loss Analysis & Master Account Brief',
+          tierBadge: 'CORE 3,990',
+          routePath: '/',
+          routeUrl: LIVE_BASE + '/',
+          impact: 'เห็นจุดรั่วทั้งทีมใน 10 วิ',
+          inputLabel: 'INPUT: ข้อมูล Pipeline รวม & ประวัติประชุม MoM',
+          inputText: 'Pipeline รวม: ฿2.56M (8 ดีลกำลังติดตาม)\nHot Deals: ฿1.45M (3 ดีล) · Win Rate: 24.1%\nคำสั่ง: วิเคราะห์สาเหตุปิดดีลไม่ได้ 3 แกน (คน / ราคา / สินค้า) + Export Master Account Brief Sheet',
+          outputLabel: 'CRYSTAL OS OUTPUT: 3-Pillar Loss + Master Brief Sheet',
+          copyText: 'Loss Analysis: ที่คน 46% (ส่งซ้อม Role-Play) | ที่ราคา 34% (ชูหักภาษี 200% + ROI) | ที่สินค้า 20% (ส่ง Case Study) — Master Account Brief 8 บัญชีพร้อม Export Google Sheets',
           cards: [
-            { title: '🎯 Pain Point & มูลค่าความเสียหายแฝง', body: 'งบแอด 250,000 บ./ด. หากแชทตกหล่นแค่ 15% = สูญเสียโอกาสขาย ~37,500–80,000 บ./เดือน ทันที — เหมาะขายมุม ROI คืนทุนไว ไม่ใช่มุมซอฟต์แวร์' },
-            { title: '👤 สัญญาณผู้ตัดสินใจ (Decision-Maker Clue)', body: 'คุณเมย์เป็นผู้จัดการสาขา (Influencer) ต้องถามเพื่อเชื่อมต่อไปหาคุณหมอ/เจ้าของคลินิก (Economic Buyer) และเตรียมสรุป 1 หน้าสำหรับนำเสนอ' },
-            { title: '❓ 5 คำถาม Discovery ที่ควรถามทันที', body: '1) ตอนนี้แอดมิน 8 คนใช้เวลาตอบเฉลี่ยกี่นาที? 2) ช่วงไหนที่แชทหลุดหนักสุด? 3) เคสเฉลี่ยต่อบิลอยู่ที่เท่าไหร่? 4) เคยลองใช้เครื่องมืออะไรแล้วติดปัญหาไหน? 5) ถ้าลดเคสหลุดได้ 10% ใน 30 วัน ใครร่วมอนุมัติงบนี้กับคุณเมย์ครับ?' }
+            { title: '3-Pillar Loss Analysis (ที่คน 46% · ที่ราคา 34% · ที่สินค้า 20%)', body: 'แยกชัดทันทีว่าดีลหลุดเพราะทักษะเซลส์, เงื่อนไขราคา/เครดิตเทอม หรือ Product Fit พร้อมลิงก์คลิกส่งต่อเข้าซ้อม Role-Play หรือออก Proposal แก้เกม' },
+            { title: 'Master Account Brief Sheet (1-Click Google Sheets / CSV)', body: 'รวมประวัติการประชุม MoM + ข้อมูลธุรกิจจากเว็บไซต์ + สถานะล่าสุดของลูกค้าทุกบัญชี ส่งลง Google Sheets / Excel ในคลิกเดียว' },
+            { title: 'Sale ↔ MKT Audience Sync', body: 'Export รายชื่อ Hot / Warm / Cold เป็น UTF-8 CSV ส่งให้ทีมยิงแอดทำ Lookalike & Retargeting ได้ทันที' }
           ]
         },
         {
-          code: '02 · Next Best Action & Follow-Up',
-          impact: 'กู้ดีลเงียบ +28%',
-          inputLabel: 'INPUT: สถานะดีลปัจจุบัน',
-          inputText: 'ดีล: บริษัท แพ็กเกจจิ้ง โปร จำกัด (฿145,000)\nStage: Proposal Sent (ส่งใบเสนอราคาแล้ว)\nเงียบมาแล้ว: 6 วัน\nหมายเหตุ: ลูกค้าอ่าน LINE แล้วไม่ตอบ',
-          outputLabel: 'AI CO-PILOT OUTPUT: ความเร่งด่วน + 3 ข้อความติดตามภาษาไทย',
-          copyText: 'สวัสดีครับคุณเอก ผมทำตารางเทียบต้นทุน 30 วันแบบสั้นๆ เผื่อช่วยคุณเอกสรุปให้ทีมบริหารง่ายขึ้นครับ สะดวกให้ผมโทรอัปเดตสั้นๆ 5 นาทีพรุ่งนี้ช่วง 10:30 หรือ 14:00 ดีครับ?',
+          code: '02 · 7-Stage Pipeline CRM (Cold Email → Pre-Meeting → Follow-Up)',
+          tierBadge: 'CORE 3,990',
+          routePath: '/crm/',
+          routeUrl: LIVE_BASE + '/crm/',
+          impact: 'ไม่ปล่อยดีลค้างท่อ',
+          inputLabel: 'INPUT: ลีดใหม่ & สถานะดีลในท่อขาย',
+          inputText: 'ลูกค้า: บจก. สยามโลจิสติกส์ กรุ๊ป (฿480,000)\nStage: Pre-Meeting → Proposal Sent\nคำสั่ง: สร้าง Cold Email เจาะ MD + เตรียม Pre-Meeting Brief พร้อม Case Study และสคริปต์ Follow-Up',
+          outputLabel: 'CRYSTAL OS OUTPUT: 7-Stage Flow + Next Best Action',
+          copyText: 'Pre-Meeting Brief: สยามโลจิสติกส์ (15 เซลส์) -> ชูเคสลดเวลาทำ MoM 80% + หักภาษี 200% -> Follow-Up LINE: ส่งตาราง ROI 1 หน้าให้ช่วยนำเสนอ MD',
           cards: [
-            { title: '⚡ Urgency Score: 84/100 (ต้องทักภายในวันนี้ 10:30–11:30 น.)', body: 'ดีลระดับแสนที่เงียบเกิน 5 วันหลังส่งใบเสนอราคา มักติดที่ "เทียบราคาคู่แข่ง" หรือ "ยังไม่ได้นำเสนอผู้บริหาร" ห้ามทักแค่ว่า "ได้ดูหรือยังครับ?"' },
-            { title: '💬 โทนที่ 1 — ให้คุณค่าก่อน (Value Drop)', body: '"สวัสดีครับคุณเอก ผมสรุปตารางคืนทุน 1 หน้าแบบสั้นๆ สำหรับทีม 12 คนส่งแนบไว้ให้ครับ เผื่อคุณเอกใช้คุยกับ MD ได้เลยโดยไม่ต้องเสียเวลาสรุปเอง"' },
-            { title: '📅 โทนที่ 2 — ปิดนัดแบบให้เลือกเวลา (Micro-Commitment)', body: '"ถ้ามีจุดไหนอยากปรับขอบเขตให้เข้ากับงบไตรมาสนี้ ผมสะดวกโทรคุยสั้นๆ 5 นาที พรุ่งนี้ 10:30 หรือ 14:00 ดีครับ?"' }
+            { title: 'Stage 1–2 · Cold Email & Pre-Meeting + Case Study', body: 'สร้างข้อความเปิดดีลเจาะ Decision-Maker พร้อมจับคู่ Case Study อุตสาหกรรมเดียวกันและ 5 คำถาม Discovery ก่อนเข้าพบ' },
+            { title: 'Stage 4 · Follow-Up Engine & Urgency Alert', body: 'จับดีลเงียบเกินกำหนด + ร่างข้อความติดตามภาษาไทย 3 โทน (Value Drop / Micro-Commitment / Executive Summary) ไม่ทักซ้ำซาก' },
+            { title: 'CRM-Agnostic 100%', body: 'ใช้งานคู่กับ Google Sheets, Excel, LINE OA, HubSpot หรือ R-CRM เดิมได้ทันทีโดยไม่ต้องย้ายฐานข้อมูล' }
           ]
         },
         {
-          code: '03 · Objection & Win-Loss Coach',
-          impact: 'พลิกเกมข้อโต้แย้ง',
-          inputLabel: 'INPUT: ข้อโต้แย้งจริงจากลูกค้า',
-          inputText: 'ลูกค้าพิมพ์มาว่า:\n"ราคา 49,000 บาทสูงไปหน่อยครับ ขอคิดดูก่อนนะ อีกเจ้าเขาคิดแค่ 19,000 บาทเอง"',
-          outputLabel: 'AI CO-PILOT OUTPUT: 3 สคริปต์รับมือ + Win-Loss Insight',
-          copyText: 'เข้าใจเลยครับพี่ ถ้าดูแค่ตัวเลขเริ่มต้น 19,000 ถูกกว่าชัดเจนครับ แต่สิ่งที่ทำให้ทีมขายปิดยอดเพิ่มจริงคือการปรับ Role-Play ให้ตรงสินค้าบริษัท + หักภาษีอบรมได้ 200% เหลือต้นทุนจริง ~29,400 บ. ครับ',
+          code: '03 · Voice Recording → Formal MoM → Auto-CRM Update',
+          tierBadge: 'CORE 3,990',
+          routePath: '/record/',
+          routeUrl: LIVE_BASE + '/record/',
+          impact: 'ครบ 4 ขั้นใน 1 คลิก',
+          inputLabel: 'STEP 1: อัดเสียงประชุม First / Proposal Meeting หรืออัปโหลด .m4a/.mp3',
+          inputText: 'บันทึกเสียงประชุม (th-TH): "คุยกับคุณก้อง Sales Dir บจก. เมโทรเทค ทีมขาย 12 คน สนใจแพ็ก Corporate 49,000 บ. หักภาษี 200% ขอใบเสนอราคาภายในวันศุกร์นี้"',
+          outputLabel: 'STEP 2–4: Formal Thai MoM → Follow-Up → Auto-Update CRM',
+          copyText: 'MoM บจก. เมโทรเทค -> Action: ส่ง Proposal 49,000 บ. (200% Tax) ภายในศุกร์ -> Auto-CRM Sync อัปเดต Stage=Proposal และ Reset วันเงียบ=0 สำเร็จ',
           cards: [
-            { title: '🛡️ สคริปต์ A — ยอมรับ + เทียบต้นทุนสุทธิหลังภาษี 200%', body: '"เข้าใจเลยครับพี่ ถ้าดูแค่ราคาหน้าใบเสนอราคาต่างกันจริงครับ แต่แพ็กเกจของเราหักภาษีอบรมได้ 200% ต้นทุนสุทธิของบริษัทเหลือราว 29,400 บ. (เฉลี่ยคนละ 1,960 บ. สำหรับ 15 คน) แถมได้ระบบซ้อมปิดดีลเฉพาะสินค้าพี่ใช้ต่อได้ตลอดไม่เสียรายเดือนครับ"' },
-            { title: '🎯 สคริปต์ B — แยกตัวจริงจากของถูก (Cost of Inaction)', body: '"ไม่ทราบว่าแพ็ก 19,000 บ. ของอีกเจ้าเขารวมการปรับ AI ซ้อมปิดดีลกับข้อโต้แย้งลูกค้าจริงของพี่ด้วยไหมครับ? เพราะถ้าเรียนแค่ทฤษฎีแล้วเซลส์ยังปิดดีลหลุดเดือนละ 2 เคส ต้นทุนที่หายไปจะสูงกว่าส่วนต่างหลายเท่าเลยครับ"' },
-            { title: '📊 Win-Loss Pattern Insight', body: 'จากสถิติเคสที่ชนะข้อโต้แย้ง "แพงไป": 74% ปิดได้เมื่อเปลี่ยนโฟกัสจาก "ราคารวม" เป็น "ราคาต่อหัว + ระยะคืนทุนภายใน 1 ดีล"' }
+            { title: 'STEP 2 — Formal Thai MoM (Minutes of Meeting)', body: 'สรุปประเด็นสำคัญ มติที่ตกลงร่วมกัน และตาราง Action Items (งาน / ผู้รับผิดชอบ / กำหนดส่ง) พร้อมคัดลอกส่ง LINE ทันที' },
+            { title: 'STEP 3 — Auto Follow-Up & Loss Signal', body: 'ตรวจจับสัญญาณเสี่ยงและข้อโต้แย้งที่ซ่อนอยู่ในบทสนทนา พร้อมสร้างข้อความ Recap ส่งลูกค้าทันทีหลังวางสาย' },
+            { title: 'STEP 4 — Auto-CRM Webhook Sync', body: 'อัปเดต Stage, Value, Decision-Maker และ Next Step ลง Pipeline ในแอป + ยิง Webhook เข้า Google Sheets / LINE / CRM อัตโนมัติ' }
           ]
         },
         {
-          code: '04 · Pipeline Health & Risk Alert',
-          impact: 'ไม่ต้องย้าย CRM',
-          inputLabel: 'INPUT: ไฟล์ CSV จาก Google Sheets / Excel เดิม',
-          inputText: 'อัปโหลด: q4_sales_pipeline.csv (10 ดีล · มูลค่ารวม ฿1,840,000)\nคอลัมน์: deal_id, company, owner, stage, value_thb, days_since_last_activity, has_decision_maker, next_step',
-          outputLabel: 'AI MANAGER REPORT: จับดีลค้างท่อ & สั่งการทันที',
-          copyText: 'Pipeline Alert: มูลค่ารวม ฿1,840,000 | Weighted Forecast ฿985,000 | เสี่ยงสูง ฿610,000 (3 ดีลค้างท่อ >14 วัน และ 2 ดีลยังไม่เจอผู้ตัดสินใจ)',
+          code: '04 · AI Proposal, 3-Tier Quotation & Deal Room',
+          tierBadge: 'NEW · CORE 3,990',
+          routePath: '/proposals/',
+          routeUrl: LIVE_BASE + '/proposals/',
+          impact: 'ออกใบเสนอราคาใน 30 วิ',
+          inputLabel: 'INPUT: ดึงดีลจาก CRM + ข้อมูลสินค้า Business Persona',
+          inputText: 'ดีลที่เลือก: บริษัท ไทยฟู้ดส์ พาร์ทเนอร์ จำกัด (฿650,000)\nโหมด: สร้าง B2B Proposal + ใบเสนอราคา 3 ระดับ (Standard / Recommended / Enterprise) พร้อมคำนวณ VAT 7% และ ROI Payback',
+          outputLabel: 'CRYSTAL OS OUTPUT: Client-Ready 3-Tier Deal Room',
+          copyText: 'Proposal บจก. ไทยฟู้ดส์ พาร์ทเนอร์: Standard / Recommended / Enterprise + VAT 7% + Payback 14 วัน + ข้อความส่งพร้อมใบเสนอราคาทาง LINE/Email',
           cards: [
-            { title: '🔴 ดีลเสี่ยงสูง (ค้างท่อ >14 วัน) — มูลค่ารวม ฿610,000', body: '• DEAL-004 บจก. สยามโลจิสติกส์ (฿280,000 · เงียบ 18 วัน · ไม่มี Next Step)\n• DEAL-007 โรงงานไทยแพ็ก (฿210,000 · เงียบ 15 วัน · ขาด Decision-Maker)' },
-            { title: '🟡 ดีลคอขวด (ขาดผู้ตัดสินใจ / Next Step)', body: 'DEAL-009 คลินิกออร่า (฿120,000) โอกาสปิด 60% แต่ยังคุยแค่ฝ่ายจัดซื้อ ยังไม่เคยนัด MD' },
-            { title: '✅ Top 3 Manager Interventions สัปดาห์นี้', body: '1) โทรประกบเซลส์ปิดนัด 3 สายกับ MD ของสยามโลจิสติกส์ภายในพฤหัสนี้ 2) ส่ง Case Study ROI ให้โรงงานไทยแพ็ก 3) บังคับกรอก Next Step ทุกดีลก่อนประชุมวันจันทร์' }
+            { title: '3-Tier Quotation + Auto VAT 7% & ROI Payback', body: 'สร้างตัวเลือก Standard / Recommended / Enterprise อัตโนมัติ คำนวณราคาก่อน VAT, VAT 7%, ยอดสุทธิ และระยะเวลาคืนทุนแบบ tabular-nums' },
+            { title: 'Executive Summary & Objection Pre-Emption', body: 'เขียนบทสรุปสำหรับ MD และดักข้อโต้แย้งเรื่องราคา/เครดิตเทอมไว้ล่วงหน้าในเอกสารเดียว' },
+            { title: 'Print / Export PDF + LINE & Email Send Kit', body: 'จัดหน้าสะอาดพร้อมสั่ง Print/PDF ทันที และสร้างข้อความปะหน้าใบเสนอราคาสำหรับส่ง LINE OA หรือ Email ในคลิกเดียว' }
           ]
         },
         {
-          code: '05 · 🎙️ อัดเสียงประชุม → MoM → Next Best Action → กรอกอัปเดต CRM อัตโนมัติ',
-          impact: 'ครบ 4 ขั้นตอนใน 1 คลิก',
-          inputLabel: 'STEP 1: 🎙️ อัดเสียงสด (th-TH) หรืออัปโหลดไฟล์เสียง (.mp3/.m4a/.webm)',
-          inputText: '🔴 Live Audio Recorder (00:15 / กำลังถอดเสียงภาษาไทยอัตโนมัติ):\n"คุยกับคุณบอย HR + คุณก้อง Sales Dir บจก. เมโทรเทค ทีมขาย 12 คน มูลค่าดีล 49,000 บ. ปัญหาคือเซลส์ใหม่เทรนนาน 2 เดือน อยากจัด Onsite กลางเดือนหน้า ขอใบเสนอราคาหักภาษี 200% ส่งวันศุกร์นี้ครับ"',
-          outputLabel: 'STEP 2–4: 📝 MoM ทางการ → 🎯 Next Best Action → 🔄 Auto-Update CRM',
-          copyText: 'MoM บจก. เมโทรเทค -> Next Best Action: ส่งใบเสนอราคา B2B 49,000 บ. (200% Tax) ภายในศุกร์ 15:00 น. -> Auto-CRM Sync: อัปเดต Stage=Proposal, Value=49000, Days_Silent=0 ลง Pipeline + Google Sheets/HubSpot Webhook สำเร็จ!',
+          code: '05 · Interactive AI Workflow X-Ray & ROI Blueprint Builder',
+          tierBadge: 'NEW · CORE 3,990',
+          routePath: '/xray/',
+          routeUrl: LIVE_BASE + '/xray/',
+          impact: 'ผ่าคอขวด 3 เลนสดๆ',
+          inputLabel: 'INPUT: อุตสาหกรรม + ขนาดทีม + คอขวดงานขายปัจจุบัน',
+          inputText: 'บทบาท: B2B Sales Team · ขนาดทีม: 12 คน\nคอขวดที่เลือก: คีย์ CRM ช้า, ตอบแชท/ทำใบเสนอราคาไม่ทัน, ปั้นเซลส์ใหม่ช้า\nคำสั่ง: ผ่าโครงสร้าง 3 เลน (AI Agent / Automation / Human) + คำนวณ ROI',
+          outputLabel: 'CRYSTAL OS OUTPUT: 3-Lane Multi-Agent Architecture + ROI',
+          copyText: 'Workflow X-Ray (ทีม 12 คน): ประหยัด 48 ชม./สัปดาห์ (~฿96,000/ด.) คืนทุนใน 3 วัน — แยกชัด 3 เลน: AI Agent / Automation API / Human Decision',
+          isHero: true,
           cards: [
-            { title: '📝 STEP 2 — Formal Thai MoM (Minutes of Meeting)', body: 'สร้างรายงานการประชุมครบ 4 ส่วน: ข้อมูลการประชุม, สรุปประเด็นสำคัญ, มติที่ตกลงร่วมกัน, และตาราง Action Items (งาน / ผู้รับผิดชอบ / กำหนดส่ง) พร้อมปุ่ม Export .md & คัดลอกส่ง LINE' },
-            { title: '🎯 STEP 3 — Auto Next Best Action & Follow-Up (ส่งต่อ Module 02)', body: 'สร้างข้อความ LINE Recap + แนะนำจังหวะติดตามผลอัตโนมัติ พร้อมปุ่ม 1-Click ส่งข้อมูลดีลนี้เข้า Module 02 ทันที' },
-            { title: '🔄 STEP 4 — กรอกอัปเดต CRM อัตโนมัติ (Zero Manual Data Entry)', body: 'กรอกฟอร์ม 12 ฟิลด์ให้อัตโนมัติ (Company, Stage, Value ฿49,000, Decision-Maker, Next Step, Reset วันเงียบ = 0) → กด 1 คลิกอัปเดตเข้า Pipeline ในแอปทันที หรือยิง Webhook (POST JSON) เข้า Google Sheets / HubSpot / Notion / R-CRM!' }
+            { title: 'Visual 3-Lane Architecture Diagram (สด ไม่ใช่สไลด์นิ่ง)', body: 'แยกงานขายออกเป็น 3 เลนชัดเจน: 1) AI Agent (คิด/วิเคราะห์/ร่างเอง) · 2) Automation (เชื่อม API/Sheets/LINE) · 3) Human Decision (คนตัดสินใจปิดดีล)' },
+            { title: 'Live ROI & Time-Saved Calculator', body: 'คำนวณชั่วโมงที่ประหยัดต่อสัปดาห์, เงินที่ประหยัดต่อเดือน (บาท) และจำนวนวันคืนทุนแบบเรียลไทม์ตามขนาดทีมจริง' },
+            { title: '1-Click Export Blueprint (Markdown / JSON) + ส่งเข้า CRM', body: 'ส่งออกพิมพ์เขียว Workflow นำไปนำเสนอบอร์ดบริหาร หรือส่งต่อเข้าท่อขายใน CRM ได้ทันที' }
           ]
         },
         {
-          code: '06 · 🥊 AI Sales Role-Play Simulator (HERO)',
-          impact: 'ซ้อมก่อนลงสนามจริง',
-          inputLabel: 'SCENARIO: เลือกคู่ซ้อม AI 4 นิสัยลูกค้าไทยสายโหด',
-          inputText: 'คู่ซ้อมที่เลือก: 😤 จัดซื้อ B2B สายเทียบคู่แข่ง\nด่าน: ลูกค้ากดราคาและขอเทียบเจ้าอื่น 3 เจ้า\n\nคำถามท้าทายจาก AI Buyer:\n"ตอนนี้ทางจัดซื้อมีใบเสนอราคาอีก 2 เจ้าที่ถูกกว่าคุณ 20% คุณช่วยอธิบายหน่อยว่าทำไมบอร์ดต้องอนุมัติจ่ายแพงกว่าให้คุณ?"',
+          code: '06 · Leader Benchmark Video Role-Play Studio',
+          tierBadge: 'ON-TOP (+1,000 → 4,990)',
+          routePath: '/roleplay/',
+          routeUrl: LIVE_BASE + '/roleplay/',
+          impact: 'ซ้อมเทียบมาตรฐานหัวหน้าทีม',
+          inputLabel: 'SCENARIO: คู่ซ้อม AI 4 นิสัยลูกค้าไทยสายโหด + Leader Benchmark',
+          inputText: 'คู่ซ้อม: จัดซื้อ B2B สายเทียบคู่แข่ง\nคำถามท้าทาย: "ตอนนี้ทางจัดซื้อมีใบเสนอราคาอีก 2 เจ้าที่ถูกกว่าคุณ 20% ช่วยอธิบายหน่อยว่าทำไมบอร์ดต้องอนุมัติจ่ายแพงกว่าให้คุณ?"',
           outputLabel: 'LIVE SCORECARD (0–100) + SENTENCE-LEVEL COACHING',
-          copyText: 'Scorecard รวม 88/100 (Discovery 86 | Empathy 90 | Value Framing 92 | Closing CTA 84) — คำแนะนำ: ปิดท้ายด้วยคำถามยืนยันเกณฑ์ตัดสินใจของบอร์ด',
+          copyText: 'Scorecard รวม 88/100 (Discovery 86 | Empathy 90 | Value Framing 92 | Closing CTA 84) — ผ่านเกณฑ์ Leader Benchmark',
           isHero: true,
           scores: [
             { label: 'Discovery (ตั้งคำถามเจาะ)', val: 86, color: '#2563EB' },
@@ -2644,8 +2815,24 @@
             { label: 'Closing CTA (ปิดนัดชัดเจน)', val: 84, color: '#D97706' }
           ],
           cards: [
-            { title: '🥊 4 คาแรคเตอร์ลูกค้า AI ในระบบพร้อมซ้อม', body: '1) เจ้าของ SME สายต่อราคาโหด  2) จัดซื้อ B2B สายเทียบคู่แข่ง  3) ลูกค้าทักแชทขอคิดดูก่อน  4) ผู้บริหารเวลาน้อยขี้รำคาญ (ปรับเพิ่มสินค้าบริษัทคุณได้ในแพ็ก B2B)' },
-            { title: '✍️ Sentence-by-Sentence Coaching', body: 'ประโยคเดิม: "ของเรามีฟีเจอร์เยอะกว่าครับ" → ควรปรับเป็น: "2 เจ้าที่เทียบมา เขาให้เซลส์ซ้อมโต้ตอบข้อโต้แย้งภาษาไทยก่อนโทรจริงไหมครับ? เพราะจุดนี้คือตัวที่ดันยอดปิดดีล +10% ใน 30 วันแรก"' }
+            { title: 'Leader Benchmark Comparison', body: 'เทียบคำตอบของเซลส์กับคำตอบมาตรฐานของหัวหน้าทีม/Top Sales แบบประโยคต่อประโยค เห็นทันทีว่าพลาดจุดไหน' },
+            { title: '4 คาแรคเตอร์ลูกค้าไทยสายโหด', body: '1) เจ้าของ SME สายต่อราคาโหด · 2) จัดซื้อ B2B สายเทียบคู่แข่ง · 3) ลูกค้าขอคิดดูก่อน · 4) ผู้บริหารเวลาน้อย' }
+          ]
+        },
+        {
+          code: '07 · Dynamic Product Training & 1-on-1 Coaching (30-60-90 Days)',
+          tierBadge: 'ON-TOP (+1,000 → 4,990)',
+          routePath: '/team/',
+          routeUrl: LIVE_BASE + '/team/',
+          impact: 'ปั้นเซลส์ใหม่ไวขึ้น 3 เท่า',
+          inputLabel: 'INPUT: ข้อมูลสินค้าบริษัท + ผลคะแนน Role-Play และสายจริงของทีม',
+          inputText: 'เป้าหมาย: วางแผน Onboarding & 1-on-1 Coaching 30-60-90 วัน ให้เซลส์ใหม่ 5 คน + ออกข้อสอบ Dynamic Product Training เฉพาะสินค้าบริษัท',
+          outputLabel: 'CRYSTAL OS OUTPUT: Product Quiz + แผน Coaching รายบุคคล',
+          copyText: 'Coaching Plan 30-60-90 วัน: Day 1-30 แม่น Product & Discovery >=80 | Day 31-60 ปิดข้อโต้แย้งราคา | Day 61-90 ปิดดีล B2B อิสระ',
+          cards: [
+            { title: 'Dynamic Product Training & Knowledge Quiz', body: 'สร้างชุดทดสอบความเข้าใจสินค้า ราคา โปรโมชัน และจุดชนะคู่แข่งแบบอัตโนมัติ ให้เซลส์สอบผ่านก่อนปล่อยไปคุยกับลีดจริง' },
+            { title: '1-on-1 Coaching Plan 30-60-90 Days', body: 'ออกแผนพัฒนาเซลส์รายบุคคลตามคะแนนจุดอ่อนจริง พร้อมติดตามความคืบหน้าแต่ละสัปดาห์สำหรับ Sales Manager' },
+            { title: 'ปลดล็อกทั้งหมดใน Pro Team (4,990 บ.)', body: 'จ่ายเพิ่มจาก Core Flow (3,990 บ.) เพียง +1,000 บ. ได้ครบทั้ง /roleplay/ และ /team/' }
           ]
         }
       ];
@@ -2688,17 +2875,20 @@
               <span>${m.inputLabel}</span>
               <span class="impact-pill">${m.impact}</span>
             </div>
-            <div style="font-size:1.05rem;font-weight:700;color:var(--text-primary);margin-bottom:10px;">${m.code}</div>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+              <div style="font-size:1.02rem;font-weight:700;color:var(--text-primary);">${m.code}</div>
+              <span class="mono" style="font-size:0.72rem;font-weight:700;padding:3px 9px;border-radius:999px;background:#EFF6FF;color:#1D4ED8;border:1px solid rgba(37,99,235,0.24);">${m.tierBadge}</span>
+            </div>
             <div class="code-box">${m.inputText}</div>
             <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;">
-              <button type="button" class="btn btn-ghost" id="copyModBtn" style="padding:8px 14px;font-size:0.84rem;">📋 คัดลอกตัวอย่าง Output</button>
-              <button type="button" class="btn btn-primary" data-open-modal="sme" style="padding:8px 14px;font-size:0.84rem;">รับโมดูลนี้ในรอบสด</button>
+              <a href="${m.routeUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding:8px 14px;font-size:0.84rem;">เปิดใช้งานจริง (${m.routePath}) →</a>
+              <button type="button" class="btn btn-ghost" id="copyModBtn" style="padding:8px 14px;font-size:0.84rem;">คัดลอกตัวอย่าง Output</button>
             </div>
           </div>
           <div class="mod-panel" style="${m.isHero ? 'border-color:rgba(37,99,235,0.32);background:linear-gradient(155deg,#EFF6FF,#FFFFFF);' : ''}">
             <div class="panel-kicker">
               <span style="color:${m.isHero ? '#1E40AF' : 'var(--cyan)'};">${m.outputLabel}</span>
-              <span class="mono" style="font-size:0.74rem;color:var(--emerald-light);">✓ Ready in Web App + Skill</span>
+              <span class="mono" style="font-size:0.74rem;color:var(--emerald-light);">✓ Live at ${m.routePath}</span>
             </div>
             <div class="output-block">
               ${scoreHtml}
@@ -2721,9 +2911,9 @@
       modTabs.forEach((tab, i) => {
         tab.addEventListener('click', () => renderModule(i));
       });
-      renderModule(5); // Start on Hero Module 06
+      renderModule(4); // Start on New Module 05: Workflow X-Ray
 
-      // Keyboard shortcuts 1-6 for modules, Esc for closing modals/popovers
+      // Keyboard shortcuts 1-7 for modules, Esc for closing modals/popovers
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
           closeHelp();
@@ -2732,7 +2922,7 @@
         }
         const tag = (e.target && e.target.tagName) || '';
         if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
-        if (e.key >= '1' && e.key <= '6') {
+        if (e.key >= '1' && e.key <= '7') {
           renderModule(Number(e.key) - 1);
           showToast(`สลับไปยังโมดูล 0${e.key} แล้ว`);
         }
@@ -2754,15 +2944,40 @@
       const tabB2bBtn = document.getElementById('tabB2bBtn');
       const paneSme = document.getElementById('paneSme');
       const paneB2b = document.getElementById('paneB2b');
+      const smePack = document.getElementById('smePack');
+
+      function updateSmeSummary() {
+        const val = Number(smePack.value);
+        const labelEl = document.getElementById('smeSummaryLabel');
+        const perksEl = document.getElementById('smeSummaryPerks');
+        if (val === 3990) {
+          labelEl.textContent = 'Core Flow — 7-Stage OS (1 ท่าน)';
+          perksEl.textContent = '7-Stage Flow + Voice MoM + /proposals + /xray + Master Brief';
+        } else if (val === 8900) {
+          labelEl.textContent = 'แพ็กคู่ Pro Team + Coaching (2 ท่าน · ประหยัด 1,080 บ.)';
+          perksEl.textContent = 'ครบทั้ง 7 หน้าจอรวม Role-Play + Training + Coaching 2 สิทธิ์';
+        } else {
+          labelEl.textContent = 'Pro Team + Training & Coaching (Best Value)';
+          perksEl.textContent = 'ครบทั้ง 7 หน้าจอรวม /xray, /proposals, /roleplay & /team';
+        }
+        document.getElementById('smeSummaryTotal').textContent = fmtTHB(val);
+      }
 
       function switchCheckoutTab(mode) {
-        const isSme = mode === 'sme';
-        paneSme.style.display = isSme ? 'block' : 'none';
-        paneB2b.style.display = isSme ? 'none' : 'block';
-        tabSmeBtn.className = 'modal-tab' + (isSme ? ' active-sme' : '');
-        tabB2bBtn.className = 'modal-tab' + (!isSme ? ' active-b2b' : '');
-        tabSmeBtn.setAttribute('aria-selected', isSme ? 'true' : 'false');
-        tabB2bBtn.setAttribute('aria-selected', !isSme ? 'true' : 'false');
+        const isB2b = mode === 'b2b';
+        paneSme.style.display = isB2b ? 'none' : 'block';
+        paneB2b.style.display = isB2b ? 'block' : 'none';
+        tabSmeBtn.className = 'modal-tab' + (!isB2b ? ' active-sme' : '');
+        tabB2bBtn.className = 'modal-tab' + (isB2b ? ' active-b2b' : '');
+        tabSmeBtn.setAttribute('aria-selected', !isB2b ? 'true' : 'false');
+        tabB2bBtn.setAttribute('aria-selected', isB2b ? 'true' : 'false');
+        if (mode === 'core') {
+          smePack.value = '3990';
+          updateSmeSummary();
+        } else if (mode === 'pro') {
+          smePack.value = '4990';
+          updateSmeSummary();
+        }
       }
 
       document.getElementById('openGuideBtn').addEventListener('click', () => {
@@ -2788,25 +3003,19 @@
         }
       });
 
-      tabSmeBtn.addEventListener('click', () => switchCheckoutTab('sme'));
+      tabSmeBtn.addEventListener('click', () => switchCheckoutTab('pro'));
       tabB2bBtn.addEventListener('click', () => switchCheckoutTab('b2b'));
 
-      // SME Pack price sync
-      const smePack = document.getElementById('smePack');
-      function updateSmeSummary() {
-        const val = Number(smePack.value);
-        document.getElementById('smeSummaryLabel').textContent =
-          val === 9900 ? 'แพ็กคู่ทีมขาย SME (2 ท่าน · ประหยัด 1,900 บ.)' : 'SME / Sales Pro Cohort (1 ท่าน)';
-        document.getElementById('smeSummaryTotal').textContent = fmtTHB(val);
-      }
       smePack.addEventListener('change', updateSmeSummary);
       updateSmeSummary();
 
       let lastSmeSummaryText = '';
       document.getElementById('smeForm').addEventListener('submit', (e) => {
         e.preventDefault();
-        const code = 'SCP-2026-' + Math.floor(1000 + Math.random() * 9000);
+        const code = 'CSO-2026-' + Math.floor(1000 + Math.random() * 9000);
         const val = Number(smePack.value);
+        const tierKey = val === 3990 ? 'core' : 'pro';
+        const packName = document.getElementById('smeSummaryLabel').textContent;
         const cohort = document.getElementById('smeCohort').value;
         const name = document.getElementById('smeName').value.trim();
         const contact = document.getElementById('smeContact').value.trim();
@@ -2814,25 +3023,30 @@
 
         document.getElementById('smeBookingId').textContent = code;
         const otoLink = document.getElementById('goOtoBtn');
-        if (otoLink) otoLink.href = 'upsell-oto.html?ref=' + encodeURIComponent(code);
+        if (otoLink) {
+          otoLink.href = `upsell-oto.html?ref=${encodeURIComponent(code)}&tier=${tierKey}`;
+          otoLink.textContent = val === 3990
+            ? 'อัปเกรดทันที +1,000 บ. → Pro 4,990 / VIP Audit →'
+            : 'ดูสิทธิ์ Corporate VIP Audit พิเศษ (15 นาที) →';
+        }
         document.getElementById('smeConfirmText').innerHTML =
-          `ผู้จอง: <strong>${name}</strong> (${contact})<br>` +
-          `รอบเรียน: <strong>${cohort}</strong><br>` +
-          `ยอดโอน PromptPay: <strong style="color:var(--emerald-light);">${fmtTHB(val)}</strong> (ส่งลิงก์ Web App + 6 Skills ไปที่ ${email} ทันทีหลังยืนยันสลิป)`;
+          `ผู้สมัคร: <strong>${name}</strong> (${contact})<br>` +
+          `แพ็กเกจ: <strong>${packName}</strong> · รอบ: <strong>${cohort}</strong><br>` +
+          `ยอดโอน PromptPay: <strong style="color:var(--emerald-light);">${fmtTHB(val)}</strong> (ส่งสิทธิ์เข้า Crystal Sales OS ไปที่ ${email} ทันทีหลังยืนยันสลิป)`;
 
         lastSmeSummaryText =
-          `[จองรอบสด AI Sales Co-Pilot & Role-Play]\nรหัสจอง: ${code}\nชื่อ: ${name}\nติดต่อ: ${contact}\nอีเมล: ${email}\nรอบ: ${cohort}\nยอดชำระ: ${fmtTHB(val)}`;
+          `[สมัครสิทธิ์ Crystal Sales OS]\nรหัสสมัคร: ${code}\nแพ็กเกจ: ${packName}\nชื่อ: ${name}\nติดต่อ: ${contact}\nอีเมล: ${email}\nรอบ: ${cohort}\nยอดชำระ: ${fmtTHB(val)}`;
 
         document.getElementById('smeForm').style.display = 'none';
         document.getElementById('smeConfirm').style.display = 'grid';
-        showToast(`สร้างรหัสจอง ${code} สำเร็จแล้ว`);
+        showToast(`สร้างรหัสสมัคร ${code} สำเร็จแล้ว`);
       });
 
       document.getElementById('copySmeBtn').addEventListener('click', () => {
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(lastSmeSummaryText).catch(() => {});
         }
-        showToast('คัดลอกสรุปการจองพร้อมส่ง LINE OA แล้ว');
+        showToast('คัดลอกสรุปการสมัครพร้อมส่ง LINE OA แล้ว');
       });
 
       document.getElementById('resetSmeBtn').addEventListener('click', () => {
@@ -2840,7 +3054,7 @@
         document.getElementById('smeConfirm').style.display = 'none';
       });
 
-      // B2B Quote math sync
+      // Corporate B2B Quote math sync
       const b2bSize = document.getElementById('b2bSize');
       function updateB2bMath() {
         const sub = Number(b2bSize.value);
@@ -2877,8 +3091,8 @@
         lastB2bQuoteText =
           `ใบเสนอราคาเบื้องต้น: ${qid}\n` +
           `เรียน: ${cname} — ${comp} (Tax ID: ${taxId})\n` +
-          `หลักสูตร: AI Sales Co-Pilot & Role-Play Engine (Corporate In-House)\n` +
-          `รูปแบบ: ${fmt} + Custom AI Buyer Personas เฉพาะสินค้าบริษัท + 6 Skills\n` +
+          `แพ็กเกจ: Crystal Sales OS — Corporate B2B In-House\n` +
+          `รูปแบบ: ${fmt} + Full Team Onboarding + Custom CRM/LINE/Sheets Webhook + 30-Day Manager War-Room\n` +
           `--------------------------------------------------\n` +
           `ค่าบริการก่อน VAT: ${fmtTHB(sub)}\n` +
           `VAT 7%: ${fmtTHB(vat)} | หัก ณ ที่จ่าย 3%: -${fmtTHB(wht)}\n` +
