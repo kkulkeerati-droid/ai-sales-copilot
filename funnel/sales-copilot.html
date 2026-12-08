@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Crystal Sales OS — ระบบปฏิบัติการทีมขาย AI ครบทั้ง 7 ขั้นตอน</title>
-  <meta name="description" content="Crystal Sales OS ระบบปฏิบัติการทีมขาย B2B และ SME ไทย ครบทั้ง 7 ขั้นตอน Pipeline CRM, อัดเสียงสรุป MoM, ใบเสนอราคา 3-Tier, Workflow X-Ray และ Leader Benchmark Roleplay เริ่มต้น ฿3,990 จ่ายครั้งเดียว" />
+  <meta name="description" content="Crystal Sales OS ระบบปฏิบัติการทีมขาย B2B และ SME ไทย ครบทั้ง 7 ขั้นตอน Pipeline CRM, อัดเสียงสรุป MoM, ใบเสนอราคา 3-Tier, Workflow X-Ray และ Leader Benchmark Roleplay เริ่มต้น Solo ฿6,900 · Pro Team ฿19,900 · Executive ฿59,000 · Corporate ฿89K–150K+" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2309090B'/%3E%3Cpath d='M16 6l8.5 5v10L16 26l-8.5-5V11L16 6z' stroke='%23FFFFFF' stroke-width='2' fill='none'/%3E%3Cpath d='M16 6v10m0 0l8.5-5M16 16l-8.5-5' stroke='%23FFFFFF' stroke-width='1.6' stroke-opacity='0.65'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1307,11 +1307,11 @@
       color: var(--ink-subtle);
     }
 
-    /* ---------- Pricing (3 Architectural Cards) ---------- */
+    /* ---------- Pricing (4 Architectural Cards) ---------- */
     .pricing-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
       align-items: stretch;
     }
 
@@ -1821,9 +1821,17 @@
     }
 
     /* ---------- Responsive ---------- */
+    @media (max-width: 1120px) {
+      .pricing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
     @media (max-width: 1024px) {
       .stages-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .dark-grid, .pricing-grid { grid-template-columns: 1fr; }
+      .dark-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .pricing-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 1024px) {
       .dark-banner { grid-template-columns: 1fr; }
       .calc-frame { grid-template-columns: 1fr; }
       .calc-inputs { border-right: none; border-bottom: 1px solid var(--border); }
@@ -1888,7 +1896,7 @@
         <button type="button" class="btn btn-guide" id="openGuideBtn" aria-label="เปิดคู่มือการใช้งานหน้านี้">
           <span>?</span><span class="guide-text">คู่มือหน้านี้</span>
         </button>
-        <button type="button" class="btn btn-obsidian tabular" data-open-modal="core">เริ่มใช้งาน ฿3,990</button>
+        <button type="button" class="btn btn-obsidian tabular" data-open-modal="core">เริ่มใช้งาน ฿6,900</button>
       </div>
     </div>
   </header>
@@ -1908,8 +1916,8 @@
           </p>
 
           <div class="hero-ctas">
-            <button type="button" class="btn btn-obsidian btn-lg tabular" data-open-modal="core">
-              เริ่มใช้งาน Core ฿3,990
+            <button type="button" class="btn btn-obsidian btn-lg tabular" data-open-modal="pro">
+              เลือก Pro Team ฿19,900
             </button>
             <a href="https://kkulkeerati-droid.github.io/ai-sales-copilot/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">
               <span>เปิดทดลองแอปจริง</span>
@@ -1921,20 +1929,20 @@
         <!-- 4-Stat Architectural Bar -->
         <div class="stat-bar tabular" aria-label="ตัวเลขสำคัญของระบบ">
           <div class="stat-cell">
-            <span class="stat-val">7 หน้าจอ</span>
-            <span class="stat-label">Live Web App พร้อมใช้งานทันที</span>
+            <span class="stat-val">36 อาชีพ</span>
+            <span class="stat-label">7 หน้าจอ Live App พร้อมใช้งานทันที</span>
           </div>
           <div class="stat-cell">
-            <span class="stat-val">฿3,990</span>
-            <span class="stat-label">Core Flow จ่ายครั้งเดียว ไม่มีรายเดือน</span>
+            <span class="stat-val">฿6,900</span>
+            <span class="stat-label">Solo Closer จ่ายครั้งเดียว Self-Serve</span>
           </div>
           <div class="stat-cell">
-            <span class="stat-val">+฿1,000</span>
-            <span class="stat-label">อัปเกรด Pro Roleplay &amp; Coaching</span>
+            <span class="stat-val">฿19,900</span>
+            <span class="stat-label">Pro Team (3–10 คน) + Zoom 2 ชม.</span>
           </div>
           <div class="stat-cell">
             <span class="stat-val">200%</span>
-            <span class="stat-label">สิทธิหักภาษีนิติบุคคลแพ็ก Corporate</span>
+            <span class="stat-label">หักภาษีนิติบุคคล Executive / Corporate</span>
           </div>
         </div>
 
@@ -2147,29 +2155,29 @@
       </div>
     </section>
 
-    <!-- 3. DARK EDITORIAL SHOWCASE: ON-TOP TRAINING & COACHING (+฿1,000) -->
+    <!-- 3. DARK EDITORIAL SHOWCASE: PRO TEAM TRAINING & COACHING (฿19,900) -->
     <section class="section section-dark" id="training">
       <div class="container">
         <div class="dark-header-row">
           <div class="section-head" style="margin-bottom:0;">
-            <span class="kicker">02 / On-Top Training &amp; Coaching</span>
+            <span class="kicker">02 / Pro Team Training &amp; Coaching</span>
             <h2>
               ยกระดับทีมขายทั้งทีมให้ปิดเก่งเท่าตัวท็อป
               <button type="button" class="help-tip" aria-label="คำอธิบายส่วนเสริม Training & Coaching"
-                data-help-title="On-Top Training & Coaching (+฿1,000)"
-                data-help-what="ชุดโมดูลพัฒนาทักษะทีมขาย 3 แกนหลักที่เพิ่มเข้ามาจาก Core Flow (฿3,990 → ฿4,990)"
+                data-help-title="Pro Team + AI Training (฿19,900)"
+                data-help-what="ชุดโมดูลพัฒนาทักษะทีมขาย 3 แกนหลักสำหรับทีม 3–10 คน พร้อม Group Zoom Workshop 2 ชม."
                 data-help-when="เหมาะสำหรับเจ้าของธุรกิจหรือ Sales Manager ที่ต้องการปั้นเซลส์ใหม่และแก้จุดหลุดด้านการเจรจา"
                 data-help-effect="ปลดล็อกหน้าจอ /roleplay/ และ /team/ พร้อมแผน Coaching 30-60-90 วันทันที">?</button>
             </h2>
             <p class="section-desc">
-              เพิ่มเพียง ฿1,000 จากแพ็กเกจ Core Flow (รวม ฿4,990 จ่ายครั้งเดียว) เพื่อปลดล็อกระบบฝึกซ้อมและโค้ชชิ่งครบทั้ง 3 แกน
+              แพ็กเกจ Pro Team (฿19,900 จ่ายครั้งเดียว สำหรับทีม 3–10 คน) ปลดล็อกระบบฝึกซ้อมและโค้ชชิ่งครบทั้ง 3 แกน พร้อม Group Zoom Workshop 2 ชม.
             </p>
           </div>
 
           <div class="dark-price-tag tabular">
-            <span>On-Top Upgrade</span>
-            <strong>+฿1,000</strong>
-            <span>(Pro ฿4,990)</span>
+            <span>Best Seller</span>
+            <strong>฿19,900</strong>
+            <span>(ทีม 3–10 คน)</span>
           </div>
         </div>
 
@@ -2254,10 +2262,10 @@
           <div class="dark-banner-copy">
             <h3>ซ้อมให้คล่องก่อนเจอเงินจริงของลูกค้า</h3>
             <p>
-              ดีลที่หลุดเพราะเซลส์ตอบข้อโต้แย้งไม่ทันเพียง 1 ดีลมักมีมูลค่าสูงกว่าค่าซอฟต์แวร์ทั้งระบบ การเพิ่ม +฿1,000 เพื่อติดสนามซ้อมและโค้ชชิ่งให้ทั้งทีมจึงคืนทุนตั้งแต่ดีลแรกที่ปิดกลับมาได้
+              ดีลที่หลุดเพราะเซลส์ตอบข้อโต้แย้งไม่ทันเพียง 1 ดีลมักมีมูลค่าสูงกว่าค่าซอฟต์แวร์ทั้งระบบ การติดสนามซ้อมและโค้ชชิ่ง Pro Team (฿19,900) ให้ทั้งทีม 3–10 คนจึงคืนทุนตั้งแต่ดีลแรกที่ปิดกลับมาได้
             </p>
             <div class="dark-banner-actions">
-              <button type="button" class="btn btn-white tabular" data-open-modal="pro">เลือก Pro Team ฿4,990</button>
+              <button type="button" class="btn btn-white tabular" data-open-modal="pro">เลือก Pro Team ฿19,900</button>
               <a href="https://kkulkeerati-droid.github.io/ai-sales-copilot/roleplay/" target="_blank" rel="noopener noreferrer" class="btn btn-dark-ghost">
                 <span>ทดลอง /roleplay/ ↗</span>
               </a>
@@ -2375,16 +2383,16 @@
 
             <div class="payback-row">
               <div class="payback-item">
-                <small>Core ฿3,990</small>
+                <small>Solo ฿6,900</small>
                 <strong id="paybackCore">คืนทุนใน 1 วัน</strong>
               </div>
               <div class="payback-item">
-                <small>Pro ฿4,990</small>
-                <strong id="paybackPro">คืนทุนใน 1 วัน</strong>
+                <small>Pro Team ฿19,900</small>
+                <strong id="paybackPro">คืนทุนใน 2 วัน</strong>
               </div>
               <div class="payback-item">
-                <small>Corporate (หักภาษี 200%)</small>
-                <strong id="paybackB2b">คืนทุนใน 2 วัน</strong>
+                <small>Executive ฿59K (หักภาษี 200%)</small>
+                <strong id="paybackB2b">คืนทุนใน 3 วัน</strong>
               </div>
             </div>
           </div>
@@ -2418,7 +2426,7 @@
                 <th style="width:19%;">M.I.B<span>฿1,290 · Blueprint-Only</span></th>
                 <th style="width:19%;">Pakorn AI<span>฿14,900 · Content Focus</span></th>
                 <th style="width:19%;">Global SaaS<span>฿50,000+/เดือน · Gong / HubSpot</span></th>
-                <th class="col-crystal" style="width:25%;">Crystal Sales OS<span>Core ฿3,990 · Pro ฿4,990 · Corp ฿49K–69K</span></th>
+                <th class="col-crystal" style="width:25%;">Crystal Sales OS<span>Solo ฿6,900 · Pro ฿19.9K · Exec ฿59K · Corp ฿89K–150K+</span></th>
               </tr>
             </thead>
             <tbody>
@@ -2427,7 +2435,7 @@
                 <td><span class="cell-tag cell-tag-muted">฿1,290 ครั้งเดียว</span><br />ได้แนวคิดและแผนผัง ต้องนำกลับไปประกอบระบบเอง</td>
                 <td><span class="cell-tag cell-tag-muted">฿14,900 ครั้งเดียว</span><br />เน้นผลิตสื่อการตลาด ไม่ใช่ระบบบริหารทีมขาย B2B</td>
                 <td><span class="cell-tag cell-tag-muted">฿50,000+ / เดือน</span><br />ปีละ ฿600,000+ ผูกสัญญาและคิดค่าใช้จ่ายรายคน</td>
-                <td class="col-crystal"><span class="cell-tag cell-tag-accent">จ่ายครั้งเดียว ไม่มีรายเดือน</span><br />เริ่ม ฿3,990 / ฿4,990 และ Corporate ฿49K–69K หักภาษีได้ 200%</td>
+                <td class="col-crystal"><span class="cell-tag cell-tag-accent">จ่ายครั้งเดียว ไม่มีรายเดือน</span><br />Solo ฿6,900 · Pro Team ฿19,900 · Executive ฿59K · Corporate ฿89K–150K+ (หักภาษี 200%)</td>
               </tr>
               <tr>
                 <td>ซอฟต์แวร์พร้อมใช้งานจริง</td>
@@ -2455,7 +2463,7 @@
                 <td>ไม่มีสนามซ้อมหรือแผนโค้ชชิ่ง</td>
                 <td>ไม่มีระบบสอบความรู้สินค้าของทีมขาย</td>
                 <td>ภาษาอังกฤษเป็นหลัก เน้นฟังเทปย้อนหลัง</td>
-                <td class="col-crystal"><span class="cell-tag cell-tag-accent">On-Top +฿1,000 (Pro ฿4,990)</span><br />Leader Benchmark Roleplay + Product Quiz + Coaching 30-60-90 วัน</td>
+                <td class="col-crystal"><span class="cell-tag cell-tag-accent">Pro Team ฿19,900 (ทีม 3–10 คน)</span><br />Leader Benchmark Roleplay + Product Quiz + Coaching 30-60-90 วัน + Group Zoom 2 ชม.</td>
               </tr>
               <tr>
                 <td>เอกสารองค์กรและสิทธิภาษี</td>
@@ -2479,147 +2487,187 @@
             เลือกแพ็กเกจที่ตรงกับขนาดทีมขายของคุณ
             <button type="button" class="help-tip" aria-label="คำอธิบายการเลือกแพ็กเกจ"
               data-help-title="คำแนะนำการเลือกแพ็กเกจ"
-              data-help-what="เปรียบเทียบ Core Flow (฿3,990), Pro + Training & Coaching (฿4,990) และ Corporate B2B (฿49,000–69,000)"
+              data-help-what="เปรียบเทียบ Solo Closer (฿6,900), Pro Team (฿19,900), Executive Coaching (฿59,000) และ Corporate On-Site (฿89,000–150,000+)"
               data-help-when="ใช้เลือกแผนที่เหมาะกับจำนวนเซลส์และสิทธิ์การเบิกงบองค์กร"
               data-help-effect="กดปุ่มสมัครเพื่อเปิดหน้าต่างจองสิทธิ์หรือสร้างใบเสนอราคาพร้อมคำนวณ VAT 7% และภาษี 200%">?</button>
           </h2>
           <p class="section-desc">
-            จ่ายครั้งเดียว ไม่มีค่ารายเดือนผูกมัด — อัปเกรดเป็น Corporate B2B ภายใน 30 วันสามารถนำยอดเดิมมาหักส่วนลดได้เต็มจำนวน
+            โครงสร้างราคา B2B 4 ระดับ จ่ายครั้งเดียว ไม่มีค่ารายเดือนผูกมัด — อัปเกรดเป็น Executive / Corporate ภายใน 30 วันนำยอดเดิมมาหักส่วนลดได้เต็มจำนวน
           </p>
         </div>
 
         <div class="pricing-grid tabular">
-          <!-- Card 1: Core Flow -->
+          <!-- Card 1: Solo Closer -->
           <article class="price-card">
             <div>
-              <span class="price-tier-kicker">01 · CORE FLOW</span>
+              <span class="price-tier-kicker">01 · SOLO CLOSER</span>
               <div class="price-name-row">
-                <h3>Core Flow</h3>
-                <button type="button" class="help-tip" aria-label="รายละเอียด Core Flow"
-                  data-help-title="แพ็กเกจ Core Flow (฿3,990)"
-                  data-help-what="ระบบหาลูกค้าและปิดดีลครบ 5 หน้าจอหลักรวม AI Proposal และ Workflow X-Ray"
-                  data-help-when="เหมาะสำหรับเจ้าของธุรกิจหรือเซลส์ที่ต้องการเริ่มวางระบบท่อขายให้เป็นมาตรฐานก่อน"
-                  data-help-effect="เปิดหน้าต่างสมัครสิทธิ์พร้อมเลือกแพ็กเกจ Core Flow ให้อัตโนมัติ">?</button>
+                <h3>Solo Closer</h3>
+                <button type="button" class="help-tip" aria-label="รายละเอียด Solo Closer"
+                  data-help-title="แพ็กเกจ Solo Closer (฿6,900)"
+                  data-help-what="ระบบหาลูกค้าและปิดดีลครบ 5 หน้าจอหลักแบบ Self-Serve 100% พร้อมคู่มือวิดีโอ"
+                  data-help-when="เหมาะสำหรับเจ้าของธุรกิจหรือเซลส์อิสระที่ต้องการเริ่มวางระบบท่อขายด้วยตัวเอง"
+                  data-help-effect="เปิดหน้าต่างสมัครสิทธิ์พร้อมเลือกแพ็กเกจ Solo Closer ฿6,900 ให้อัตโนมัติ">?</button>
               </div>
-              <p class="price-summary">ระบบปฏิบัติการหาลูกค้าและปิดดีลครบขั้นตอน สำหรับเจ้าของธุรกิจและเซลส์มืออาชีพ</p>
+              <p class="price-summary">Self-Serve 100% ครบเครื่องมือปิดดีล 5 หน้าจอหลัก + คู่มือวิดีโอ (ไม่มี Live Coaching)</p>
 
               <div class="price-amount-block">
-                <div class="price-figure">฿3,990</div>
+                <div class="price-figure">฿6,900</div>
                 <span class="price-note">จ่ายครั้งเดียว · ไม่มีค่ารายเดือน</span>
               </div>
 
               <ul class="price-features">
                 <li>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>7-Stage Pipeline CRM (Cold Email, Pre-Meeting, Follow-Up)</span>
+                  <span>7-Stage Pipeline CRM + Kanban + Deal Aging + Loss Reason</span>
                 </li>
                 <li>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Voice Recording → Formal Thai MoM → Auto-CRM Update</span>
+                  <span>Record &amp; วางแชท LINE → Formal Thai MoM อัตโนมัติ</span>
                 </li>
                 <li>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Dashboard 3-Pillar Loss Analysis + Master Brief Sheet</span>
+                  <span>AI Proposal 3-Tier + Margin Guardrail + พิมพ์ A4 (/proposals/)</span>
                 </li>
                 <li>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>AI Proposal 3-Tier &amp; Deal Room (/proposals/)</span>
-                </li>
-                <li>
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Interactive Workflow X-Ray 3 เลน (/xray/)</span>
+                  <span>Workflow X-Ray 3 เลน + 36 อุตสาหกรรมไทย (/xray/)</span>
                 </li>
               </ul>
             </div>
 
             <button type="button" class="btn btn-outline btn-lg" style="width:100%;" data-open-modal="core">
-              เริ่มใช้งาน Core ฿3,990
+              เริ่มใช้งาน Solo ฿6,900
             </button>
           </article>
 
-          <!-- Card 2: Pro + Training & Coaching (Featured Solid Obsidian) -->
+          <!-- Card 2: Pro Team + AI Training (Featured Solid Obsidian) -->
           <article class="price-card featured">
             <div>
-              <span class="price-tier-kicker">02 · RECOMMENDED · +฿1,000 FROM CORE</span>
+              <span class="price-tier-kicker">02 · BEST SELLER · ทีม 3–10 คน</span>
               <div class="price-name-row">
-                <h3>Pro + Training &amp; Coaching</h3>
+                <h3>Pro Team + AI Training</h3>
                 <button type="button" class="help-tip" aria-label="รายละเอียด Pro Team"
-                  data-help-title="แพ็กเกจ Pro + Training & Coaching (฿4,990)"
-                  data-help-what="ครบทุกฟังก์ชันใน Core Flow บวกสนามซ้อม Roleplay, ระบบสอบสินค้า และแผน Coaching 30-60-90 วัน"
-                  data-help-when="คุ้มค่าที่สุดสำหรับหัวหน้าทีมขายและธุรกิจที่ต้องการพัฒนาทักษะเซลส์ควบคู่ไปกับระบบท่อขาย"
-                  data-help-effect="เปิดหน้าต่างสมัครสิทธิ์พร้อมเลือกแพ็กเกจ Pro ฿4,990 ให้อัตโนมัติ">?</button>
+                  data-help-title="แพ็กเกจ Pro Team + AI Training (฿19,900)"
+                  data-help-what="ครบทุกฟังก์ชันทั้ง 7 หน้าจอ สำหรับทีม 3–10 คน บวก Group Zoom Workshop 2 ชม."
+                  data-help-when="คุ้มค่าที่สุดสำหรับหัวหน้าทีมขายและ SME ที่ต้องการยกระดับทีมขายทั้งทีม"
+                  data-help-effect="เปิดหน้าต่างสมัครสิทธิ์พร้อมเลือกแพ็กเกจ Pro Team ฿19,900 ให้อัตโนมัติ">?</button>
               </div>
-              <p class="price-summary">ครบทั้งระบบปิดดีลและระบบเทรน+โค้ชชิ่งทีมขายทั้ง 7 หน้าจอในราคาที่คุ้มที่สุด</p>
+              <p class="price-summary">ครบทั้ง 7 หน้าจอ + ระบบซ้อม Roleplay &amp; Coaching + Group Zoom Workshop 2 ชม.</p>
 
               <div class="price-amount-block">
-                <div class="price-figure">฿4,990</div>
-                <span class="price-note">จ่ายครั้งเดียว · แพ็กคู่ 2 ท่าน ฿8,900</span>
+                <div class="price-figure">฿19,900</div>
+                <span class="price-note">จ่ายครั้งเดียว · รองรับทีม 3–10 คน</span>
               </div>
 
               <ul class="price-features">
                 <li>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>ครบทุกหน้าจอใน Core Flow (/, /crm/, /record/, /proposals/, /xray/)</span>
+                  <span>ครบทุกฟีเจอร์ใน Solo Closer ทั้ง 5 หน้าจอหลัก</span>
                 </li>
                 <li>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Leader Benchmark Video Roleplay (/roleplay/)</span>
+                  <span>Leader Benchmark Roleplay 4 ระดับ + Objection Cheat Sheet</span>
                 </li>
                 <li>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Dynamic Product Training &amp; Knowledge Quiz (/team/)</span>
+                  <span>Dynamic Product Quiz + แผน 1-on-1 Coaching 30-60-90 วัน</span>
                 </li>
                 <li>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>1-on-1 Coaching Plan 30-60-90 วันรายบุคคล</span>
-                </li>
-                <li>
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>สิทธิ์เข้า Live Onboarding Workshop + ประกันความพอใจ 14 วัน</span>
+                  <span>Group Zoom Workshop 2 ชม. + ประกันความพอใจ 14 วัน</span>
                 </li>
               </ul>
             </div>
 
             <button type="button" class="btn btn-white btn-lg" style="width:100%;" data-open-modal="pro">
-              เลือก Pro Team ฿4,990
+              เลือก Pro Team ฿19,900
             </button>
           </article>
 
-          <!-- Card 3: Corporate B2B -->
+          <!-- Card 3: Executive Coaching & Setup -->
           <article class="price-card">
             <div>
-              <span class="price-tier-kicker">03 · CORPORATE IN-HOUSE</span>
+              <span class="price-tier-kicker">03 · CORE PROFIT · ทีม 5–20 คน</span>
               <div class="price-name-row">
-                <h3>Corporate B2B</h3>
-                <button type="button" class="help-tip" aria-label="รายละเอียด Corporate B2B"
-                  data-help-title="แพ็กเกจ Corporate B2B (฿49,000–69,000)"
-                  data-help-what="วางระบบและอบรมทีมขายทั้งองค์กร เชื่อม Webhook ระบบเดิม พร้อมเอกสารหักภาษีอบรม 200%"
-                  data-help-when="เหมาะสำหรับบริษัทที่มีทีมขาย 5–25 คน และต้องการออกใบเสนอราคาส่งฝ่ายจัดซื้อหรือ HR"
-                  data-help-effect="เปิดเครื่องมือสร้างใบเสนอราคา Corporate พร้อมคำนวณ VAT 7% และ WHT 3% ทันที">?</button>
+                <h3>Executive Coaching</h3>
+                <button type="button" class="help-tip" aria-label="รายละเอียด Executive Coaching"
+                  data-help-title="แพ็กเกจ Executive Coaching & Setup (฿59,000)"
+                  data-help-what="Private Zoom 4 ครั้ง/เดือน + เซ็ตระบบด้วยสินค้าจริงของบริษัท + NDA 100% + หักภาษี 200%"
+                  data-help-when="เหมาะสำหรับบริษัททีมขาย 5–20 คน ที่ต้องการโค้ชชิ่งส่วนตัวและป้องกันข้อมูลคู่แข่ง"
+                  data-help-effect="เปิดหน้าต่างสร้างใบเสนอราคา Executive ฿59,000 พร้อมคำนวณ VAT 7% และภาษี 200%">?</button>
               </div>
-              <p class="price-summary">วางระบบและเทรนทีมขายทั้งองค์กร เชื่อม Webhook ระบบเดิม พร้อม War-Room 30 วัน</p>
+              <p class="price-summary">สอนและเซ็ตระบบด้วยสินค้าจริงแบบ Private Zoom 4 ครั้ง/เดือน + เซ็น NDA 100%</p>
 
               <div class="price-amount-block">
-                <div class="price-figure price-figure-sm">฿49,000–69,000</div>
+                <div class="price-figure">฿59,000</div>
                 <span class="price-note">หักรายจ่ายฝึกอบรมนิติบุคคลได้ 200%</span>
               </div>
 
               <div class="tax-strip">
-                <strong>สิทธิหักภาษี 200%:</strong> แพ็ก ฿49,000 ประหยัดภาษีนิติบุคคลสูงสุด ~฿19,600 เหลือต้นทุนสุทธิจริง ~฿29,400 ทั้งทีม
+                <strong>สิทธิหักภาษี 200%:</strong> ประหยัดภาษีนิติบุคคล ~฿23,600 เหลือต้นทุนสุทธิจริง ~฿35,400 ทั้งทีม
               </div>
 
               <ul class="price-features">
                 <li>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Full Team Onboarding 1 วันเต็ม (≤15 คน ฿49K · 16–25 คน ฿69K)</span>
+                  <span>Private Zoom Coaching 4 ครั้ง/เดือน (ทีม 5–20 คน)</span>
                 </li>
                 <li>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Custom CRM / LINE / Google Sheets Webhook Sync</span>
+                  <span>เซ็ต Persona, ข้อโต้แย้ง และใบเสนอราคาด้วยสินค้าจริง</span>
                 </li>
                 <li>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>30-Day Manager War-Room + Custom AI Buyer Personas</span>
+                  <span>เซ็น NDA 100% + แยกห้องอบรมไม่ปนคู่แข่งอุตสาหกรรมเดียวกัน</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>ใบกำกับภาษีเต็มรูปแบบ + รองรับ WHT 3% &amp; หักภาษี 200%</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" class="btn btn-accent-outline btn-lg" style="width:100%;" data-open-modal="exec">
+              ขอใบเสนอราคา ฿59,000
+            </button>
+          </article>
+
+          <!-- Card 4: Corporate Enterprise On-Site -->
+          <article class="price-card">
+            <div>
+              <span class="price-tier-kicker">04 · ENTERPRISE · ทีม 20–100+ คน</span>
+              <div class="price-name-row">
+                <h3>Corporate On-Site</h3>
+                <button type="button" class="help-tip" aria-label="รายละเอียด Corporate On-Site"
+                  data-help-title="แพ็กเกจ Corporate Enterprise On-Site (฿89,000–150,000+)"
+                  data-help-what="เดินทางไปสอนหน้างานเต็มวัน + Private Cloud Setup + 90-Day Sales Manager War-Room + หักภาษี 200%"
+                  data-help-when="เหมาะสำหรับองค์กรทีมขาย 20–100+ คน ที่ต้องการวางระบบ Private Cloud และเชื่อม ERP/CRM"
+                  data-help-effect="เปิดเครื่องมือสร้างใบเสนอราคา Corporate พร้อมคำนวณ VAT 7% และ WHT 3% ทันที">?</button>
+              </div>
+              <p class="price-summary">เดินทางสอนหน้างานเต็มวัน + Private Cloud Setup + 90-Day Manager War-Room</p>
+
+              <div class="price-amount-block">
+                <div class="price-figure price-figure-sm">฿89,000–150,000+</div>
+                <span class="price-note">หักรายจ่ายฝึกอบรมนิติบุคคลได้ 200%</span>
+              </div>
+
+              <div class="tax-strip">
+                <strong>สิทธิหักภาษี 200%:</strong> แพ็ก ฿89,000 ประหยัดภาษี ~฿35,600 ต้นทุนสุทธิจริง ~฿53,400 ทั้งองค์กร
+              </div>
+
+              <ul class="price-features">
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>On-Site Workshop เต็มวันถึงบริษัท (20–100+ คน)</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Private Cloud Setup + Custom CRM / LINE / ERP Webhook</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>90-Day Sales Manager War-Room + NDA ระดับองค์กร</span>
                 </li>
                 <li>
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
@@ -2664,11 +2712,11 @@
         <div class="faq-list">
           <div class="faq-item open">
             <button type="button" class="faq-q" aria-expanded="true">
-              <span>Core Flow (฿3,990) กับ Pro + Training &amp; Coaching (฿4,990) ต่างกันตรงไหน?</span>
+              <span>Solo Closer (฿6,900) กับ Pro Team + AI Training (฿19,900) ต่างกันตรงไหน?</span>
               <svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
             </button>
             <div class="faq-a">
-              Core Flow (฿3,990) ครอบคลุมระบบปฏิบัติการปิดดีล 5 หน้าจอหลัก ได้แก่ Dashboard <code>/</code>, 7-Stage Pipeline CRM <code>/crm/</code>, Voice MoM <code>/record/</code>, AI Proposal <code>/proposals/</code> และ Workflow X-Ray <code>/xray/</code> ส่วน Pro (฿4,990) เพิ่มเพียง ฿1,000 เพื่อปลดล็อก Leader Benchmark Roleplay <code>/roleplay/</code>, Dynamic Product Training และแผน 1-on-1 Coaching 30-60-90 วันใน <code>/team/</code>
+              Solo Closer (฿6,900) เป็นระบบ Self-Serve 100% ครบ 5 หน้าจอหลัก (Dashboard <code>/</code>, Pipeline CRM <code>/crm/</code>, Record &amp; MoM <code>/record/</code>, AI Proposal <code>/proposals/</code> และ Workflow X-Ray <code>/xray/</code>) พร้อมคู่มือวิดีโอ ส่วน Pro Team (฿19,900) รองรับทีมขาย 3–10 คน ปลดล็อก Leader Benchmark Roleplay <code>/roleplay/</code>, Dynamic Product Training &amp; Coaching 30-60-90 วันใน <code>/team/</code> และสิทธิ์เข้า Group Zoom Workshop 2 ชม.
             </div>
           </div>
 
@@ -2684,11 +2732,11 @@
 
           <div class="faq-item">
             <button type="button" class="faq-q" aria-expanded="false">
-              <span>เริ่มที่ Core ฿3,990 หรือ Pro ฿4,990 ก่อน แล้วอัปเกรดเป็น Corporate B2B ภายหลังได้ไหม?</span>
+              <span>เริ่มที่ Solo ฿6,900 หรือ Pro Team ฿19,900 ก่อน แล้วอัปเกรดเป็น Executive / Corporate ภายหลังได้ไหม?</span>
               <svg class="faq-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
             </button>
             <div class="faq-a">
-              ได้ครับ หากผู้บริหารหรือหัวหน้าทีมเริ่มทดลองด้วย Core หรือ Pro แล้วต้องการขยายใช้งานทั้งองค์กรภายใน 30 วัน สามารถนำยอดที่ชำระไปแล้วมาหักเป็นส่วนลดเต็มจำนวนจากแพ็กเกจ Corporate B2B (฿49,000–69,000) ได้ทันที
+              ได้ครับ หากผู้บริหารหรือหัวหน้าทีมเริ่มทดลองด้วย Solo หรือ Pro Team แล้วต้องการขยายใช้งานทั้งองค์กรภายใน 30 วัน สามารถนำยอดที่ชำระไปแล้วมาหักเป็นส่วนลดเต็มจำนวนจากแพ็กเกจ Executive Coaching (฿59,000) หรือ Corporate On-Site (฿89,000–150,000+) ได้ทันที
             </div>
           </div>
 
@@ -2721,7 +2769,7 @@
         <a href="https://kkulkeerati-droid.github.io/ai-sales-copilot/team/" target="_blank" rel="noopener noreferrer">Coaching</a>
         <a href="lead-magnet-quiz.html">วัดยอดรั่วไหล</a>
         <a href="partner-pitch-deck.html">Partner Deck</a>
-        <a href="upsell-oto.html">อัปเกรด +฿1,000</a>
+        <a href="upsell-oto.html">อัปเกรด Pro Team</a>
       </div>
     </div>
   </footer>
@@ -2766,7 +2814,7 @@
         </div>
         <div class="guide-step">
           <strong>3. เปรียบเทียบและเลือกแพ็กเกจ หรือออกใบเสนอราคา Corporate</strong>
-          สมัคร Core ฿3,990 / Pro ฿4,990 หรือกรอกชื่อบริษัทเพื่อสร้างใบเสนอราคา Corporate พร้อมคำนวณ VAT 7%, WHT 3% และสิทธิหักภาษี 200%
+          สมัคร Solo ฿6,900 / Pro Team ฿19,900 หรือกรอกชื่อบริษัทเพื่อสร้างใบเสนอราคา Executive ฿59,000 / Corporate ฿89K–150K+ พร้อมคำนวณ VAT 7%, WHT 3% และสิทธิหักภาษี 200%
         </div>
       </div>
 
@@ -2791,20 +2839,19 @@
       </div>
 
       <div class="modal-tabs" role="tablist">
-        <button type="button" class="modal-tab active" id="tabSmeBtn" role="tab" aria-selected="true">Core ฿3,990 / Pro ฿4,990</button>
-        <button type="button" class="modal-tab" id="tabB2bBtn" role="tab" aria-selected="false">Corporate B2B (฿49K–69K)</button>
+        <button type="button" class="modal-tab active" id="tabSmeBtn" role="tab" aria-selected="true">Solo ฿6,900 / Pro Team ฿19,900</button>
+        <button type="button" class="modal-tab" id="tabB2bBtn" role="tab" aria-selected="false">Executive ฿59K / Corporate ฿89K–150K+</button>
       </div>
 
-      <!-- TAB 1: CORE / PRO -->
+      <!-- TAB 1: SOLO / PRO TEAM -->
       <div id="paneSme">
         <form id="smeForm">
           <div class="form-grid">
             <div class="field">
               <label for="smePack">เลือกแพ็กเกจ</label>
               <select id="smePack">
-                <option value="3990">Core Flow (5 หน้าจอหลัก) — ฿3,990</option>
-                <option value="4990" selected>Pro + Training &amp; Coaching (ครบ 7 หน้าจอ) — ฿4,990</option>
-                <option value="8900">แพ็กคู่ Pro Team (2 ท่าน · ประหยัด ฿1,080) — ฿8,900</option>
+                <option value="6900">Solo Closer (Self-Serve 5 หน้าจอหลัก) — ฿6,900</option>
+                <option value="19900" selected>Pro Team + AI Training (ทีม 3–10 คน · ครบ 7 หน้าจอ + Zoom 2 ชม.) — ฿19,900</option>
               </select>
             </div>
             <div class="field">
@@ -2839,7 +2886,7 @@
             </div>
             <div class="summary-row total">
               <span>ยอดชำระสุทธิ (จ่ายครั้งเดียว)</span>
-              <span id="smeSummaryTotal">฿4,990</span>
+              <span id="smeSummaryTotal">฿19,900</span>
             </div>
           </div>
 
@@ -2873,10 +2920,11 @@
               <input id="b2bTaxId" type="text" placeholder="01055xxxxxxxx (ไม่บังคับ)" />
             </div>
             <div class="field">
-              <label for="b2bSize">ขนาดแพ็กเกจ Corporate</label>
+              <label for="b2bSize">ขนาดแพ็กเกจองค์กร</label>
               <select id="b2bSize">
-                <option value="49000">Corporate Standard (≤15 คน + War-Room 30 วัน) — ฿49,000</option>
-                <option value="69000">Corporate Scale (16–25 คน + 2 กลุ่มสินค้า) — ฿69,000</option>
+                <option value="59000">Executive Coaching &amp; Setup (ทีม 5–20 คน · Private Zoom 4 ครั้ง + NDA) — ฿59,000</option>
+                <option value="89000">Corporate Enterprise On-Site (ทีม 20–50 คน · On-Site เต็มวัน + War-Room 90 วัน) — ฿89,000</option>
+                <option value="150000">Corporate Custom Enterprise (50–100+ คน · Private Cloud + ERP/CRM Sync) — ฿150,000</option>
               </select>
             </div>
             <div class="field">
@@ -2899,23 +2947,23 @@
           <div class="summary-box tabular">
             <div class="summary-row">
               <span>ค่าบริการก่อน VAT (Pre-VAT)</span>
-              <span id="qSubtotal">฿49,000</span>
+              <span id="qSubtotal">฿59,000</span>
             </div>
             <div class="summary-row">
               <span>ภาษีมูลค่าเพิ่ม (VAT 7%)</span>
-              <span id="qVat">฿3,430</span>
+              <span id="qVat">฿4,130</span>
             </div>
             <div class="summary-row">
               <span>หัก ณ ที่จ่าย 3% (WHT)</span>
-              <span id="qWht">-฿1,470</span>
+              <span id="qWht">-฿1,770</span>
             </div>
             <div class="summary-row total">
               <span>ยอดโอนสุทธิ (รวม VAT หัก WHT 3%)</span>
-              <span id="qNetPay">฿50,960</span>
+              <span id="qNetPay">฿61,360</span>
             </div>
             <div class="summary-row">
               <span>ประมาณการประหยัดภาษี (หัก 200% @ CIT 20%)</span>
-              <strong id="qTaxSave" style="color:var(--accent);">ประหยัด ~฿19,600 (ต้นทุนจริง ~฿29,400)</strong>
+              <strong id="qTaxSave" style="color:var(--accent);">ประหยัด ~฿23,600 (ต้นทุนจริง ~฿35,400)</strong>
             </div>
           </div>
 
@@ -3067,7 +3115,7 @@
           desc: 'ผ่าคอขวดงานขายออกเป็น 3 เลน AI Agent / Automation / Human พร้อมคำนวณเวลาและต้นทุนที่ประหยัดได้จริง'
         },
         {
-          tier: 'PRO +฿1,000',
+          tier: 'PRO TEAM ฿19,900',
           route: '/roleplay/',
           img: './img/06-roleplay.png',
           alt: 'หน้าจอ Leader Benchmark Role-Play Studio ของ Crystal Sales OS',
@@ -3171,9 +3219,9 @@
           const d = dailyExtra > 0 ? Math.max(1, Math.ceil(cost / dailyExtra)) : 30;
           return d <= 1 ? 'คืนทุนใน 1 วัน' : `คืนทุนใน ${d} วัน`;
         };
-        document.getElementById('paybackCore').textContent = fmtDays(3990);
-        document.getElementById('paybackPro').textContent = fmtDays(4990);
-        document.getElementById('paybackB2b').textContent = fmtDays(29400);
+        document.getElementById('paybackCore').textContent = fmtDays(6900);
+        document.getElementById('paybackPro').textContent = fmtDays(19900);
+        document.getElementById('paybackB2b').textContent = fmtDays(35400);
       }
 
       [inReps, inDeal, inLeads, inRate].forEach((el) => el.addEventListener('input', updateCalc));
@@ -3253,11 +3301,13 @@
       document.querySelectorAll('[data-open-modal]').forEach((btn) => {
         btn.addEventListener('click', () => {
           const mode = btn.dataset.openModal;
-          if (mode === 'b2b') {
+          if (mode === 'b2b' || mode === 'exec') {
             switchCheckoutTab('b2b');
+            b2bSize.value = mode === 'exec' ? '59000' : '89000';
+            updateB2bCalc();
           } else {
             switchCheckoutTab('sme');
-            smePack.value = mode === 'core' ? '3990' : '4990';
+            smePack.value = mode === 'core' ? '6900' : '19900';
             updateSmeSummary();
           }
           openModal(checkoutModal);
@@ -3287,15 +3337,12 @@
         const perksEl = document.getElementById('smeSummaryPerks');
         const totalEl = document.getElementById('smeSummaryTotal');
 
-        if (val === 3990) {
-          labelEl.textContent = 'Core Flow (5 หน้าจอหลัก)';
-          perksEl.textContent = 'Dashboard, CRM, Voice MoM, /proposals/ และ /xray/';
-        } else if (val === 8900) {
-          labelEl.textContent = 'แพ็กคู่ Pro Team (2 ท่าน)';
-          perksEl.textContent = 'ครบทั้ง 7 หน้าจอรวม /roleplay/ และ /team/ สำหรับ 2 บัญชี';
+        if (val === 6900) {
+          labelEl.textContent = 'Solo Closer (Self-Serve 5 หน้าจอหลัก)';
+          perksEl.textContent = 'Dashboard, CRM, Record & MoM, /proposals/ และ /xray/ (ไม่มี Live Coaching)';
         } else {
-          labelEl.textContent = 'Pro + Training & Coaching (ครบ 7 หน้าจอ)';
-          perksEl.textContent = 'ครบทั้ง 7 หน้าจอรวม /proposals/, /xray/, /roleplay/ และ /team/';
+          labelEl.textContent = 'Pro Team + AI Training (ทีม 3–10 คน · ครบ 7 หน้าจอ)';
+          perksEl.textContent = 'ครบทั้ง 7 หน้าจอรวม /roleplay/, /team/ + Group Zoom Workshop 2 ชม.';
         }
         totalEl.textContent = fmtTHB(val);
       }

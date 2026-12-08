@@ -300,7 +300,7 @@
             <button type="button" class="help-tip" aria-label="คำอธิบายเกณฑ์อุณหภูมิ Funnel"
               data-help-title="ระบบจัดระดับ Funnel (Hot / Warm / Cold)"
               data-help-what="ประเมินความเร่งด่วนในการอุดรูรั่วของทีมขายจากขนาดทีม อัตราดีลเงียบหาย และปัญหาหน้างาน"
-              data-help-when="ใช้ดูว่าบริษัทควรเริ่มจากรอบสด SME (5,900 บ.) หรือ Private B2B Team (49,000 บ. หักภาษี 200%)"
+              data-help-when="ใช้ดูว่าบริษัทควรเริ่มจากSolo/Pro Team (6,900–19,900 บ.) หรือ Executive Coaching (59,000 บ. หักภาษี 200%)"
               data-help-effect="แนะนำแผนแก้ปัญหาและสคริปต์ที่ตรงกับคอขวดอันดับ 1 ของคุณมากที่สุด">?</button>
           </div>
           <div style="font-size:0.9rem;color:var(--text-secondary);">ประมาณการยอดขายที่รั่วไหลต่อเดือน (Estimated Monthly Sales Leakage)</div>
@@ -393,7 +393,7 @@
         <div><strong>1. ตอบคำถาม 5 ข้อตามหน้างานจริง:</strong> เลือกขนาดทีม, อัตราปิดดีล, % ดีลที่เงียบหาย, ระบบ CRM ที่ใช้อยู่ และปัญหาใหญ่สุดของทีม</div>
         <div><strong>2. รับผลวิเคราะห์ตัวเลขรั่วไหล (บาท/เดือน):</strong> ระบบคำนวณยอดขายที่หลุดมือพร้อมจัดระดับความเร่งด่วน (🔥 Hot / 🟠 Warm / ❄️ Cold)</div>
         <div><strong>3. คัดลอกสคริปต์ Cold Call 15 วิ + C-Level Opener ฟรี:</strong> ปรับตามปัญหาที่คุณเลือกไว้ นำไปใช้โทรหรือทักลูกค้าจริงได้ทันที</div>
-        <div><strong>4. ไปต่อยังหน้าแพ็กเกจที่เหมาะกับขนาดทีม:</strong> ระบบแนะนำอัตโนมัติระหว่าง SME Cohort (5,900 บ.) และ B2B Corporate (49,000 บ. หักภาษี 200%)</div>
+        <div><strong>4. ไปต่อยังหน้าแพ็กเกจที่เหมาะกับขนาดทีม:</strong> ระบบแนะนำอัตโนมัติระหว่าง Pro Team (19,900 บ.) และ Executive Coaching / Corporate (59,000–150,000+ บ. หักภาษี 200%)</div>
       </div>
       <div style="margin-top:18px;text-align:right;">
         <button type="button" class="btn btn-primary" id="okGuideBtn">เริ่มทำแบบประเมินเลย</button>
@@ -654,7 +654,7 @@
         const scriptText = scriptsByPain[pain.val] || scriptsByPain.coldcall;
         document.getElementById('unlockedScript').textContent = scriptText;
 
-        // Dynamic recommendation: SME 5,900 vs B2B 49,000
+        // Dynamic recommendation: SME 5,900 vs B2B 59,000
         const isB2B = team.reps >= 5;
         const recTag = document.getElementById('recTag');
         const recTitle = document.getElementById('recTitle');
@@ -663,16 +663,16 @@
 
         if (isB2B) {
           recTag.textContent = '🏆 แนะนำสำหรับทีม ' + team.reps + '+ คน (หักภาษีองค์กร 200%)';
-          recTitle.textContent = 'B2B Corporate Team Package (49,000 บ. / ทีม 15 คน)';
+          recTitle.textContent = 'Executive Coaching & Setup Package (59,000 บ. / ทีม 5–20 คน · หักภาษี 200%)';
           recDesc.textContent = 'สร้าง AI Buyer Personas เฉพาะสินค้าบริษัทคุณ 4 ระดับ (C-Level / Manager / จัดซื้อ / Staff) + 4-Step Auto-CRM Loop หักภาษี 200% เหลือต้นทุนสุทธิ ~29,400 บ.';
-          recCta.textContent = 'ขอใบเสนอราคาทีมขาย B2B 49,000 บ. →';
+          recCta.textContent = 'ขอใบเสนอราคา Executive 59,000 บ. / Corporate →';
           recCta.className = 'btn btn-b2b';
           recCta.href = 'sales-copilot.html#pricing';
         } else {
           recTag.textContent = '🚀 แนะนำสำหรับเจ้าของธุรกิจ & ทีมขาย SME (จ่ายครั้งเดียว)';
-          recTitle.textContent = 'SME / Sales Pro Cohort (Early Bird 5,900 บ.)';
+          recTitle.textContent = 'SME / Sales Pro Cohort (Early Bird 19,900 บ.)';
           recDesc.textContent = 'เวิร์กช็อปสด 4 ชม. + รับ Web App 6 โมดูล (รวมอัดเสียง→MoM→อัปเดต CRM + ซ้อม Cold Call/C-Level Role-Play) กลับไปใช้ทันทีโดยไม่ต้องย้าย CRM เดิม';
-          recCta.textContent = 'ดูรอบสด SME 5,900 บ. →';
+          recCta.textContent = 'ดูรอบสด SME 19,900 บ. →';
           recCta.className = 'btn btn-primary';
           recCta.href = 'sales-copilot.html#pricing';
         }
